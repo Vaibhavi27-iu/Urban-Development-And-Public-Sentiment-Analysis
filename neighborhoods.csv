@@ -1,0 +1,20 @@
+neighborhood_id,name,population,avg_income
+1,Andheri East,141958,61090
+2,Andheri West,35795,87221
+3,Bandra,20860,84820
+4,Bandra Kurla Complex,123694,20769
+5,Dadar,148106,79735
+6,Colaba,139879,82955
+7,Powai,130268,84925
+8,Goregaon,96820,87969
+9,Ghatkopar,74886,25311
+10,Malad,26265,73707
+11,Kurla,102386,48693
+12,Borivali,148214,45658
+13,CST Fort,57194,38431
+14,Worli,107498,22747
+15,Lower Parel,132727,79150
+16,Chembur,146324,85725
+17,Vikhroli,64131,55773
+18,Juhu,80263,87435
+19,Sion,36023,76886

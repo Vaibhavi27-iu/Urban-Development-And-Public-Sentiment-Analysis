@@ -1,0 +1,1001 @@
+id,created_at,resolved_at,category,lat,lon,neighborhood,status,text
+1,2024-02-24 13:00:00,2024-02-28 13:00:00,Road Damage,19.055005863673824,72.84464214762976,Bandra Kurla Complex,Open,Citizen reported flooding in Bandra Kurla Complex.
+2,2024-02-06 00:00:00,,Road Damage,19.018739047972318,72.84653217867815,Andheri East,Open,Citizen reported road damage in Andheri East.
+3,2024-02-05 19:00:00,2024-02-09 00:00:00,Sewage Overflow,19.05563814164613,72.97386006415859,Colaba,In Progress,Citizen reported noise complaint in Colaba.
+4,2024-01-14 06:00:00,2024-01-18 09:00:00,Illegal Parking,19.067318909022525,72.81854916867603,Bandra Kurla Complex,In Progress,Citizen reported flooding in Bandra Kurla Complex.
+5,2024-01-23 13:00:00,2024-01-27 12:00:00,Garbage,19.09188497593437,72.82496523257063,CST Fort,Resolved,Citizen reported noise complaint in CST Fort.
+6,2024-03-11 18:00:00,2024-03-16 13:00:00,Pothole,19.172341380062157,72.91547042905135,Bandra,Resolved,Citizen reported streetlight issue in Bandra.
+7,2024-03-06 23:00:00,2024-03-07 11:00:00,Noise Complaint,19.17106354420303,72.97329673335105,CST Fort,In Progress,Citizen reported illegal parking in CST Fort.
+8,2024-01-14 21:00:00,2024-01-16 01:00:00,Flooding,19.134035034875538,72.94036406269171,Bandra,Resolved,Citizen reported water leakage in Bandra.
+9,2024-02-15 13:00:00,2024-02-16 11:00:00,Streetlight Issue,19.092452042370223,72.85398956535685,Juhu,Resolved,Citizen reported illegal parking in Juhu.
+10,2024-03-12 22:00:00,2024-03-13 07:00:00,Sewage Overflow,19.04580961439282,72.80642004878081,Kurla,In Progress,Citizen reported garbage in Kurla.
+11,2024-01-19 00:00:00,2024-01-22 02:00:00,Sewage Overflow,19.175273525294532,72.8629355761597,Chembur,Resolved,Citizen reported tree fallen in Chembur.
+12,2024-01-13 04:00:00,2024-01-14 13:00:00,Sewage Overflow,19.14899779641832,72.90779545793346,Sion,Resolved,Citizen reported sewage overflow in Sion.
+13,2024-01-31 21:00:00,2024-02-01 16:00:00,Garbage,19.101905258735293,72.81818188243476,Andheri West,Open,Citizen reported water leakage in Andheri West.
+14,2024-03-08 14:00:00,2024-03-11 20:00:00,Road Damage,19.012705541230392,72.8763238573013,Lower Parel,In Progress,Citizen reported road damage in Lower Parel.
+15,2024-03-14 10:00:00,2024-03-18 03:00:00,Noise Complaint,19.144144363872037,72.9363420738053,Juhu,Resolved,Citizen reported illegal parking in Juhu.
+16,2024-01-10 12:00:00,2024-01-11 10:00:00,Road Damage,19.09074474126584,72.9907631855042,Ghatkopar,Open,Citizen reported road damage in Ghatkopar.
+17,2024-03-18 21:00:00,2024-03-22 07:00:00,Water Leakage,19.059688958289726,72.9277898989732,Powai,In Progress,Citizen reported water leakage in Powai.
+18,2024-02-16 00:00:00,2024-02-21 00:00:00,Tree Fallen,19.106070734439037,72.80011437922559,Kurla,Open,Citizen reported garbage in Kurla.
+19,2024-03-20 06:00:00,2024-03-24 18:00:00,Flooding,19.161354960959425,72.84789046206761,Goregaon,Open,Citizen reported garbage in Goregaon.
+20,2024-03-03 10:00:00,2024-03-03 20:00:00,Water Leakage,19.195596898735467,72.9065412339059,Dadar,Resolved,Citizen reported tree fallen in Dadar.
+21,2024-03-21 19:00:00,2024-03-23 06:00:00,Road Damage,19.10553475748365,72.92131878349652,Powai,Resolved,Citizen reported streetlight issue in Powai.
+22,2024-03-01 20:00:00,2024-03-05 11:00:00,Tree Fallen,19.12997561152789,72.8876200167829,Vikhroli,Open,Citizen reported streetlight issue in Vikhroli.
+23,2024-01-20 04:00:00,,Streetlight Issue,19.004206852001413,72.91078430448489,Sion,Open,Citizen reported garbage in Sion.
+24,2024-03-01 09:00:00,2024-03-02 16:00:00,Garbage,19.013480065622062,72.8062825916106,Kurla,Resolved,Citizen reported streetlight issue in Kurla.
+25,2024-01-24 18:00:00,2024-01-25 23:00:00,Flooding,19.10784678627895,72.94467051317619,Sion,In Progress,Citizen reported streetlight issue in Sion.
+26,2024-03-07 22:00:00,2024-03-10 04:00:00,Illegal Parking,19.038081982872377,72.81938616284576,Worli,In Progress,Citizen reported sewage overflow in Worli.
+27,2024-02-09 20:00:00,2024-02-10 04:00:00,Pothole,19.13467290945866,72.9968330422732,Bandra Kurla Complex,In Progress,Citizen reported illegal parking in Bandra Kurla Complex.
+28,2024-03-09 07:00:00,2024-03-10 16:00:00,Sewage Overflow,19.03831801442833,72.90725715078207,Dadar,Open,Citizen reported noise complaint in Dadar.
+29,2024-02-09 11:00:00,2024-02-14 11:00:00,Garbage,19.01507697767486,72.96160444894633,Juhu,Open,Citizen reported road damage in Juhu.
+30,2024-03-12 08:00:00,,Water Leakage,19.018652555236766,72.95071310080394,Goregaon,In Progress,Citizen reported tree fallen in Goregaon.
+31,2024-02-11 01:00:00,2024-02-13 06:00:00,Sewage Overflow,19.18048857310211,72.8329274242803,Andheri East,In Progress,Citizen reported tree fallen in Andheri East.
+32,2024-01-25 08:00:00,2024-01-29 07:00:00,Water Leakage,19.199084537898543,72.91115366468112,Chembur,Open,Citizen reported noise complaint in Chembur.
+33,2024-01-19 13:00:00,2024-01-22 17:00:00,Pothole,19.14714743575781,72.81219151429531,Kurla,Open,Citizen reported flooding in Kurla.
+34,2024-02-10 16:00:00,2024-02-15 07:00:00,Garbage,19.106225227054107,72.81137591594573,Vikhroli,Open,Citizen reported garbage in Vikhroli.
+35,2024-02-20 18:00:00,,Streetlight Issue,19.172363840394027,72.88075511026365,Sion,Resolved,Citizen reported flooding in Sion.
+36,2024-01-04 09:00:00,2024-01-06 16:00:00,Noise Complaint,19.131474632894506,72.91304538476882,Kurla,Open,Citizen reported illegal parking in Kurla.
+37,2024-01-21 08:00:00,2024-01-22 02:00:00,Garbage,19.134338044591995,72.85999941595975,Kurla,Open,Citizen reported tree fallen in Kurla.
+38,2024-02-23 00:00:00,2024-02-23 14:00:00,Water Leakage,19.014652144219927,72.8426308624534,Ghatkopar,In Progress,Citizen reported garbage in Ghatkopar.
+39,2024-03-16 00:00:00,2024-03-17 14:00:00,Flooding,19.031549366471445,72.96674899092795,Malad,Resolved,Citizen reported road damage in Malad.
+40,2024-01-01 16:00:00,2024-01-04 16:00:00,Noise Complaint,19.059875750439996,72.9326777429932,Dadar,Open,Citizen reported garbage in Dadar.
+41,2024-03-04 08:00:00,2024-03-05 20:00:00,Streetlight Issue,19.056351254291577,72.84212593096139,Kurla,Resolved,Citizen reported noise complaint in Kurla.
+42,2024-02-13 03:00:00,2024-02-18 00:00:00,Noise Complaint,19.181631809243715,72.8101597787325,Worli,Open,Citizen reported pothole in Worli.
+43,2024-01-29 11:00:00,2024-02-01 22:00:00,Road Damage,19.195959590765767,72.83231639525478,Lower Parel,Resolved,Citizen reported sewage overflow in Lower Parel.
+44,2024-02-17 20:00:00,,Road Damage,19.015048772014755,72.97662127866002,Dadar,Open,Citizen reported illegal parking in Dadar.
+45,2024-02-19 16:00:00,2024-02-22 01:00:00,Illegal Parking,19.025489103856426,72.86165166998602,Andheri West,Open,Citizen reported streetlight issue in Andheri West.
+46,2024-02-26 21:00:00,2024-03-02 02:00:00,Streetlight Issue,19.111976703828773,72.97494254470821,Dadar,Open,Citizen reported water leakage in Dadar.
+47,2024-03-16 05:00:00,2024-03-17 05:00:00,Streetlight Issue,19.147312894351018,72.86643709358928,Worli,In Progress,Citizen reported water leakage in Worli.
+48,2024-03-08 04:00:00,2024-03-10 06:00:00,Streetlight Issue,19.17443335658122,72.97171865026755,Goregaon,In Progress,Citizen reported illegal parking in Goregaon.
+49,2024-01-27 01:00:00,2024-01-31 18:00:00,Sewage Overflow,19.045519097481556,72.80473288694029,Powai,In Progress,Citizen reported noise complaint in Powai.
+50,2024-03-14 18:00:00,,Sewage Overflow,19.154665327488072,72.87022922581654,Vikhroli,Resolved,Citizen reported road damage in Vikhroli.
+51,2024-01-29 06:00:00,2024-01-29 22:00:00,Noise Complaint,19.17540768231511,72.85224303927804,Sion,Open,Citizen reported garbage in Sion.
+52,2024-02-20 21:00:00,2024-02-24 20:00:00,Garbage,19.157285635640736,72.88727877677412,Vikhroli,In Progress,Citizen reported flooding in Vikhroli.
+53,2024-01-17 05:00:00,2024-01-21 01:00:00,Streetlight Issue,19.087211503090995,72.90398406971332,Juhu,In Progress,Citizen reported sewage overflow in Juhu.
+54,2024-01-06 23:00:00,2024-01-11 22:00:00,Noise Complaint,19.06604000720852,72.86278312901167,Bandra Kurla Complex,Resolved,Citizen reported noise complaint in Bandra Kurla Complex.
+55,2024-02-26 21:00:00,2024-02-29 02:00:00,Sewage Overflow,19.13944168283888,72.91088249553336,Powai,Resolved,Citizen reported sewage overflow in Powai.
+56,2024-02-27 19:00:00,2024-02-28 19:00:00,Pothole,19.123102983190275,72.86018997491311,Juhu,In Progress,Citizen reported noise complaint in Juhu.
+57,2024-01-18 22:00:00,2024-01-22 02:00:00,Tree Fallen,19.12133231409595,72.8644498459473,Lower Parel,Resolved,Citizen reported streetlight issue in Lower Parel.
+58,2024-02-13 14:00:00,2024-02-18 11:00:00,Noise Complaint,19.191966400736607,72.94719228918804,Bandra,Resolved,Citizen reported flooding in Bandra.
+59,2024-01-29 14:00:00,,Streetlight Issue,19.190399932490497,72.84697371970533,Malad,Open,Citizen reported water leakage in Malad.
+60,2024-01-03 02:00:00,,Tree Fallen,19.19678720455637,72.92225479461213,Bandra,In Progress,Citizen reported flooding in Bandra.
+61,2024-01-17 14:00:00,2024-01-19 17:00:00,Garbage,19.09887543380209,72.84879688791568,Andheri East,In Progress,Citizen reported streetlight issue in Andheri East.
+62,2024-01-16 00:00:00,2024-01-19 19:00:00,Garbage,19.103591550088748,72.81004367702812,Goregaon,In Progress,Citizen reported water leakage in Goregaon.
+63,2024-03-09 09:00:00,2024-03-12 06:00:00,Flooding,19.19757849061329,72.91909046369388,Lower Parel,Resolved,Citizen reported road damage in Lower Parel.
+64,2024-02-06 09:00:00,2024-02-09 09:00:00,Tree Fallen,19.08918272241534,72.8318315815086,Chembur,In Progress,Citizen reported streetlight issue in Chembur.
+65,2024-03-12 16:00:00,2024-03-16 20:00:00,Noise Complaint,19.155534967066796,72.89691940341405,Goregaon,In Progress,Citizen reported garbage in Goregaon.
+66,2024-03-01 21:00:00,2024-03-03 09:00:00,Water Leakage,19.067169507324262,72.97860536655806,Bandra,Open,Citizen reported streetlight issue in Bandra.
+67,2024-02-02 16:00:00,2024-02-06 12:00:00,Road Damage,19.042790575421197,72.88297357917963,Kurla,In Progress,Citizen reported sewage overflow in Kurla.
+68,2024-01-06 07:00:00,2024-01-08 14:00:00,Flooding,19.07789536253339,72.95395915446294,Andheri East,In Progress,Citizen reported tree fallen in Andheri East.
+69,2024-01-01 12:00:00,2024-01-03 04:00:00,Road Damage,19.150695025011878,72.97068959011382,Worli,Resolved,Citizen reported road damage in Worli.
+70,2024-03-09 06:00:00,2024-03-10 12:00:00,Pothole,19.09764589551005,72.85458706235265,Chembur,In Progress,Citizen reported illegal parking in Chembur.
+71,2024-02-27 01:00:00,2024-02-29 06:00:00,Flooding,19.144836275525456,72.9681011326125,Dadar,Resolved,Citizen reported pothole in Dadar.
+72,2024-03-18 09:00:00,2024-03-21 11:00:00,Water Leakage,19.132599951367233,72.81678949243239,Worli,In Progress,Citizen reported water leakage in Worli.
+73,2024-01-05 06:00:00,2024-01-07 01:00:00,Noise Complaint,19.042332056842298,72.86536916097626,CST Fort,In Progress,Citizen reported noise complaint in CST Fort.
+74,2024-03-12 05:00:00,,Streetlight Issue,19.003876657410004,72.9078838095845,Borivali,Resolved,Citizen reported garbage in Borivali.
+75,2024-03-07 15:00:00,2024-03-07 22:00:00,Pothole,19.150846640811906,72.9899223465432,Powai,Resolved,Citizen reported water leakage in Powai.
+76,2024-01-21 08:00:00,2024-01-24 23:00:00,Noise Complaint,19.02287788922186,72.98955140444333,Lower Parel,In Progress,Citizen reported water leakage in Lower Parel.
+77,2024-02-21 16:00:00,2024-02-25 17:00:00,Noise Complaint,19.143671445719203,72.95555837723508,Colaba,Open,Citizen reported flooding in Colaba.
+78,2024-01-03 04:00:00,2024-01-06 07:00:00,Streetlight Issue,19.135469457370082,72.99163456764117,CST Fort,Open,Citizen reported flooding in CST Fort.
+79,2024-02-28 22:00:00,2024-03-01 07:00:00,Flooding,19.020380261089194,72.95449617699025,Bandra Kurla Complex,Open,Citizen reported illegal parking in Bandra Kurla Complex.
+80,2024-02-15 11:00:00,2024-02-17 12:00:00,Sewage Overflow,19.01379134730393,72.92950865081136,Andheri East,In Progress,Citizen reported garbage in Andheri East.
+81,2024-02-06 23:00:00,2024-02-10 10:00:00,Sewage Overflow,19.17831500296102,72.89194786952035,Dadar,Open,Citizen reported road damage in Dadar.
+82,2024-03-23 09:00:00,2024-03-26 17:00:00,Tree Fallen,19.16163984376135,72.90763458128964,Chembur,In Progress,Citizen reported flooding in Chembur.
+83,2024-01-23 21:00:00,2024-01-25 06:00:00,Streetlight Issue,19.16614620377812,72.81733257961113,Lower Parel,In Progress,Citizen reported flooding in Lower Parel.
+84,2024-02-22 01:00:00,2024-02-23 22:00:00,Tree Fallen,19.005739999554017,72.97019056726249,Colaba,Open,Citizen reported illegal parking in Colaba.
+85,2024-03-09 01:00:00,2024-03-10 14:00:00,Road Damage,19.176063995951644,72.94023675006643,Ghatkopar,Open,Citizen reported road damage in Ghatkopar.
+86,2024-03-21 21:00:00,2024-03-23 05:00:00,Tree Fallen,19.144014932820838,72.89771556936975,Goregaon,Resolved,Citizen reported tree fallen in Goregaon.
+87,2024-02-08 05:00:00,2024-02-08 18:00:00,Noise Complaint,19.0588471162641,72.88088022573558,Goregaon,Resolved,Citizen reported flooding in Goregaon.
+88,2024-02-01 11:00:00,2024-02-04 08:00:00,Illegal Parking,19.068751478829242,72.99932629279186,Juhu,In Progress,Citizen reported tree fallen in Juhu.
+89,2024-01-24 02:00:00,2024-01-25 09:00:00,Road Damage,19.024131176950462,72.8385168586903,Bandra Kurla Complex,Resolved,Citizen reported water leakage in Bandra Kurla Complex.
+90,2024-01-17 08:00:00,2024-01-19 23:00:00,Flooding,19.055299925393737,72.91791738119215,Vikhroli,In Progress,Citizen reported garbage in Vikhroli.
+91,2024-03-12 01:00:00,2024-03-13 08:00:00,Water Leakage,19.072176213829877,72.86045351775608,Juhu,In Progress,Citizen reported pothole in Juhu.
+92,2024-03-24 03:00:00,,Garbage,19.058427328910554,72.98881792295914,Chembur,Open,Citizen reported flooding in Chembur.
+93,2024-01-25 06:00:00,2024-01-27 16:00:00,Tree Fallen,19.068141186512058,72.99309952862765,Ghatkopar,Open,Citizen reported garbage in Ghatkopar.
+94,2024-02-04 04:00:00,2024-02-07 07:00:00,Flooding,19.1258891413904,72.81072181485851,Dadar,In Progress,Citizen reported garbage in Dadar.
+95,2024-01-22 04:00:00,2024-01-26 07:00:00,Road Damage,19.083234804282064,72.919225369082,Goregaon,In Progress,Citizen reported tree fallen in Goregaon.
+96,2024-03-18 12:00:00,2024-03-23 04:00:00,Flooding,19.117705027744222,72.88576596722808,Sion,Open,Citizen reported flooding in Sion.
+97,2024-03-22 22:00:00,2024-03-27 01:00:00,Water Leakage,19.04155758116471,72.84220503906107,Bandra,Open,Citizen reported water leakage in Bandra.
+98,2024-02-17 02:00:00,,Noise Complaint,19.000535144520576,72.89010074092354,Chembur,Open,Citizen reported streetlight issue in Chembur.
+99,2024-01-25 14:00:00,2024-01-29 09:00:00,Noise Complaint,19.171921346268103,72.8142359520307,Goregaon,Resolved,Citizen reported flooding in Goregaon.
+100,2024-02-26 10:00:00,2024-02-27 13:00:00,Noise Complaint,19.085027793220842,72.90891247574211,Dadar,Open,Citizen reported garbage in Dadar.
+101,2024-01-06 02:00:00,2024-01-07 19:00:00,Tree Fallen,19.11900880746388,72.964848060264,Malad,Open,Citizen reported tree fallen in Malad.
+102,2024-02-28 18:00:00,2024-03-01 23:00:00,Tree Fallen,19.18853524814881,72.90009443542358,Chembur,Open,Citizen reported flooding in Chembur.
+103,2024-01-04 09:00:00,2024-01-08 09:00:00,Streetlight Issue,19.06446431667166,72.8500735804824,Bandra,Resolved,Citizen reported flooding in Bandra.
+104,2024-02-20 02:00:00,2024-02-24 05:00:00,Water Leakage,19.134456316860646,72.8539022051934,Andheri West,In Progress,Citizen reported road damage in Andheri West.
+105,2024-02-25 14:00:00,2024-02-27 03:00:00,Garbage,19.036297829444624,72.91706592505557,Chembur,In Progress,Citizen reported illegal parking in Chembur.
+106,2024-02-04 20:00:00,2024-02-08 11:00:00,Tree Fallen,19.020919976916513,72.83216497053176,Worli,In Progress,Citizen reported sewage overflow in Worli.
+107,2024-03-10 10:00:00,2024-03-10 16:00:00,Garbage,19.090965181720346,72.86290343143403,Kurla,In Progress,Citizen reported road damage in Kurla.
+108,2024-03-11 09:00:00,2024-03-14 23:00:00,Streetlight Issue,19.17387349686413,72.89239526899642,Andheri West,Resolved,Citizen reported illegal parking in Andheri West.
+109,2024-02-23 03:00:00,2024-02-26 13:00:00,Road Damage,19.088408191144453,72.81032235503727,Ghatkopar,Open,Citizen reported noise complaint in Ghatkopar.
+110,2024-02-07 09:00:00,2024-02-10 01:00:00,Water Leakage,19.024285216672524,72.99462936316434,Goregaon,In Progress,Citizen reported road damage in Goregaon.
+111,2024-01-02 04:00:00,2024-01-02 17:00:00,Tree Fallen,19.044940131891156,72.9682811363234,Bandra Kurla Complex,Open,Citizen reported water leakage in Bandra Kurla Complex.
+112,2024-02-12 12:00:00,2024-02-14 03:00:00,Tree Fallen,19.101774403013902,72.85468497934265,Chembur,Open,Citizen reported tree fallen in Chembur.
+113,2024-02-17 00:00:00,2024-02-18 02:00:00,Garbage,19.18437362998631,72.90164817831858,Dadar,In Progress,Citizen reported sewage overflow in Dadar.
+114,2024-01-30 00:00:00,2024-02-01 18:00:00,Flooding,19.05343453261338,72.80051305187172,Malad,Resolved,Citizen reported tree fallen in Malad.
+115,2024-03-14 20:00:00,2024-03-17 18:00:00,Sewage Overflow,19.096868277110342,72.86648799114215,Juhu,In Progress,Citizen reported illegal parking in Juhu.
+116,2024-03-15 04:00:00,2024-03-18 23:00:00,Pothole,19.04776110883325,72.87659416978592,Worli,In Progress,Citizen reported tree fallen in Worli.
+117,2024-03-01 04:00:00,2024-03-03 06:00:00,Tree Fallen,19.077215750498198,72.9327377658969,Dadar,Open,Citizen reported water leakage in Dadar.
+118,2024-02-12 20:00:00,2024-02-14 16:00:00,Garbage,19.173940062672443,72.97483807481086,Lower Parel,Resolved,Citizen reported tree fallen in Lower Parel.
+119,2024-01-02 07:00:00,2024-01-04 13:00:00,Tree Fallen,19.174186594269845,72.99399135880822,Bandra,In Progress,Citizen reported illegal parking in Bandra.
+120,2024-02-23 04:00:00,2024-02-26 17:00:00,Sewage Overflow,19.01606306411589,72.86571311779669,Juhu,In Progress,Citizen reported tree fallen in Juhu.
+121,2024-03-15 10:00:00,2024-03-18 19:00:00,Streetlight Issue,19.013684149436312,72.92623220337093,Malad,Resolved,Citizen reported garbage in Malad.
+122,2024-02-07 00:00:00,2024-02-11 03:00:00,Water Leakage,19.126749565756157,72.97451584652141,Lower Parel,Resolved,Citizen reported noise complaint in Lower Parel.
+123,2024-03-18 02:00:00,,Illegal Parking,19.06487493335626,72.811223845621,Borivali,In Progress,Citizen reported water leakage in Borivali.
+124,2024-01-21 20:00:00,2024-01-24 22:00:00,Garbage,19.136360074270545,72.83601137723026,Colaba,Resolved,Citizen reported sewage overflow in Colaba.
+125,2024-02-22 21:00:00,2024-02-25 14:00:00,Noise Complaint,19.18256580320471,72.8286235440257,Lower Parel,In Progress,Citizen reported noise complaint in Lower Parel.
+126,2024-02-26 21:00:00,,Water Leakage,19.16092661539503,72.98024188471977,Juhu,Open,Citizen reported tree fallen in Juhu.
+127,2024-03-21 15:00:00,2024-03-24 20:00:00,Tree Fallen,19.059830849824756,72.99240581456469,Ghatkopar,In Progress,Citizen reported streetlight issue in Ghatkopar.
+128,2024-02-02 19:00:00,2024-02-03 10:00:00,Noise Complaint,19.047441140385516,72.91438453847015,Sion,Resolved,Citizen reported noise complaint in Sion.
+129,2024-01-02 20:00:00,2024-01-06 10:00:00,Flooding,19.079161148182273,72.8016195931523,Andheri West,Resolved,Citizen reported tree fallen in Andheri West.
+130,2024-03-12 01:00:00,2024-03-13 15:00:00,Streetlight Issue,19.155148195920678,72.84602367819409,Borivali,Resolved,Citizen reported streetlight issue in Borivali.
+131,2024-02-22 23:00:00,2024-02-27 01:00:00,Garbage,19.144185675334143,72.93183630806335,Dadar,Resolved,Citizen reported pothole in Dadar.
+132,2024-01-27 08:00:00,2024-01-27 14:00:00,Noise Complaint,19.11591476107368,72.94647195358785,Bandra,In Progress,Citizen reported sewage overflow in Bandra.
+133,2024-01-15 23:00:00,2024-01-20 05:00:00,Road Damage,19.107881551796883,72.99429791624226,Vikhroli,In Progress,Citizen reported water leakage in Vikhroli.
+134,2024-01-22 22:00:00,2024-01-25 13:00:00,Garbage,19.193476815233364,72.8590282898345,Kurla,In Progress,Citizen reported garbage in Kurla.
+135,2024-01-13 00:00:00,2024-01-14 06:00:00,Road Damage,19.172028119379764,72.9448433424151,CST Fort,In Progress,Citizen reported garbage in CST Fort.
+136,2024-03-08 11:00:00,2024-03-09 22:00:00,Flooding,19.10731446165381,72.89095720554677,Ghatkopar,In Progress,Citizen reported illegal parking in Ghatkopar.
+137,2024-01-10 05:00:00,2024-01-12 19:00:00,Illegal Parking,19.005004929929296,72.97684696904297,Juhu,Resolved,Citizen reported streetlight issue in Juhu.
+138,2024-02-25 06:00:00,,Sewage Overflow,19.16477107027809,72.98187752768557,Malad,Open,Citizen reported water leakage in Malad.
+139,2024-01-04 20:00:00,2024-01-06 12:00:00,Road Damage,19.199185474951005,72.82322409614503,Goregaon,Open,Citizen reported sewage overflow in Goregaon.
+140,2024-02-08 17:00:00,2024-02-12 18:00:00,Water Leakage,19.139296798327525,72.90803849908579,Sion,In Progress,Citizen reported garbage in Sion.
+141,2024-03-12 03:00:00,2024-03-14 09:00:00,Streetlight Issue,19.18781061314273,72.85594802801715,Borivali,In Progress,Citizen reported tree fallen in Borivali.
+142,2024-03-22 02:00:00,2024-03-24 02:00:00,Illegal Parking,19.019870924921225,72.93713605309625,Juhu,Open,Citizen reported sewage overflow in Juhu.
+143,2024-01-24 13:00:00,2024-01-25 06:00:00,Streetlight Issue,19.189802157652426,72.96483821638631,Bandra,Resolved,Citizen reported flooding in Bandra.
+144,2024-03-23 20:00:00,,Flooding,19.157358918090925,72.8487137794328,Dadar,Open,Citizen reported garbage in Dadar.
+145,2024-03-11 19:00:00,2024-03-12 23:00:00,Illegal Parking,19.117276616716314,72.96261059622421,Goregaon,Open,Citizen reported flooding in Goregaon.
+146,2024-01-01 05:00:00,2024-01-02 01:00:00,Garbage,19.197505460873234,72.90804309137263,Colaba,Resolved,Citizen reported pothole in Colaba.
+147,2024-01-12 05:00:00,,Pothole,19.157996932846952,72.84758632121809,Kurla,Open,Citizen reported noise complaint in Kurla.
+148,2024-01-05 11:00:00,2024-01-07 18:00:00,Tree Fallen,19.105217105319575,72.9491330550068,Chembur,In Progress,Citizen reported road damage in Chembur.
+149,2024-02-20 15:00:00,2024-02-23 09:00:00,Noise Complaint,19.044309951283658,72.92302136725688,Vikhroli,In Progress,Citizen reported pothole in Vikhroli.
+150,2024-01-06 04:00:00,2024-01-10 18:00:00,Tree Fallen,19.08032345090251,72.93721949921245,Chembur,Open,Citizen reported garbage in Chembur.
+151,2024-01-28 11:00:00,2024-01-28 21:00:00,Road Damage,19.02523831766101,72.92486349885624,Sion,Resolved,Citizen reported illegal parking in Sion.
+152,2024-02-02 12:00:00,2024-02-05 09:00:00,Garbage,19.058979549189978,72.90111021489713,Worli,Resolved,Citizen reported garbage in Worli.
+153,2024-03-13 18:00:00,2024-03-18 12:00:00,Sewage Overflow,19.15379254602095,72.94416798333151,Powai,In Progress,Citizen reported streetlight issue in Powai.
+154,2024-02-05 07:00:00,2024-02-07 19:00:00,Sewage Overflow,19.07974603685139,72.9459225015269,Kurla,In Progress,Citizen reported noise complaint in Kurla.
+155,2024-02-01 22:00:00,2024-02-05 15:00:00,Garbage,19.184597007146877,72.81342666162733,Bandra,In Progress,Citizen reported garbage in Bandra.
+156,2024-03-04 12:00:00,2024-03-08 21:00:00,Road Damage,19.02602309071477,72.81199619559416,Juhu,In Progress,Citizen reported garbage in Juhu.
+157,2024-02-05 01:00:00,2024-02-08 16:00:00,Noise Complaint,19.188225973770447,72.88458737115278,Andheri West,Resolved,Citizen reported noise complaint in Andheri West.
+158,2024-01-31 00:00:00,2024-02-02 18:00:00,Garbage,19.0425477611344,72.93134726059763,Goregaon,In Progress,Citizen reported road damage in Goregaon.
+159,2024-02-01 08:00:00,2024-02-02 21:00:00,Flooding,19.114820000866292,72.96144427423046,Juhu,Resolved,Citizen reported road damage in Juhu.
+160,2024-01-03 05:00:00,2024-01-06 19:00:00,Noise Complaint,19.165892157991934,72.85348954503083,Colaba,Resolved,Citizen reported noise complaint in Colaba.
+161,2024-03-19 15:00:00,2024-03-19 17:00:00,Garbage,19.036281111642513,72.8286502980684,CST Fort,Open,Citizen reported pothole in CST Fort.
+162,2024-01-08 19:00:00,2024-01-10 00:00:00,Illegal Parking,19.0752388811407,72.8907291581346,Colaba,In Progress,Citizen reported illegal parking in Colaba.
+163,2024-03-07 06:00:00,2024-03-10 12:00:00,Flooding,19.016991407995437,72.8105217652851,Colaba,Open,Citizen reported garbage in Colaba.
+164,2024-01-24 05:00:00,2024-01-26 13:00:00,Streetlight Issue,19.0971323409782,72.88840883733955,Ghatkopar,Resolved,Citizen reported garbage in Ghatkopar.
+165,2024-01-30 10:00:00,2024-02-01 00:00:00,Noise Complaint,19.135643578586706,72.91862685007845,Vikhroli,Open,Citizen reported streetlight issue in Vikhroli.
+166,2024-02-03 17:00:00,2024-02-04 02:00:00,Water Leakage,19.001537417179975,72.86028387240368,Powai,In Progress,Citizen reported noise complaint in Powai.
+167,2024-01-28 23:00:00,2024-01-31 16:00:00,Road Damage,19.149402824685954,72.83513896037516,CST Fort,Resolved,Citizen reported streetlight issue in CST Fort.
+168,2024-02-12 16:00:00,2024-02-16 07:00:00,Sewage Overflow,19.161240037313352,72.81441509931842,Andheri West,Open,Citizen reported tree fallen in Andheri West.
+169,2024-03-19 14:00:00,,Sewage Overflow,19.062612126135466,72.88585685726017,CST Fort,In Progress,Citizen reported garbage in CST Fort.
+170,2024-02-04 13:00:00,,Illegal Parking,19.064953635889104,72.96026443086208,Lower Parel,Open,Citizen reported sewage overflow in Lower Parel.
+171,2024-03-13 01:00:00,2024-03-15 10:00:00,Noise Complaint,19.11777425766058,72.90479250860012,CST Fort,Resolved,Citizen reported illegal parking in CST Fort.
+172,2024-01-19 21:00:00,2024-01-20 20:00:00,Road Damage,19.015275875494606,72.92664493339363,Vikhroli,Open,Citizen reported illegal parking in Vikhroli.
+173,2024-01-30 23:00:00,2024-02-04 09:00:00,Water Leakage,19.129088595233913,72.82953796719949,Bandra Kurla Complex,In Progress,Citizen reported streetlight issue in Bandra Kurla Complex.
+174,2024-01-15 19:00:00,2024-01-19 22:00:00,Tree Fallen,19.151830476009113,72.81507065471581,Chembur,Resolved,Citizen reported flooding in Chembur.
+175,2024-02-08 07:00:00,2024-02-13 01:00:00,Illegal Parking,19.11289835668056,72.92705966381212,Kurla,Open,Citizen reported tree fallen in Kurla.
+176,2024-01-06 19:00:00,2024-01-10 05:00:00,Illegal Parking,19.060564087027803,72.85493473349723,Andheri West,Resolved,Citizen reported garbage in Andheri West.
+177,2024-01-27 11:00:00,2024-01-27 17:00:00,Garbage,19.01137801016679,72.96633932633262,Bandra,Resolved,Citizen reported flooding in Bandra.
+178,2024-02-13 06:00:00,2024-02-16 10:00:00,Tree Fallen,19.11086327426766,72.95836355945306,Andheri West,Resolved,Citizen reported streetlight issue in Andheri West.
+179,2024-01-28 10:00:00,2024-01-31 04:00:00,Illegal Parking,19.030172215339128,72.81237474002022,Bandra Kurla Complex,Resolved,Citizen reported garbage in Bandra Kurla Complex.
+180,2024-02-13 01:00:00,2024-02-13 08:00:00,Road Damage,19.049548744719658,72.88755165486184,Lower Parel,Resolved,Citizen reported flooding in Lower Parel.
+181,2024-01-14 13:00:00,2024-01-19 12:00:00,Flooding,19.056578715722882,72.88175387944946,Kurla,Open,Citizen reported illegal parking in Kurla.
+182,2024-01-06 14:00:00,2024-01-09 15:00:00,Illegal Parking,19.135675868968015,72.85682939477562,Dadar,Open,Citizen reported flooding in Dadar.
+183,2024-02-26 15:00:00,2024-02-28 13:00:00,Water Leakage,19.062046347510364,72.93121094360721,CST Fort,Resolved,Citizen reported garbage in CST Fort.
+184,2024-01-27 10:00:00,2024-01-30 22:00:00,Garbage,19.15833239157271,72.96263695676296,Vikhroli,Resolved,Citizen reported sewage overflow in Vikhroli.
+185,2024-02-13 09:00:00,2024-02-15 09:00:00,Tree Fallen,19.061773214012778,72.99023386271922,Kurla,Open,Citizen reported streetlight issue in Kurla.
+186,2024-01-12 17:00:00,2024-01-14 08:00:00,Road Damage,19.168885677737176,72.82022815273358,Juhu,Open,Citizen reported illegal parking in Juhu.
+187,2024-03-15 18:00:00,2024-03-16 12:00:00,Flooding,19.119449288214327,72.83085055226422,Colaba,Open,Citizen reported tree fallen in Colaba.
+188,2024-01-04 17:00:00,2024-01-08 09:00:00,Tree Fallen,19.14391713475813,72.99391772068172,Malad,Open,Citizen reported road damage in Malad.
+189,2024-01-21 09:00:00,2024-01-25 18:00:00,Illegal Parking,19.15687404791864,72.9807948676275,Powai,Resolved,Citizen reported flooding in Powai.
+190,2024-02-07 14:00:00,2024-02-09 04:00:00,Water Leakage,19.155624807449986,72.90058133829751,Worli,Open,Citizen reported flooding in Worli.
+191,2024-01-12 19:00:00,2024-01-13 03:00:00,Garbage,19.12823580724089,72.97482338901044,Juhu,Resolved,Citizen reported road damage in Juhu.
+192,2024-03-13 15:00:00,2024-03-14 03:00:00,Water Leakage,19.15262336605834,72.85455825991826,Vikhroli,In Progress,Citizen reported garbage in Vikhroli.
+193,2024-03-21 18:00:00,2024-03-26 04:00:00,Sewage Overflow,19.090225598044142,72.86991701562772,Andheri East,Open,Citizen reported sewage overflow in Andheri East.
+194,2024-02-12 20:00:00,2024-02-14 23:00:00,Illegal Parking,19.19890507024766,72.87498253468355,Andheri East,Open,Citizen reported illegal parking in Andheri East.
+195,2024-03-08 12:00:00,2024-03-08 18:00:00,Tree Fallen,19.057375879462654,72.96595231663056,Dadar,In Progress,Citizen reported flooding in Dadar.
+196,2024-01-01 10:00:00,2024-01-01 14:00:00,Flooding,19.051184785687408,72.96699261985647,Juhu,Resolved,Citizen reported sewage overflow in Juhu.
+197,2024-01-10 11:00:00,2024-01-11 19:00:00,Flooding,19.060230238917242,72.80954988932376,Worli,In Progress,Citizen reported garbage in Worli.
+198,2024-01-10 11:00:00,2024-01-13 04:00:00,Flooding,19.119347808563788,72.80328707044117,Vikhroli,Open,Citizen reported water leakage in Vikhroli.
+199,2024-01-25 20:00:00,2024-01-29 04:00:00,Garbage,19.070563207925208,72.91413274320448,Colaba,Resolved,Citizen reported illegal parking in Colaba.
+200,2024-01-06 18:00:00,2024-01-09 17:00:00,Pothole,19.101465539315956,72.9976662971193,Juhu,In Progress,Citizen reported tree fallen in Juhu.
+201,2024-01-04 17:00:00,2024-01-06 18:00:00,Illegal Parking,19.050730052213844,72.80324844622179,Bandra,Open,Citizen reported garbage in Bandra.
+202,2024-03-06 20:00:00,2024-03-10 22:00:00,Illegal Parking,19.066503721674398,72.80886713765904,Juhu,Resolved,Citizen reported water leakage in Juhu.
+203,2024-03-11 20:00:00,2024-03-14 09:00:00,Water Leakage,19.19616383715777,72.89570623432358,Colaba,Open,Citizen reported tree fallen in Colaba.
+204,2024-01-04 03:00:00,2024-01-04 10:00:00,Noise Complaint,19.15822184264581,72.97715807712362,Kurla,Resolved,Citizen reported sewage overflow in Kurla.
+205,2024-03-10 13:00:00,2024-03-11 23:00:00,Illegal Parking,19.007324154307383,72.92938009976015,Malad,Open,Citizen reported illegal parking in Malad.
+206,2024-01-24 07:00:00,2024-01-26 08:00:00,Sewage Overflow,19.087390276624987,72.88000435492889,Lower Parel,In Progress,Citizen reported water leakage in Lower Parel.
+207,2024-02-12 08:00:00,2024-02-14 09:00:00,Sewage Overflow,19.184862093325393,72.90385517070699,Bandra,Open,Citizen reported sewage overflow in Bandra.
+208,2024-02-21 09:00:00,2024-02-22 10:00:00,Illegal Parking,19.109094879468927,72.86424228564292,Bandra,Resolved,Citizen reported noise complaint in Bandra.
+209,2024-01-27 03:00:00,2024-01-31 00:00:00,Tree Fallen,19.085223214576608,72.93795296168909,Borivali,Open,Citizen reported illegal parking in Borivali.
+210,2024-02-22 11:00:00,2024-02-24 00:00:00,Garbage,19.127893862098496,72.95829556576595,Andheri West,Resolved,Citizen reported sewage overflow in Andheri West.
+211,2024-02-01 00:00:00,2024-02-05 01:00:00,Flooding,19.135882121562936,72.99055787925592,Dadar,Resolved,Citizen reported tree fallen in Dadar.
+212,2024-01-03 23:00:00,2024-01-05 07:00:00,Flooding,19.155703074701375,72.87326569462142,CST Fort,Open,Citizen reported flooding in CST Fort.
+213,2024-01-14 02:00:00,2024-01-16 03:00:00,Water Leakage,19.074402675694138,72.9526168943597,Sion,Resolved,Citizen reported illegal parking in Sion.
+214,2024-02-03 23:00:00,2024-02-05 12:00:00,Tree Fallen,19.04992233061868,72.822689722517,Colaba,Resolved,Citizen reported sewage overflow in Colaba.
+215,2024-03-18 22:00:00,2024-03-20 09:00:00,Flooding,19.154992896706297,72.94080756224136,Powai,In Progress,Citizen reported tree fallen in Powai.
+216,2024-01-18 01:00:00,2024-01-22 16:00:00,Garbage,19.01481040783531,72.83453127279681,Lower Parel,Resolved,Citizen reported illegal parking in Lower Parel.
+217,2024-02-26 23:00:00,2024-02-27 09:00:00,Water Leakage,19.10999942949738,72.85807245655556,Malad,Resolved,Citizen reported water leakage in Malad.
+218,2024-03-08 17:00:00,2024-03-09 23:00:00,Streetlight Issue,19.02427249101569,72.84019607423554,Dadar,In Progress,Citizen reported pothole in Dadar.
+219,2024-01-31 19:00:00,2024-02-02 20:00:00,Flooding,19.093481167858336,72.99660239152855,Dadar,Open,Citizen reported garbage in Dadar.
+220,2024-01-27 09:00:00,2024-01-31 06:00:00,Flooding,19.143773931978142,72.90513913096606,Worli,Open,Citizen reported water leakage in Worli.
+221,2024-03-23 23:00:00,2024-03-24 10:00:00,Water Leakage,19.0899948991326,72.93602179812991,Borivali,Resolved,Citizen reported flooding in Borivali.
+222,2024-01-16 12:00:00,2024-01-17 06:00:00,Garbage,19.086523657296397,72.98214245418937,Andheri West,Resolved,Citizen reported water leakage in Andheri West.
+223,2024-01-26 22:00:00,2024-01-28 17:00:00,Noise Complaint,19.186947567327817,72.8450940569431,Vikhroli,Open,Citizen reported noise complaint in Vikhroli.
+224,2024-01-17 18:00:00,2024-01-20 18:00:00,Garbage,19.054890206642703,72.92500447228971,Juhu,Resolved,Citizen reported water leakage in Juhu.
+225,2024-02-20 12:00:00,2024-02-21 09:00:00,Flooding,19.03424012461116,72.92489583748673,Kurla,Open,Citizen reported pothole in Kurla.
+226,2024-01-07 22:00:00,,Flooding,19.128290746764872,72.91535424629548,Powai,In Progress,Citizen reported flooding in Powai.
+227,2024-02-24 12:00:00,,Tree Fallen,19.17779937628979,72.90911549670945,Malad,Open,Citizen reported sewage overflow in Malad.
+228,2024-01-26 09:00:00,2024-01-30 03:00:00,Tree Fallen,19.011982606586933,72.88792109998408,Chembur,Open,Citizen reported illegal parking in Chembur.
+229,2024-02-21 18:00:00,2024-02-26 10:00:00,Sewage Overflow,19.14367257702249,72.94683995096091,Borivali,Open,Citizen reported illegal parking in Borivali.
+230,2024-02-13 22:00:00,2024-02-15 16:00:00,Streetlight Issue,19.048347572187293,72.8245043818168,Lower Parel,Open,Citizen reported garbage in Lower Parel.
+231,2024-01-05 07:00:00,2024-01-07 10:00:00,Illegal Parking,19.172832770072485,72.88362694866697,Colaba,Resolved,Citizen reported illegal parking in Colaba.
+232,2024-01-17 04:00:00,2024-01-19 21:00:00,Tree Fallen,19.199193882219085,72.89336302354747,Malad,Open,Citizen reported garbage in Malad.
+233,2024-03-21 15:00:00,2024-03-24 03:00:00,Pothole,19.193337326110495,72.84302888450524,Borivali,Open,Citizen reported noise complaint in Borivali.
+234,2024-02-12 05:00:00,2024-02-16 18:00:00,Pothole,19.130852007377925,72.89411737067364,Juhu,Open,Citizen reported sewage overflow in Juhu.
+235,2024-01-12 10:00:00,2024-01-16 09:00:00,Sewage Overflow,19.07315552795508,72.88065081442286,Andheri West,Open,Citizen reported flooding in Andheri West.
+236,2024-02-17 22:00:00,2024-02-20 22:00:00,Road Damage,19.05772033940782,72.87726976499596,Lower Parel,In Progress,Citizen reported flooding in Lower Parel.
+237,2024-02-28 01:00:00,2024-02-28 19:00:00,Road Damage,19.195016563082756,72.87878074254571,Kurla,In Progress,Citizen reported water leakage in Kurla.
+238,2024-01-17 23:00:00,2024-01-20 04:00:00,Illegal Parking,19.10001558071413,72.80906067049341,Dadar,In Progress,Citizen reported road damage in Dadar.
+239,2024-02-08 23:00:00,2024-02-13 19:00:00,Water Leakage,19.103101146429452,72.8655931695273,Kurla,In Progress,Citizen reported flooding in Kurla.
+240,2024-03-04 02:00:00,2024-03-07 07:00:00,Tree Fallen,19.067274690430335,72.96565787719148,Juhu,Resolved,Citizen reported flooding in Juhu.
+241,2024-01-26 13:00:00,2024-01-26 17:00:00,Flooding,19.073671561973153,72.9347612784946,Worli,In Progress,Citizen reported pothole in Worli.
+242,2024-02-20 22:00:00,2024-02-24 11:00:00,Streetlight Issue,19.156580798286285,72.95523240503441,Sion,Resolved,Citizen reported pothole in Sion.
+243,2024-02-19 19:00:00,2024-02-22 16:00:00,Water Leakage,19.125805048229072,72.92394716110022,CST Fort,Resolved,Citizen reported streetlight issue in CST Fort.
+244,2024-01-03 16:00:00,2024-01-07 11:00:00,Sewage Overflow,19.02197910426674,72.80378747350132,Kurla,Open,Citizen reported sewage overflow in Kurla.
+245,2024-02-28 22:00:00,2024-03-02 16:00:00,Water Leakage,19.15499446036142,72.98410418997943,Andheri West,Resolved,Citizen reported streetlight issue in Andheri West.
+246,2024-02-17 20:00:00,2024-02-21 10:00:00,Tree Fallen,19.09567419666868,72.87536495523713,Colaba,Resolved,Citizen reported illegal parking in Colaba.
+247,2024-02-16 14:00:00,2024-02-20 18:00:00,Flooding,19.173530880690997,72.93614917791382,Ghatkopar,In Progress,Citizen reported streetlight issue in Ghatkopar.
+248,2024-03-22 16:00:00,2024-03-25 17:00:00,Noise Complaint,19.05969983223806,72.98829710926549,Malad,Resolved,Citizen reported streetlight issue in Malad.
+249,2024-02-28 21:00:00,2024-03-01 15:00:00,Noise Complaint,19.095960684640414,72.91209751804725,Ghatkopar,Open,Citizen reported flooding in Ghatkopar.
+250,2024-02-27 17:00:00,2024-03-03 13:00:00,Noise Complaint,19.196032107464273,72.96367549202611,Dadar,Open,Citizen reported noise complaint in Dadar.
+251,2024-03-22 12:00:00,2024-03-24 10:00:00,Streetlight Issue,19.184801926377975,72.93119441011018,Chembur,Open,Citizen reported road damage in Chembur.
+252,2024-01-24 03:00:00,2024-01-27 22:00:00,Streetlight Issue,19.05432429334115,72.82184531631421,Sion,Open,Citizen reported pothole in Sion.
+253,2024-02-27 03:00:00,2024-02-28 09:00:00,Illegal Parking,19.127588914681727,72.8104982213679,Worli,Resolved,Citizen reported tree fallen in Worli.
+254,2024-01-09 13:00:00,2024-01-10 08:00:00,Sewage Overflow,19.001036289281426,72.91007051315592,Colaba,Resolved,Citizen reported tree fallen in Colaba.
+255,2024-02-10 17:00:00,2024-02-14 19:00:00,Garbage,19.192782807778187,72.86423354042383,Andheri West,Resolved,Citizen reported flooding in Andheri West.
+256,2024-01-20 19:00:00,2024-01-24 17:00:00,Sewage Overflow,19.17006662031512,72.80745964931432,Colaba,Open,Citizen reported pothole in Colaba.
+257,2024-03-12 08:00:00,2024-03-15 01:00:00,Pothole,19.037262326384496,72.94980064028819,Malad,Open,Citizen reported noise complaint in Malad.
+258,2024-02-18 11:00:00,2024-02-23 11:00:00,Road Damage,19.1965987776742,72.85691233047001,Juhu,In Progress,Citizen reported water leakage in Juhu.
+259,2024-03-13 14:00:00,2024-03-15 02:00:00,Tree Fallen,19.038562279654762,72.82252935220403,Colaba,Resolved,Citizen reported noise complaint in Colaba.
+260,2024-03-02 07:00:00,2024-03-06 07:00:00,Water Leakage,19.06742243586595,72.85900485153165,Powai,Resolved,Citizen reported sewage overflow in Powai.
+261,2024-03-11 13:00:00,2024-03-13 08:00:00,Water Leakage,19.01734755396967,72.93385117068199,Colaba,In Progress,Citizen reported illegal parking in Colaba.
+262,2024-03-20 20:00:00,2024-03-22 07:00:00,Illegal Parking,19.076714878135206,72.88934710436129,Ghatkopar,In Progress,Citizen reported flooding in Ghatkopar.
+263,2024-03-02 16:00:00,2024-03-04 03:00:00,Garbage,19.130736673414038,72.93855371808455,Andheri West,In Progress,Citizen reported noise complaint in Andheri West.
+264,2024-01-14 15:00:00,2024-01-17 09:00:00,Garbage,19.184621202789423,72.97756028280192,Malad,Resolved,Citizen reported noise complaint in Malad.
+265,2024-02-01 08:00:00,2024-02-02 14:00:00,Flooding,19.191472107371045,72.89563637994704,Lower Parel,In Progress,Citizen reported sewage overflow in Lower Parel.
+266,2024-02-29 21:00:00,2024-03-03 11:00:00,Streetlight Issue,19.151470104660866,72.960398998356,Powai,Resolved,Citizen reported flooding in Powai.
+267,2024-03-15 12:00:00,2024-03-18 09:00:00,Flooding,19.089349595499296,72.94075322503117,Bandra,Open,Citizen reported pothole in Bandra.
+268,2024-03-11 17:00:00,2024-03-14 11:00:00,Illegal Parking,19.04043135579333,72.9073320316521,Colaba,Resolved,Citizen reported tree fallen in Colaba.
+269,2024-01-10 22:00:00,2024-01-14 19:00:00,Tree Fallen,19.116629535688205,72.81818832889033,Vikhroli,Open,Citizen reported tree fallen in Vikhroli.
+270,2024-01-12 06:00:00,2024-01-14 18:00:00,Pothole,19.112782237019744,72.91175943979975,Malad,In Progress,Citizen reported noise complaint in Malad.
+271,2024-03-10 16:00:00,,Illegal Parking,19.043580261734594,72.81460590518309,Worli,Resolved,Citizen reported garbage in Worli.
+272,2024-02-16 04:00:00,2024-02-21 00:00:00,Noise Complaint,19.013803829232064,72.98675511251699,Andheri West,In Progress,Citizen reported water leakage in Andheri West.
+273,2024-03-06 14:00:00,2024-03-10 02:00:00,Illegal Parking,19.19566665698482,72.92917616361943,Worli,In Progress,Citizen reported tree fallen in Worli.
+274,2024-03-15 04:00:00,2024-03-17 06:00:00,Water Leakage,19.075129106760397,72.9365460708203,Juhu,Resolved,Citizen reported illegal parking in Juhu.
+275,2024-01-11 02:00:00,2024-01-14 00:00:00,Pothole,19.078611726356808,72.82546941746452,Goregaon,Open,Citizen reported noise complaint in Goregaon.
+276,2024-02-09 12:00:00,2024-02-12 11:00:00,Streetlight Issue,19.08482560594668,72.87585529360676,Goregaon,In Progress,Citizen reported illegal parking in Goregaon.
+277,2024-01-14 05:00:00,2024-01-18 23:00:00,Flooding,19.145004789181783,72.8225689277533,Worli,Open,Citizen reported streetlight issue in Worli.
+278,2024-01-18 14:00:00,,Streetlight Issue,19.118788829495873,72.88928821324971,Andheri West,Resolved,Citizen reported pothole in Andheri West.
+279,2024-02-04 07:00:00,2024-02-07 06:00:00,Water Leakage,19.04345384203551,72.972746048534,Andheri West,Resolved,Citizen reported noise complaint in Andheri West.
+280,2024-01-20 23:00:00,2024-01-24 22:00:00,Streetlight Issue,19.115222067116058,72.91549496292757,Kurla,In Progress,Citizen reported water leakage in Kurla.
+281,2024-02-26 08:00:00,2024-02-28 14:00:00,Water Leakage,19.060100190751484,72.81219152742135,Sion,Resolved,Citizen reported sewage overflow in Sion.
+282,2024-02-17 10:00:00,2024-02-19 08:00:00,Illegal Parking,19.188317281966384,72.93426850494915,Vikhroli,Resolved,Citizen reported sewage overflow in Vikhroli.
+283,2024-02-04 20:00:00,2024-02-06 22:00:00,Streetlight Issue,19.03677579574945,72.90758565287815,Goregaon,In Progress,Citizen reported water leakage in Goregaon.
+284,2024-03-09 18:00:00,2024-03-10 03:00:00,Road Damage,19.11247718991738,72.99355723770933,Juhu,Open,Citizen reported sewage overflow in Juhu.
+285,2024-01-21 17:00:00,2024-01-23 13:00:00,Garbage,19.12934117030959,72.98444522090224,Borivali,Resolved,Citizen reported streetlight issue in Borivali.
+286,2024-01-05 09:00:00,2024-01-09 01:00:00,Streetlight Issue,19.120993889276566,72.8079095108414,Bandra,Resolved,Citizen reported road damage in Bandra.
+287,2024-01-19 12:00:00,2024-01-24 05:00:00,Streetlight Issue,19.181406565506702,72.86063760512623,Andheri East,Open,Citizen reported garbage in Andheri East.
+288,2024-03-04 17:00:00,2024-03-07 08:00:00,Sewage Overflow,19.182888259355117,72.93912525714099,Powai,Open,Citizen reported road damage in Powai.
+289,2024-01-28 10:00:00,2024-01-30 12:00:00,Noise Complaint,19.09325009216912,72.92974426799901,Malad,In Progress,Citizen reported road damage in Malad.
+290,2024-03-16 07:00:00,2024-03-16 21:00:00,Streetlight Issue,19.160563324364006,72.94448271463735,Kurla,In Progress,Citizen reported illegal parking in Kurla.
+291,2024-02-05 07:00:00,,Noise Complaint,19.172816968293898,72.9482504757433,Andheri East,Resolved,Citizen reported flooding in Andheri East.
+292,2024-02-19 10:00:00,2024-02-21 01:00:00,Flooding,19.03048228203683,72.86597305719557,CST Fort,Open,Citizen reported tree fallen in CST Fort.
+293,2024-02-16 23:00:00,2024-02-20 16:00:00,Tree Fallen,19.0675128568073,72.95267212513326,Chembur,In Progress,Citizen reported water leakage in Chembur.
+294,2024-03-03 12:00:00,2024-03-04 11:00:00,Road Damage,19.027991705716122,72.90930926574515,Colaba,Resolved,Citizen reported pothole in Colaba.
+295,2024-02-14 17:00:00,,Pothole,19.169339476636544,72.98903762224018,Andheri West,In Progress,Citizen reported water leakage in Andheri West.
+296,2024-03-12 21:00:00,2024-03-13 07:00:00,Tree Fallen,19.14143391274069,72.80182829233813,Vikhroli,In Progress,Citizen reported pothole in Vikhroli.
+297,2024-02-22 17:00:00,2024-02-26 01:00:00,Pothole,19.182550290946967,72.93185686839797,Andheri East,Resolved,Citizen reported road damage in Andheri East.
+298,2024-02-05 02:00:00,,Pothole,19.10588352936833,72.85494814743956,Malad,Resolved,Citizen reported sewage overflow in Malad.
+299,2024-03-09 19:00:00,2024-03-10 19:00:00,Streetlight Issue,19.0214032857389,72.81926277805027,Dadar,Open,Citizen reported flooding in Dadar.
+300,2024-02-14 22:00:00,2024-02-16 21:00:00,Sewage Overflow,19.05346494733533,72.8793792844996,Borivali,In Progress,Citizen reported flooding in Borivali.
+301,2024-01-21 18:00:00,2024-01-23 00:00:00,Pothole,19.059994928067983,72.96561241574267,Bandra,Open,Citizen reported sewage overflow in Bandra.
+302,2024-02-02 08:00:00,2024-02-04 22:00:00,Garbage,19.011222987825793,72.80189003453083,Colaba,In Progress,Citizen reported sewage overflow in Colaba.
+303,2024-02-25 00:00:00,2024-02-28 02:00:00,Pothole,19.195465844657956,72.9947679491272,Vikhroli,Open,Citizen reported streetlight issue in Vikhroli.
+304,2024-03-17 21:00:00,2024-03-22 16:00:00,Noise Complaint,19.113356829398125,72.85421901054168,Bandra,Resolved,Citizen reported flooding in Bandra.
+305,2024-02-26 03:00:00,,Flooding,19.18575327225093,72.86289693864532,Powai,Open,Citizen reported sewage overflow in Powai.
+306,2024-03-20 06:00:00,,Road Damage,19.03249005014294,72.84809443886085,CST Fort,In Progress,Citizen reported sewage overflow in CST Fort.
+307,2024-03-05 11:00:00,2024-03-09 18:00:00,Illegal Parking,19.19769559158282,72.94483271401886,Vikhroli,Open,Citizen reported garbage in Vikhroli.
+308,2024-02-07 07:00:00,2024-02-07 18:00:00,Illegal Parking,19.068118549295022,72.95380113067309,CST Fort,Open,Citizen reported noise complaint in CST Fort.
+309,2024-03-07 20:00:00,2024-03-10 12:00:00,Sewage Overflow,19.04562767797084,72.9106075449901,CST Fort,Open,Citizen reported flooding in CST Fort.
+310,2024-02-26 09:00:00,2024-03-01 13:00:00,Garbage,19.12372317805198,72.95961103476054,Bandra,In Progress,Citizen reported water leakage in Bandra.
+311,2024-02-02 10:00:00,2024-02-05 21:00:00,Garbage,19.030855378120624,72.87792439507943,Borivali,Open,Citizen reported pothole in Borivali.
+312,2024-03-21 11:00:00,2024-03-23 11:00:00,Water Leakage,19.152269298240196,72.82044628282264,Bandra,In Progress,Citizen reported tree fallen in Bandra.
+313,2024-02-17 12:00:00,2024-02-19 18:00:00,Garbage,19.020658585468325,72.81792376839208,Juhu,Resolved,Citizen reported flooding in Juhu.
+314,2024-03-07 22:00:00,2024-03-10 01:00:00,Road Damage,19.00246812297679,72.88276201395362,Bandra,Open,Citizen reported flooding in Bandra.
+315,2024-02-14 11:00:00,2024-02-16 13:00:00,Tree Fallen,19.03390034904903,72.85378379270603,Ghatkopar,Open,Citizen reported garbage in Ghatkopar.
+316,2024-01-15 06:00:00,2024-01-17 13:00:00,Noise Complaint,19.059950450784314,72.95653332483309,Borivali,Open,Citizen reported tree fallen in Borivali.
+317,2024-02-20 16:00:00,2024-02-23 04:00:00,Illegal Parking,19.02139447351618,72.86093159915025,CST Fort,Resolved,Citizen reported sewage overflow in CST Fort.
+318,2024-03-09 14:00:00,2024-03-12 00:00:00,Noise Complaint,19.066947244749393,72.9630950940006,Dadar,In Progress,Citizen reported flooding in Dadar.
+319,2024-03-21 20:00:00,2024-03-24 11:00:00,Noise Complaint,19.06283665623909,72.99291492461896,Kurla,Resolved,Citizen reported tree fallen in Kurla.
+320,2024-03-23 13:00:00,2024-03-24 22:00:00,Illegal Parking,19.06517724748858,72.85606002929283,CST Fort,Open,Citizen reported flooding in CST Fort.
+321,2024-01-18 01:00:00,2024-01-21 00:00:00,Tree Fallen,19.03598544252174,72.95352358154967,Andheri East,Resolved,Citizen reported streetlight issue in Andheri East.
+322,2024-02-07 09:00:00,2024-02-11 21:00:00,Tree Fallen,19.13856705586487,72.96379311360089,Worli,Open,Citizen reported noise complaint in Worli.
+323,2024-01-21 15:00:00,2024-01-22 12:00:00,Tree Fallen,19.143047278259886,72.957815352644,Bandra,Resolved,Citizen reported tree fallen in Bandra.
+324,2024-02-19 16:00:00,2024-02-22 10:00:00,Road Damage,19.18469915080129,72.97392674489573,Worli,Open,Citizen reported illegal parking in Worli.
+325,2024-02-29 20:00:00,2024-03-03 18:00:00,Streetlight Issue,19.118763988670974,72.98288024974612,Bandra Kurla Complex,Resolved,Citizen reported illegal parking in Bandra Kurla Complex.
+326,2024-01-15 04:00:00,2024-01-15 11:00:00,Illegal Parking,19.112644058441532,72.92900624078135,CST Fort,In Progress,Citizen reported garbage in CST Fort.
+327,2024-01-01 21:00:00,,Flooding,19.044400215909892,72.94937060552655,Juhu,Resolved,Citizen reported flooding in Juhu.
+328,2024-01-19 20:00:00,2024-01-22 00:00:00,Water Leakage,19.092612641710552,72.93591109750955,Vikhroli,In Progress,Citizen reported pothole in Vikhroli.
+329,2024-02-11 04:00:00,2024-02-13 11:00:00,Illegal Parking,19.184109508934213,72.81717095988402,Dadar,In Progress,Citizen reported illegal parking in Dadar.
+330,2024-02-08 20:00:00,2024-02-11 16:00:00,Tree Fallen,19.09658519975588,72.89523250624183,Lower Parel,In Progress,Citizen reported garbage in Lower Parel.
+331,2024-01-26 14:00:00,,Garbage,19.14215579795105,72.80451702304062,Kurla,Resolved,Citizen reported water leakage in Kurla.
+332,2024-03-20 08:00:00,2024-03-21 17:00:00,Road Damage,19.103198780379376,72.910382057965,Kurla,In Progress,Citizen reported tree fallen in Kurla.
+333,2024-01-20 18:00:00,2024-01-24 04:00:00,Sewage Overflow,19.03689035503028,72.92809577533201,Worli,Open,Citizen reported flooding in Worli.
+334,2024-03-16 08:00:00,2024-03-19 13:00:00,Streetlight Issue,19.08591056822067,72.80089000866522,Powai,In Progress,Citizen reported garbage in Powai.
+335,2024-02-19 06:00:00,2024-02-23 23:00:00,Tree Fallen,19.10737780211413,72.8731586058825,Powai,Open,Citizen reported noise complaint in Powai.
+336,2024-02-27 05:00:00,2024-03-01 02:00:00,Flooding,19.19318327998982,72.86268082201029,CST Fort,In Progress,Citizen reported flooding in CST Fort.
+337,2024-01-10 17:00:00,2024-01-15 07:00:00,Flooding,19.091572117235305,72.83450550260207,Malad,Resolved,Citizen reported garbage in Malad.
+338,2024-02-27 08:00:00,2024-02-28 01:00:00,Water Leakage,19.047714545287757,72.82338978079414,Borivali,Resolved,Citizen reported sewage overflow in Borivali.
+339,2024-02-05 16:00:00,2024-02-08 19:00:00,Water Leakage,19.076741992567538,72.83715073985854,Juhu,Resolved,Citizen reported water leakage in Juhu.
+340,2024-02-11 18:00:00,2024-02-12 19:00:00,Illegal Parking,19.06291600293217,72.89020019414933,Andheri West,Open,Citizen reported tree fallen in Andheri West.
+341,2024-01-12 15:00:00,2024-01-14 18:00:00,Sewage Overflow,19.19276581788299,72.90108760394614,Chembur,Resolved,Citizen reported tree fallen in Chembur.
+342,2024-02-05 11:00:00,2024-02-07 21:00:00,Streetlight Issue,19.097739902387936,72.81653412515729,Andheri East,In Progress,Citizen reported pothole in Andheri East.
+343,2024-01-24 10:00:00,2024-01-26 00:00:00,Road Damage,19.033641795487316,72.89146427745469,Chembur,Resolved,Citizen reported garbage in Chembur.
+344,2024-02-18 20:00:00,2024-02-23 01:00:00,Pothole,19.10862123641861,72.99817872400114,Juhu,Resolved,Citizen reported tree fallen in Juhu.
+345,2024-02-16 14:00:00,2024-02-18 22:00:00,Noise Complaint,19.020483287775498,72.9660141433085,Goregaon,Open,Citizen reported tree fallen in Goregaon.
+346,2024-01-23 10:00:00,2024-01-27 20:00:00,Streetlight Issue,19.01739660119872,72.97305809407526,Bandra Kurla Complex,Open,Citizen reported flooding in Bandra Kurla Complex.
+347,2024-02-28 19:00:00,2024-03-03 15:00:00,Streetlight Issue,19.122052360523895,72.88563341225084,Dadar,Open,Citizen reported pothole in Dadar.
+348,2024-02-18 15:00:00,2024-02-20 04:00:00,Noise Complaint,19.11937153717692,72.83367547292062,Malad,Resolved,Citizen reported noise complaint in Malad.
+349,2024-03-22 06:00:00,2024-03-27 03:00:00,Pothole,19.135859863184663,72.81904503276287,Worli,In Progress,Citizen reported water leakage in Worli.
+350,2024-02-29 20:00:00,2024-03-02 05:00:00,Sewage Overflow,19.02924868868499,72.86441934232187,Goregaon,In Progress,Citizen reported water leakage in Goregaon.
+351,2024-02-19 06:00:00,2024-02-22 16:00:00,Sewage Overflow,19.08284501787301,72.89039834451007,Bandra,Resolved,Citizen reported noise complaint in Bandra.
+352,2024-02-29 06:00:00,2024-03-02 07:00:00,Pothole,19.090939129814885,72.89760889608753,Sion,Resolved,Citizen reported garbage in Sion.
+353,2024-03-03 08:00:00,2024-03-06 19:00:00,Road Damage,19.13282876416637,72.8716445458682,Bandra,In Progress,Citizen reported streetlight issue in Bandra.
+354,2024-03-23 14:00:00,2024-03-24 19:00:00,Illegal Parking,19.098942989511098,72.86457302991799,Malad,Resolved,Citizen reported flooding in Malad.
+355,2024-01-12 03:00:00,2024-01-14 19:00:00,Pothole,19.157660730695337,72.9788309316077,Andheri West,Open,Citizen reported tree fallen in Andheri West.
+356,2024-01-02 09:00:00,2024-01-07 00:00:00,Streetlight Issue,19.031596702994833,72.89130362719398,Worli,Resolved,Citizen reported water leakage in Worli.
+357,2024-03-16 06:00:00,2024-03-17 04:00:00,Illegal Parking,19.17488467385281,72.97531900744738,Bandra,In Progress,Citizen reported garbage in Bandra.
+358,2024-02-01 17:00:00,2024-02-05 06:00:00,Streetlight Issue,19.033105015831868,72.87926831338645,Malad,In Progress,Citizen reported garbage in Malad.
+359,2024-03-01 01:00:00,,Streetlight Issue,19.042684235389242,72.81558774431451,Sion,Resolved,Citizen reported tree fallen in Sion.
+360,2024-01-01 19:00:00,,Water Leakage,19.068714830006822,72.82411875723027,Worli,In Progress,Citizen reported garbage in Worli.
+361,2024-01-20 12:00:00,2024-01-24 11:00:00,Noise Complaint,19.16119136676554,72.82064030664168,Borivali,Open,Citizen reported sewage overflow in Borivali.
+362,2024-03-07 00:00:00,2024-03-11 17:00:00,Garbage,19.026629246237242,72.99858803104928,Dadar,Resolved,Citizen reported flooding in Dadar.
+363,2024-01-01 17:00:00,2024-01-02 16:00:00,Sewage Overflow,19.08801988415597,72.94448640527285,Dadar,Resolved,Citizen reported tree fallen in Dadar.
+364,2024-03-14 09:00:00,2024-03-19 05:00:00,Sewage Overflow,19.020093022495526,72.95048912930959,Sion,In Progress,Citizen reported sewage overflow in Sion.
+365,2024-01-27 20:00:00,2024-01-29 05:00:00,Flooding,19.05539353138897,72.8168497431996,Juhu,Resolved,Citizen reported flooding in Juhu.
+366,2024-01-25 07:00:00,2024-01-29 01:00:00,Streetlight Issue,19.00536488122924,72.96941400417448,Malad,Resolved,Citizen reported flooding in Malad.
+367,2024-02-13 11:00:00,2024-02-15 15:00:00,Tree Fallen,19.059108410248413,72.81091382620305,Goregaon,In Progress,Citizen reported garbage in Goregaon.
+368,2024-01-21 13:00:00,2024-01-24 19:00:00,Illegal Parking,19.014202400339077,72.97774490561739,Andheri East,In Progress,Citizen reported water leakage in Andheri East.
+369,2024-02-03 00:00:00,2024-02-06 02:00:00,Tree Fallen,19.084172706850488,72.90927124423227,Colaba,Open,Citizen reported pothole in Colaba.
+370,2024-02-20 02:00:00,,Sewage Overflow,19.052437055432414,72.80796537238743,Andheri West,Resolved,Citizen reported noise complaint in Andheri West.
+371,2024-02-23 15:00:00,2024-02-27 19:00:00,Road Damage,19.083086398875082,72.9403621277247,Bandra,Resolved,Citizen reported flooding in Bandra.
+372,2024-01-14 00:00:00,2024-01-15 17:00:00,Road Damage,19.015804312395012,72.98418497175454,Dadar,In Progress,Citizen reported sewage overflow in Dadar.
+373,2024-02-20 01:00:00,2024-02-24 13:00:00,Sewage Overflow,19.129967906595848,72.92863091389256,Malad,Resolved,Citizen reported streetlight issue in Malad.
+374,2024-01-05 22:00:00,2024-01-10 22:00:00,Noise Complaint,19.086896717721203,72.89067436845943,Andheri West,Resolved,Citizen reported water leakage in Andheri West.
+375,2024-01-11 04:00:00,,Illegal Parking,19.027442359479515,72.80227012062643,Chembur,Resolved,Citizen reported road damage in Chembur.
+376,2024-03-07 19:00:00,2024-03-09 06:00:00,Garbage,19.033392590838478,72.82538612149622,Ghatkopar,Open,Citizen reported illegal parking in Ghatkopar.
+377,2024-03-09 20:00:00,2024-03-12 17:00:00,Garbage,19.01277439782463,72.9424646496401,Sion,In Progress,Citizen reported tree fallen in Sion.
+378,2024-02-13 14:00:00,2024-02-16 07:00:00,Noise Complaint,19.171871956537494,72.83337627853108,Colaba,Open,Citizen reported flooding in Colaba.
+379,2024-02-27 12:00:00,2024-02-28 19:00:00,Streetlight Issue,19.148155992491283,72.8005137012065,Andheri East,Open,Citizen reported tree fallen in Andheri East.
+380,2024-02-01 01:00:00,2024-02-01 22:00:00,Road Damage,19.03579218675369,72.99206842907888,Andheri West,Resolved,Citizen reported sewage overflow in Andheri West.
+381,2024-01-20 03:00:00,2024-01-22 10:00:00,Flooding,19.18317095297618,72.86398702751288,Bandra,In Progress,Citizen reported garbage in Bandra.
+382,2024-02-12 20:00:00,2024-02-13 04:00:00,Sewage Overflow,19.03586887005446,72.96086760389174,Andheri West,Open,Citizen reported tree fallen in Andheri West.
+383,2024-03-14 21:00:00,2024-03-19 11:00:00,Pothole,19.062139554809484,72.81727710448666,Lower Parel,In Progress,Citizen reported streetlight issue in Lower Parel.
+384,2024-01-25 21:00:00,2024-01-27 13:00:00,Flooding,19.147915197346684,72.8485167987107,Borivali,In Progress,Citizen reported streetlight issue in Borivali.
+385,2024-03-03 12:00:00,2024-03-07 15:00:00,Pothole,19.159194708235752,72.83011327535864,Worli,Open,Citizen reported road damage in Worli.
+386,2024-01-30 13:00:00,2024-02-03 07:00:00,Sewage Overflow,19.175439722850314,72.99019805242868,Andheri East,Resolved,Citizen reported noise complaint in Andheri East.
+387,2024-01-09 20:00:00,2024-01-11 04:00:00,Noise Complaint,19.08396316840057,72.99223701217754,Dadar,Open,Citizen reported pothole in Dadar.
+388,2024-03-19 14:00:00,2024-03-24 04:00:00,Tree Fallen,19.103951843698407,72.94016938193974,Borivali,Resolved,Citizen reported garbage in Borivali.
+389,2024-02-19 13:00:00,,Flooding,19.026702770050193,72.96399257837884,Bandra,Resolved,Citizen reported pothole in Bandra.
+390,2024-02-07 02:00:00,2024-02-07 20:00:00,Sewage Overflow,19.047354346948378,72.85219818778472,Kurla,Resolved,Citizen reported illegal parking in Kurla.
+391,2024-01-28 03:00:00,2024-01-29 10:00:00,Garbage,19.014937487160495,72.84054252525584,Sion,Open,Citizen reported garbage in Sion.
+392,2024-01-15 00:00:00,2024-01-16 18:00:00,Tree Fallen,19.081302510381843,72.907184909818,Powai,In Progress,Citizen reported tree fallen in Powai.
+393,2024-01-23 14:00:00,2024-01-24 03:00:00,Streetlight Issue,19.0315230754131,72.9372109685901,Andheri West,In Progress,Citizen reported water leakage in Andheri West.
+394,2024-01-08 18:00:00,2024-01-10 17:00:00,Noise Complaint,19.079248892535954,72.80979012351808,Malad,Open,Citizen reported pothole in Malad.
+395,2024-03-22 05:00:00,2024-03-24 16:00:00,Tree Fallen,19.11119075230968,72.91002417840042,Bandra Kurla Complex,Open,Citizen reported water leakage in Bandra Kurla Complex.
+396,2024-01-11 08:00:00,,Streetlight Issue,19.166074466378927,72.99651344749672,Dadar,In Progress,Citizen reported illegal parking in Dadar.
+397,2024-02-28 13:00:00,2024-03-03 01:00:00,Pothole,19.01680788484562,72.91722375044051,Bandra,Open,Citizen reported streetlight issue in Bandra.
+398,2024-03-18 00:00:00,2024-03-22 09:00:00,Garbage,19.0257583097994,72.98101559407603,Kurla,Open,Citizen reported tree fallen in Kurla.
+399,2024-01-05 07:00:00,2024-01-08 10:00:00,Pothole,19.086631275447733,72.94488616942614,Chembur,In Progress,Citizen reported sewage overflow in Chembur.
+400,2024-01-15 17:00:00,2024-01-20 15:00:00,Pothole,19.037430222742234,72.85597091085614,Dadar,Resolved,Citizen reported flooding in Dadar.
+401,2024-02-22 15:00:00,2024-02-24 06:00:00,Pothole,19.0997783219993,72.97655571483178,Chembur,Open,Citizen reported noise complaint in Chembur.
+402,2024-02-02 16:00:00,2024-02-03 19:00:00,Road Damage,19.12853050512769,72.9594395883766,Goregaon,Open,Citizen reported sewage overflow in Goregaon.
+403,2024-03-07 17:00:00,2024-03-10 08:00:00,Road Damage,19.10890356120681,72.8969358970881,Sion,In Progress,Citizen reported sewage overflow in Sion.
+404,2024-01-24 01:00:00,2024-01-25 19:00:00,Pothole,19.11942327055189,72.80586069210733,Ghatkopar,In Progress,Citizen reported road damage in Ghatkopar.
+405,2024-01-31 12:00:00,2024-02-01 19:00:00,Noise Complaint,19.1947959723467,72.82002686746098,Goregaon,Resolved,Citizen reported pothole in Goregaon.
+406,2024-03-06 04:00:00,2024-03-07 10:00:00,Illegal Parking,19.115138421723998,72.9965329271516,CST Fort,Open,Citizen reported water leakage in CST Fort.
+407,2024-01-21 04:00:00,2024-01-25 13:00:00,Pothole,19.147621020224133,72.8717566265374,Sion,Resolved,Citizen reported illegal parking in Sion.
+408,2024-03-21 20:00:00,2024-03-22 16:00:00,Road Damage,19.112621778172805,72.83764673298104,Chembur,In Progress,Citizen reported water leakage in Chembur.
+409,2024-02-11 20:00:00,,Road Damage,19.011233595360256,72.92033255728902,Andheri East,In Progress,Citizen reported pothole in Andheri East.
+410,2024-01-29 07:00:00,2024-01-30 10:00:00,Illegal Parking,19.161289082662,72.86815180885336,Colaba,Open,Citizen reported pothole in Colaba.
+411,2024-01-13 14:00:00,2024-01-18 13:00:00,Illegal Parking,19.028330532870243,72.82218411839973,Vikhroli,Open,Citizen reported illegal parking in Vikhroli.
+412,2024-03-01 02:00:00,2024-03-03 06:00:00,Water Leakage,19.11720333263432,72.86731221422816,Kurla,Open,Citizen reported sewage overflow in Kurla.
+413,2024-03-08 13:00:00,2024-03-11 05:00:00,Flooding,19.12983605312896,72.8348405341911,Juhu,In Progress,Citizen reported streetlight issue in Juhu.
+414,2024-02-26 19:00:00,2024-02-27 19:00:00,Water Leakage,19.07567682162944,72.94679899467303,Malad,Open,Citizen reported pothole in Malad.
+415,2024-03-21 23:00:00,2024-03-25 02:00:00,Pothole,19.078320285455522,72.99885662610953,Sion,Open,Citizen reported flooding in Sion.
+416,2024-01-28 03:00:00,2024-01-31 11:00:00,Water Leakage,19.0441790500874,72.91311004922406,Chembur,In Progress,Citizen reported garbage in Chembur.
+417,2024-01-21 07:00:00,2024-01-23 01:00:00,Illegal Parking,19.033577483350317,72.97706405067902,Bandra,In Progress,Citizen reported pothole in Bandra.
+418,2024-01-23 15:00:00,2024-01-27 09:00:00,Pothole,19.013558956012847,72.85133158830854,Bandra Kurla Complex,Open,Citizen reported sewage overflow in Bandra Kurla Complex.
+419,2024-02-07 09:00:00,2024-02-08 08:00:00,Illegal Parking,19.176910399517446,72.89861639869477,CST Fort,Resolved,Citizen reported sewage overflow in CST Fort.
+420,2024-01-09 15:00:00,2024-01-13 21:00:00,Water Leakage,19.172810144093717,72.9301939126227,Goregaon,In Progress,Citizen reported garbage in Goregaon.
+421,2024-03-09 04:00:00,2024-03-10 19:00:00,Garbage,19.004015599666115,72.85222554199645,Bandra Kurla Complex,In Progress,Citizen reported water leakage in Bandra Kurla Complex.
+422,2024-03-16 18:00:00,2024-03-20 17:00:00,Illegal Parking,19.01500048420883,72.98836682870704,Bandra,Resolved,Citizen reported flooding in Bandra.
+423,2024-03-17 05:00:00,2024-03-17 10:00:00,Water Leakage,19.086264666829173,72.93072703505307,Worli,Open,Citizen reported garbage in Worli.
+424,2024-01-29 06:00:00,2024-01-30 08:00:00,Noise Complaint,19.08185597315013,72.91082248646325,Juhu,Resolved,Citizen reported noise complaint in Juhu.
+425,2024-01-26 09:00:00,2024-01-26 17:00:00,Water Leakage,19.078580442922963,72.90993252670744,Chembur,Open,Citizen reported illegal parking in Chembur.
+426,2024-01-01 07:00:00,2024-01-02 22:00:00,Streetlight Issue,19.164779461416632,72.92501819074185,Chembur,Open,Citizen reported pothole in Chembur.
+427,2024-01-18 15:00:00,2024-01-20 06:00:00,Noise Complaint,19.195411539199853,72.89471413022841,Bandra Kurla Complex,In Progress,Citizen reported tree fallen in Bandra Kurla Complex.
+428,2024-02-11 17:00:00,2024-02-13 04:00:00,Illegal Parking,19.018227375510136,72.90882520584394,Colaba,In Progress,Citizen reported illegal parking in Colaba.
+429,2024-01-16 22:00:00,2024-01-18 09:00:00,Flooding,19.087948084570552,72.85268016193247,Ghatkopar,Open,Citizen reported water leakage in Ghatkopar.
+430,2024-03-05 04:00:00,2024-03-05 18:00:00,Sewage Overflow,19.017141462367984,72.86875827730921,Juhu,Resolved,Citizen reported streetlight issue in Juhu.
+431,2024-02-17 05:00:00,,Tree Fallen,19.077421219376333,72.90451645466482,Juhu,Resolved,Citizen reported streetlight issue in Juhu.
+432,2024-02-10 15:00:00,2024-02-12 19:00:00,Flooding,19.18055544026783,72.94286113982606,Vikhroli,Resolved,Citizen reported flooding in Vikhroli.
+433,2024-02-27 19:00:00,2024-02-28 15:00:00,Water Leakage,19.024056374951087,72.95143775112784,Colaba,Open,Citizen reported streetlight issue in Colaba.
+434,2024-01-11 18:00:00,,Water Leakage,19.015673704427897,72.93662509387045,Powai,Resolved,Citizen reported noise complaint in Powai.
+435,2024-01-28 06:00:00,2024-02-02 05:00:00,Sewage Overflow,19.161468733946997,72.8174054881753,Juhu,Resolved,Citizen reported illegal parking in Juhu.
+436,2024-03-14 02:00:00,2024-03-16 14:00:00,Road Damage,19.18343238215665,72.8024727594652,Sion,In Progress,Citizen reported garbage in Sion.
+437,2024-02-05 08:00:00,2024-02-08 10:00:00,Garbage,19.11758682665628,72.95167547757153,Bandra Kurla Complex,Resolved,Citizen reported garbage in Bandra Kurla Complex.
+438,2024-03-08 01:00:00,2024-03-10 23:00:00,Sewage Overflow,19.176027156925006,72.9755787125392,Ghatkopar,Resolved,Citizen reported tree fallen in Ghatkopar.
+439,2024-02-18 19:00:00,2024-02-19 01:00:00,Pothole,19.034439945631345,72.8805947916863,CST Fort,In Progress,Citizen reported illegal parking in CST Fort.
+440,2024-02-28 22:00:00,2024-03-03 23:00:00,Pothole,19.095043638230614,72.85371687098895,Borivali,In Progress,Citizen reported noise complaint in Borivali.
+441,2024-01-27 12:00:00,2024-01-30 04:00:00,Water Leakage,19.171646956646715,72.93697040542695,Goregaon,In Progress,Citizen reported tree fallen in Goregaon.
+442,2024-03-07 01:00:00,2024-03-08 13:00:00,Streetlight Issue,19.145759882653913,72.92099582649105,Bandra,In Progress,Citizen reported streetlight issue in Bandra.
+443,2024-03-18 22:00:00,2024-03-22 22:00:00,Pothole,19.09689206594153,72.90330028365133,Borivali,Resolved,Citizen reported water leakage in Borivali.
+444,2024-01-06 14:00:00,2024-01-09 08:00:00,Flooding,19.080677028202487,72.95610328592552,Vikhroli,Open,Citizen reported water leakage in Vikhroli.
+445,2024-01-17 10:00:00,2024-01-18 13:00:00,Pothole,19.16739533552174,72.84989805226485,Lower Parel,In Progress,Citizen reported streetlight issue in Lower Parel.
+446,2024-01-24 09:00:00,2024-01-26 22:00:00,Pothole,19.101025274987432,72.92708196181516,Bandra Kurla Complex,Open,Citizen reported illegal parking in Bandra Kurla Complex.
+447,2024-02-11 17:00:00,2024-02-12 17:00:00,Illegal Parking,19.192104075656058,72.8949164578123,Juhu,In Progress,Citizen reported water leakage in Juhu.
+448,2024-03-12 11:00:00,2024-03-16 12:00:00,Sewage Overflow,19.16617404027112,72.81807838422814,Andheri East,Open,Citizen reported water leakage in Andheri East.
+449,2024-03-13 20:00:00,2024-03-15 01:00:00,Noise Complaint,19.17142223748766,72.9294759783523,Powai,Resolved,Citizen reported sewage overflow in Powai.
+450,2024-02-13 19:00:00,,Tree Fallen,19.15606073285213,72.95351454568237,Andheri East,Open,Citizen reported water leakage in Andheri East.
+451,2024-02-21 07:00:00,2024-02-22 13:00:00,Noise Complaint,19.05047808827213,72.96101711383909,Malad,In Progress,Citizen reported sewage overflow in Malad.
+452,2024-03-13 16:00:00,2024-03-15 02:00:00,Flooding,19.043641810814588,72.86042901825486,Vikhroli,In Progress,Citizen reported flooding in Vikhroli.
+453,2024-01-09 17:00:00,,Road Damage,19.199885875973635,72.99329709089291,Borivali,Resolved,Citizen reported flooding in Borivali.
+454,2024-02-21 23:00:00,2024-02-25 16:00:00,Illegal Parking,19.021620906117167,72.81276741077941,Ghatkopar,In Progress,Citizen reported noise complaint in Ghatkopar.
+455,2024-02-25 23:00:00,2024-03-01 19:00:00,Streetlight Issue,19.130293293742525,72.83767201624799,Vikhroli,Open,Citizen reported flooding in Vikhroli.
+456,2024-02-04 11:00:00,2024-02-08 04:00:00,Noise Complaint,19.027985901715283,72.80509105422408,Chembur,In Progress,Citizen reported sewage overflow in Chembur.
+457,2024-02-04 12:00:00,2024-02-04 18:00:00,Illegal Parking,19.11660474048267,72.99895074601775,Powai,Resolved,Citizen reported streetlight issue in Powai.
+458,2024-02-28 13:00:00,2024-03-03 19:00:00,Road Damage,19.09514704034705,72.98813359092455,Borivali,In Progress,Citizen reported water leakage in Borivali.
+459,2024-03-12 17:00:00,2024-03-15 18:00:00,Noise Complaint,19.0362271715608,72.81952061276255,Dadar,Resolved,Citizen reported road damage in Dadar.
+460,2024-03-06 02:00:00,2024-03-09 19:00:00,Illegal Parking,19.179918231570174,72.93088692887022,Goregaon,Open,Citizen reported noise complaint in Goregaon.
+461,2024-02-05 21:00:00,2024-02-07 17:00:00,Garbage,19.074336485952973,72.91711413904137,Lower Parel,In Progress,Citizen reported pothole in Lower Parel.
+462,2024-03-14 22:00:00,2024-03-18 02:00:00,Road Damage,19.188860196800015,72.81424314748081,Powai,Open,Citizen reported sewage overflow in Powai.
+463,2024-02-15 05:00:00,2024-02-15 13:00:00,Illegal Parking,19.1741698292706,72.83015569021904,Powai,In Progress,Citizen reported flooding in Powai.
+464,2024-03-17 04:00:00,2024-03-19 16:00:00,Garbage,19.02864483045993,72.97247878866742,Colaba,In Progress,Citizen reported illegal parking in Colaba.
+465,2024-02-23 20:00:00,2024-02-25 14:00:00,Streetlight Issue,19.126899793830535,72.80094270028479,Ghatkopar,Open,Citizen reported flooding in Ghatkopar.
+466,2024-03-06 05:00:00,2024-03-10 11:00:00,Sewage Overflow,19.1527138334211,72.81760826875181,Worli,In Progress,Citizen reported sewage overflow in Worli.
+467,2024-03-23 08:00:00,2024-03-23 10:00:00,Pothole,19.007545063694987,72.83988285024562,Borivali,In Progress,Citizen reported road damage in Borivali.
+468,2024-01-17 06:00:00,,Illegal Parking,19.00082476679487,72.94672064818266,Goregaon,In Progress,Citizen reported water leakage in Goregaon.
+469,2024-01-09 18:00:00,2024-01-12 23:00:00,Noise Complaint,19.061223018418282,72.81305740449405,Andheri West,In Progress,Citizen reported tree fallen in Andheri West.
+470,2024-03-03 02:00:00,2024-03-05 23:00:00,Illegal Parking,19.067567030241587,72.9775948087674,Dadar,In Progress,Citizen reported illegal parking in Dadar.
+471,2024-03-05 00:00:00,2024-03-09 22:00:00,Streetlight Issue,19.183641081768286,72.88067832890022,Goregaon,Resolved,Citizen reported water leakage in Goregaon.
+472,2024-01-19 00:00:00,2024-01-22 05:00:00,Sewage Overflow,19.100926710917033,72.82463239635018,Andheri West,Resolved,Citizen reported noise complaint in Andheri West.
+473,2024-03-06 19:00:00,2024-03-07 03:00:00,Pothole,19.11878481357497,72.80959207514222,Bandra Kurla Complex,Open,Citizen reported garbage in Bandra Kurla Complex.
+474,2024-02-05 13:00:00,2024-02-06 06:00:00,Streetlight Issue,19.109456476945784,72.89487926766554,Dadar,Resolved,Citizen reported pothole in Dadar.
+475,2024-01-26 16:00:00,2024-01-27 06:00:00,Sewage Overflow,19.13249659317778,72.85399542990743,Dadar,Open,Citizen reported road damage in Dadar.
+476,2024-03-02 08:00:00,2024-03-03 22:00:00,Flooding,19.02280251053685,72.82125274166128,Powai,Open,Citizen reported noise complaint in Powai.
+477,2024-03-11 22:00:00,2024-03-13 01:00:00,Pothole,19.071584367310162,72.88195124610566,Colaba,Resolved,Citizen reported tree fallen in Colaba.
+478,2024-03-18 16:00:00,2024-03-21 07:00:00,Garbage,19.06612072323934,72.80054759981148,Bandra,Resolved,Citizen reported tree fallen in Bandra.
+479,2024-01-13 17:00:00,2024-01-17 22:00:00,Noise Complaint,19.10234106939293,72.9447127233797,Bandra Kurla Complex,Resolved,Citizen reported streetlight issue in Bandra Kurla Complex.
+480,2024-02-08 23:00:00,2024-02-10 14:00:00,Pothole,19.052825004554208,72.81001603916259,Colaba,In Progress,Citizen reported illegal parking in Colaba.
+481,2024-03-09 09:00:00,2024-03-11 17:00:00,Pothole,19.147708039158434,72.81899969406611,Andheri West,Open,Citizen reported water leakage in Andheri West.
+482,2024-01-29 01:00:00,2024-01-31 11:00:00,Illegal Parking,19.19101783129842,72.85366187971603,Bandra,In Progress,Citizen reported water leakage in Bandra.
+483,2024-01-10 17:00:00,2024-01-13 05:00:00,Sewage Overflow,19.054366618150038,72.87714309795186,Chembur,Resolved,Citizen reported water leakage in Chembur.
+484,2024-01-10 15:00:00,2024-01-14 13:00:00,Garbage,19.011729279133036,72.98849339759998,Colaba,In Progress,Citizen reported flooding in Colaba.
+485,2024-02-11 04:00:00,2024-02-14 20:00:00,Flooding,19.08763256100008,72.92226463165842,Borivali,Open,Citizen reported water leakage in Borivali.
+486,2024-02-11 05:00:00,2024-02-11 21:00:00,Noise Complaint,19.17751878561271,72.8881375760525,Bandra,Resolved,Citizen reported illegal parking in Bandra.
+487,2024-01-02 01:00:00,2024-01-05 17:00:00,Streetlight Issue,19.104963582407727,72.94872476246454,Sion,Resolved,Citizen reported illegal parking in Sion.
+488,2024-02-14 07:00:00,2024-02-18 02:00:00,Tree Fallen,19.123647803210083,72.88656958142178,Goregaon,In Progress,Citizen reported sewage overflow in Goregaon.
+489,2024-01-13 16:00:00,2024-01-16 17:00:00,Water Leakage,19.178412376326012,72.92258280225778,Andheri East,Resolved,Citizen reported tree fallen in Andheri East.
+490,2024-03-13 16:00:00,2024-03-14 15:00:00,Illegal Parking,19.014973048495396,72.89832959222888,Goregaon,In Progress,Citizen reported pothole in Goregaon.
+491,2024-02-13 06:00:00,2024-02-16 18:00:00,Tree Fallen,19.07572751850378,72.96342066114396,Bandra,In Progress,Citizen reported flooding in Bandra.
+492,2024-02-08 05:00:00,,Pothole,19.099691229234736,72.86321230548427,Chembur,Open,Citizen reported sewage overflow in Chembur.
+493,2024-02-05 04:00:00,,Road Damage,19.109819757938638,72.96518175168468,Malad,Resolved,Citizen reported streetlight issue in Malad.
+494,2024-02-25 20:00:00,2024-02-27 17:00:00,Tree Fallen,19.072668495513962,72.81085504266112,Goregaon,In Progress,Citizen reported road damage in Goregaon.
+495,2024-03-06 11:00:00,2024-03-09 01:00:00,Garbage,19.143331613625836,72.87265890943395,Lower Parel,Open,Citizen reported streetlight issue in Lower Parel.
+496,2024-01-01 04:00:00,2024-01-05 16:00:00,Road Damage,19.12673223609393,72.9599825431287,Juhu,In Progress,Citizen reported garbage in Juhu.
+497,2024-01-04 21:00:00,2024-01-07 14:00:00,Garbage,19.02808983746445,72.94337122252958,Worli,In Progress,Citizen reported flooding in Worli.
+498,2024-01-17 17:00:00,2024-01-22 08:00:00,Illegal Parking,19.078579297983033,72.89140920165859,Powai,Open,Citizen reported sewage overflow in Powai.
+499,2024-01-04 23:00:00,2024-01-09 12:00:00,Tree Fallen,19.134428354485053,72.82464383806608,Lower Parel,Resolved,Citizen reported flooding in Lower Parel.
+500,2024-03-22 14:00:00,2024-03-25 07:00:00,Sewage Overflow,19.000867525533383,72.94724278606262,Juhu,Resolved,Citizen reported tree fallen in Juhu.
+501,2024-03-19 21:00:00,2024-03-24 20:00:00,Water Leakage,19.182036297287347,72.9383635425248,Colaba,Open,Citizen reported sewage overflow in Colaba.
+502,2024-02-26 02:00:00,2024-03-01 20:00:00,Flooding,19.06436875239627,72.97627811340192,Worli,Resolved,Citizen reported streetlight issue in Worli.
+503,2024-01-24 08:00:00,2024-01-26 05:00:00,Water Leakage,19.19409832998242,72.89056914121628,Dadar,In Progress,Citizen reported flooding in Dadar.
+504,2024-02-29 17:00:00,2024-03-03 12:00:00,Road Damage,19.059782626991083,72.94029886208148,Kurla,Resolved,Citizen reported streetlight issue in Kurla.
+505,2024-01-18 03:00:00,2024-01-22 00:00:00,Water Leakage,19.05811589909585,72.86905871617971,Dadar,Resolved,Citizen reported road damage in Dadar.
+506,2024-02-29 05:00:00,2024-03-04 01:00:00,Flooding,19.023081050456724,72.87044756049258,Chembur,Resolved,Citizen reported sewage overflow in Chembur.
+507,2024-02-27 12:00:00,2024-03-03 01:00:00,Pothole,19.10678056074072,72.97549544699088,Worli,Resolved,Citizen reported garbage in Worli.
+508,2024-01-03 03:00:00,2024-01-03 11:00:00,Noise Complaint,19.13405083575339,72.83998048345293,Colaba,Resolved,Citizen reported noise complaint in Colaba.
+509,2024-01-13 11:00:00,2024-01-17 05:00:00,Pothole,19.156871480189473,72.84080018066405,Juhu,In Progress,Citizen reported tree fallen in Juhu.
+510,2024-01-09 17:00:00,2024-01-13 09:00:00,Sewage Overflow,19.14789849603457,72.97296829704092,Juhu,Open,Citizen reported road damage in Juhu.
+511,2024-03-07 22:00:00,2024-03-11 17:00:00,Sewage Overflow,19.057527730901445,72.93289871371832,CST Fort,In Progress,Citizen reported illegal parking in CST Fort.
+512,2024-03-23 10:00:00,2024-03-23 13:00:00,Streetlight Issue,19.14873399324915,72.84061744454587,Lower Parel,Resolved,Citizen reported illegal parking in Lower Parel.
+513,2024-03-05 10:00:00,2024-03-09 10:00:00,Noise Complaint,19.12067739545773,72.95522934902446,Powai,In Progress,Citizen reported water leakage in Powai.
+514,2024-02-28 06:00:00,,Sewage Overflow,19.192495049795202,72.94701589720525,Bandra Kurla Complex,Open,Citizen reported sewage overflow in Bandra Kurla Complex.
+515,2024-01-24 19:00:00,2024-01-25 13:00:00,Illegal Parking,19.032185769951322,72.9692028392181,Andheri East,In Progress,Citizen reported water leakage in Andheri East.
+516,2024-01-04 09:00:00,2024-01-06 04:00:00,Tree Fallen,19.119376066402875,72.95473218997178,Malad,Resolved,Citizen reported road damage in Malad.
+517,2024-01-31 13:00:00,,Road Damage,19.141536312278895,72.90507901343697,Colaba,Open,Citizen reported road damage in Colaba.
+518,2024-01-14 14:00:00,2024-01-17 12:00:00,Illegal Parking,19.080683413284937,72.8698805901724,Powai,In Progress,Citizen reported illegal parking in Powai.
+519,2024-01-26 01:00:00,2024-01-30 03:00:00,Pothole,19.123656120196728,72.89497143774723,Juhu,Open,Citizen reported illegal parking in Juhu.
+520,2024-02-08 00:00:00,2024-02-11 12:00:00,Illegal Parking,19.122740219412158,72.92422633952472,Andheri West,In Progress,Citizen reported garbage in Andheri West.
+521,2024-02-02 22:00:00,2024-02-06 20:00:00,Road Damage,19.05656579885588,72.98226718532572,Borivali,Resolved,Citizen reported tree fallen in Borivali.
+522,2024-02-11 12:00:00,,Garbage,19.17965632178117,72.83850247758673,Vikhroli,Open,Citizen reported water leakage in Vikhroli.
+523,2024-03-23 21:00:00,2024-03-26 19:00:00,Streetlight Issue,19.106641164432958,72.92538661519508,Powai,Resolved,Citizen reported sewage overflow in Powai.
+524,2024-03-12 07:00:00,2024-03-15 05:00:00,Garbage,19.165749734197174,72.97572744634185,Worli,Resolved,Citizen reported water leakage in Worli.
+525,2024-01-03 00:00:00,2024-01-04 20:00:00,Noise Complaint,19.00757726294923,72.8146496058319,Colaba,Resolved,Citizen reported garbage in Colaba.
+526,2024-02-19 01:00:00,2024-02-23 23:00:00,Sewage Overflow,19.051729591798235,72.87760652072895,CST Fort,In Progress,Citizen reported pothole in CST Fort.
+527,2024-02-03 05:00:00,2024-02-06 03:00:00,Flooding,19.001179785492155,72.94405713620536,Bandra,Open,Citizen reported garbage in Bandra.
+528,2024-01-31 12:00:00,2024-02-01 03:00:00,Noise Complaint,19.057967319767016,72.93717573180996,Bandra,In Progress,Citizen reported sewage overflow in Bandra.
+529,2024-02-03 17:00:00,2024-02-03 22:00:00,Sewage Overflow,19.09479753547359,72.90669355276206,Dadar,Resolved,Citizen reported noise complaint in Dadar.
+530,2024-03-22 22:00:00,2024-03-24 14:00:00,Pothole,19.135457809101013,72.98283378327692,Borivali,Resolved,Citizen reported road damage in Borivali.
+531,2024-01-13 01:00:00,2024-01-13 03:00:00,Garbage,19.114543718988678,72.878816340174,Juhu,In Progress,Citizen reported streetlight issue in Juhu.
+532,2024-03-04 20:00:00,2024-03-08 18:00:00,Water Leakage,19.06877032996973,72.88253089920525,Vikhroli,Open,Citizen reported water leakage in Vikhroli.
+533,2024-01-19 20:00:00,2024-01-21 06:00:00,Pothole,19.038865243069264,72.83627159695473,Sion,Resolved,Citizen reported tree fallen in Sion.
+534,2024-02-25 00:00:00,2024-02-26 15:00:00,Flooding,19.13433704982305,72.85013752296298,Powai,In Progress,Citizen reported illegal parking in Powai.
+535,2024-01-31 11:00:00,2024-02-04 00:00:00,Streetlight Issue,19.046906569749183,72.8570274287753,Bandra,In Progress,Citizen reported tree fallen in Bandra.
+536,2024-02-08 10:00:00,2024-02-12 00:00:00,Flooding,19.061135097881344,72.91683398656903,Sion,In Progress,Citizen reported illegal parking in Sion.
+537,2024-03-22 19:00:00,2024-03-22 21:00:00,Noise Complaint,19.06264295614686,72.9571320224129,Worli,In Progress,Citizen reported water leakage in Worli.
+538,2024-02-27 23:00:00,2024-03-03 17:00:00,Tree Fallen,19.09599079409666,72.88907159471324,Malad,Resolved,Citizen reported garbage in Malad.
+539,2024-01-15 23:00:00,2024-01-16 11:00:00,Road Damage,19.168358599067652,72.97174273107416,Dadar,Open,Citizen reported noise complaint in Dadar.
+540,2024-03-03 14:00:00,2024-03-04 01:00:00,Pothole,19.145485073440373,72.97842103692685,Vikhroli,Resolved,Citizen reported flooding in Vikhroli.
+541,2024-02-04 13:00:00,2024-02-05 18:00:00,Road Damage,19.181260715479638,72.91031879970522,Juhu,In Progress,Citizen reported water leakage in Juhu.
+542,2024-02-01 05:00:00,2024-02-06 01:00:00,Water Leakage,19.154428968712093,72.94664536544258,Malad,In Progress,Citizen reported road damage in Malad.
+543,2024-02-13 13:00:00,,Flooding,19.072773111614833,72.80211833665173,Goregaon,Resolved,Citizen reported water leakage in Goregaon.
+544,2024-03-05 14:00:00,2024-03-08 01:00:00,Water Leakage,19.03184448358289,72.91327145091996,Sion,Resolved,Citizen reported tree fallen in Sion.
+545,2024-03-21 03:00:00,2024-03-22 09:00:00,Illegal Parking,19.15229447556681,72.84634998152086,Ghatkopar,Open,Citizen reported pothole in Ghatkopar.
+546,2024-02-27 01:00:00,2024-03-02 23:00:00,Pothole,19.158292091431097,72.8776186219896,Lower Parel,Open,Citizen reported illegal parking in Lower Parel.
+547,2024-01-09 19:00:00,2024-01-12 15:00:00,Flooding,19.126713396354983,72.85469906305502,Ghatkopar,Resolved,Citizen reported flooding in Ghatkopar.
+548,2024-01-15 20:00:00,2024-01-17 22:00:00,Road Damage,19.07305935559821,72.93066730931136,Bandra,In Progress,Citizen reported sewage overflow in Bandra.
+549,2024-03-24 00:00:00,2024-03-26 20:00:00,Tree Fallen,19.08116844051018,72.96344735304672,Borivali,In Progress,Citizen reported flooding in Borivali.
+550,2024-01-01 13:00:00,2024-01-02 08:00:00,Noise Complaint,19.087979740151177,72.84599815320534,Vikhroli,Open,Citizen reported water leakage in Vikhroli.
+551,2024-01-16 22:00:00,2024-01-20 05:00:00,Sewage Overflow,19.143460541690818,72.8236660445647,Goregaon,In Progress,Citizen reported garbage in Goregaon.
+552,2024-02-11 02:00:00,2024-02-13 17:00:00,Pothole,19.042140790210354,72.83224925197253,Worli,Open,Citizen reported pothole in Worli.
+553,2024-01-11 21:00:00,2024-01-12 19:00:00,Water Leakage,19.026944809600025,72.90252856320022,Sion,Open,Citizen reported water leakage in Sion.
+554,2024-01-23 00:00:00,2024-01-25 20:00:00,Pothole,19.191647667296913,72.91987150455898,Sion,Resolved,Citizen reported noise complaint in Sion.
+555,2024-03-21 19:00:00,,Water Leakage,19.08984067232389,72.99855516474159,Chembur,Open,Citizen reported sewage overflow in Chembur.
+556,2024-02-21 06:00:00,2024-02-24 10:00:00,Noise Complaint,19.1640906360261,72.83637683037402,Vikhroli,Open,Citizen reported illegal parking in Vikhroli.
+557,2024-03-19 16:00:00,2024-03-22 21:00:00,Garbage,19.01376857940825,72.87564227042415,Dadar,Open,Citizen reported streetlight issue in Dadar.
+558,2024-02-14 14:00:00,2024-02-17 08:00:00,Water Leakage,19.136873566239768,72.96530283711785,Bandra Kurla Complex,In Progress,Citizen reported flooding in Bandra Kurla Complex.
+559,2024-02-21 04:00:00,,Garbage,19.156773646967753,72.90066584162768,Bandra Kurla Complex,In Progress,Citizen reported water leakage in Bandra Kurla Complex.
+560,2024-03-17 23:00:00,2024-03-22 10:00:00,Road Damage,19.000240041162026,72.9875469681246,Worli,In Progress,Citizen reported illegal parking in Worli.
+561,2024-03-15 15:00:00,,Sewage Overflow,19.10596330378794,72.8458972512758,Chembur,In Progress,Citizen reported flooding in Chembur.
+562,2024-03-09 15:00:00,2024-03-13 18:00:00,Water Leakage,19.16743810280667,72.91522416337985,Worli,In Progress,Citizen reported tree fallen in Worli.
+563,2024-03-06 08:00:00,2024-03-10 23:00:00,Sewage Overflow,19.016763516192537,72.91965846997017,Juhu,In Progress,Citizen reported streetlight issue in Juhu.
+564,2024-01-01 11:00:00,2024-01-05 18:00:00,Pothole,19.00142281588612,72.90450812595759,Vikhroli,In Progress,Citizen reported streetlight issue in Vikhroli.
+565,2024-02-28 16:00:00,2024-03-01 22:00:00,Noise Complaint,19.072453957954917,72.83095571611236,Sion,In Progress,Citizen reported road damage in Sion.
+566,2024-02-06 03:00:00,2024-02-09 11:00:00,Sewage Overflow,19.055112108575997,72.93612114101269,Powai,Resolved,Citizen reported road damage in Powai.
+567,2024-02-11 04:00:00,2024-02-14 05:00:00,Flooding,19.110982271259665,72.85075552908853,Malad,In Progress,Citizen reported sewage overflow in Malad.
+568,2024-03-03 18:00:00,2024-03-08 10:00:00,Water Leakage,19.131856569825242,72.94956283901597,Lower Parel,Open,Citizen reported streetlight issue in Lower Parel.
+569,2024-02-13 09:00:00,2024-02-15 06:00:00,Water Leakage,19.160170746670033,72.92280507340588,Andheri West,In Progress,Citizen reported pothole in Andheri West.
+570,2024-03-09 15:00:00,,Garbage,19.02906568716715,72.98517235755956,Worli,Open,Citizen reported noise complaint in Worli.
+571,2024-01-19 22:00:00,2024-01-23 05:00:00,Flooding,19.007551067657015,72.8768652020852,CST Fort,Resolved,Citizen reported road damage in CST Fort.
+572,2024-01-25 10:00:00,2024-01-28 16:00:00,Tree Fallen,19.0114926069166,72.95472169044648,Colaba,In Progress,Citizen reported pothole in Colaba.
+573,2024-01-18 05:00:00,2024-01-22 13:00:00,Road Damage,19.103630656430134,72.83894929890872,Vikhroli,Resolved,Citizen reported streetlight issue in Vikhroli.
+574,2024-02-22 11:00:00,2024-02-22 17:00:00,Garbage,19.071947999655094,72.93100382387681,Colaba,In Progress,Citizen reported sewage overflow in Colaba.
+575,2024-01-31 03:00:00,2024-02-02 08:00:00,Garbage,19.117216033041938,72.90354854019786,Bandra,Resolved,Citizen reported noise complaint in Bandra.
+576,2024-03-02 23:00:00,2024-03-07 22:00:00,Streetlight Issue,19.116586483043573,72.86949501777185,Ghatkopar,Resolved,Citizen reported streetlight issue in Ghatkopar.
+577,2024-02-08 19:00:00,2024-02-11 22:00:00,Garbage,19.000930290313224,72.8350069573628,Vikhroli,Resolved,Citizen reported garbage in Vikhroli.
+578,2024-02-12 22:00:00,2024-02-13 14:00:00,Flooding,19.16058844851447,72.99134186991705,Juhu,In Progress,Citizen reported tree fallen in Juhu.
+579,2024-03-23 10:00:00,2024-03-26 01:00:00,Tree Fallen,19.153993438546767,72.95149465700933,Lower Parel,Resolved,Citizen reported pothole in Lower Parel.
+580,2024-02-11 03:00:00,2024-02-11 13:00:00,Streetlight Issue,19.07653464918384,72.95773120372623,Goregaon,In Progress,Citizen reported sewage overflow in Goregaon.
+581,2024-03-22 12:00:00,2024-03-25 10:00:00,Noise Complaint,19.001944638342884,72.96643540898464,Goregaon,Open,Citizen reported sewage overflow in Goregaon.
+582,2024-02-27 11:00:00,2024-02-29 08:00:00,Illegal Parking,19.01520576410674,72.98627924796713,Chembur,In Progress,Citizen reported streetlight issue in Chembur.
+583,2024-03-17 07:00:00,2024-03-18 08:00:00,Tree Fallen,19.189423621812697,72.93662146170475,Powai,Resolved,Citizen reported streetlight issue in Powai.
+584,2024-01-21 00:00:00,2024-01-25 17:00:00,Flooding,19.053081074665158,72.84584150642569,Goregaon,In Progress,Citizen reported water leakage in Goregaon.
+585,2024-03-07 11:00:00,2024-03-12 10:00:00,Flooding,19.015697514527755,72.99115593681249,Chembur,Open,Citizen reported road damage in Chembur.
+586,2024-03-22 17:00:00,,Flooding,19.09645841624021,72.92413349496636,Chembur,In Progress,Citizen reported tree fallen in Chembur.
+587,2024-01-16 14:00:00,2024-01-21 13:00:00,Water Leakage,19.102226727128425,72.87957589957429,Sion,Open,Citizen reported road damage in Sion.
+588,2024-03-09 04:00:00,2024-03-12 03:00:00,Tree Fallen,19.00651252940666,72.86945779233234,Colaba,Open,Citizen reported road damage in Colaba.
+589,2024-02-09 06:00:00,2024-02-09 09:00:00,Garbage,19.00236399572209,72.8421504771403,Sion,In Progress,Citizen reported illegal parking in Sion.
+590,2024-02-22 06:00:00,2024-02-23 07:00:00,Flooding,19.109712680075837,72.8474278305015,Chembur,In Progress,Citizen reported illegal parking in Chembur.
+591,2024-01-16 16:00:00,2024-01-17 20:00:00,Sewage Overflow,19.083818588704933,72.95043915267632,Borivali,In Progress,Citizen reported tree fallen in Borivali.
+592,2024-01-16 08:00:00,2024-01-19 11:00:00,Streetlight Issue,19.1372023824283,72.96283813282828,Ghatkopar,Resolved,Citizen reported sewage overflow in Ghatkopar.
+593,2024-03-14 01:00:00,2024-03-14 21:00:00,Pothole,19.160007491646926,72.9477084027969,Chembur,Open,Citizen reported sewage overflow in Chembur.
+594,2024-02-12 15:00:00,2024-02-17 11:00:00,Tree Fallen,19.16987798307933,72.9034013949841,Kurla,In Progress,Citizen reported noise complaint in Kurla.
+595,2024-02-17 23:00:00,2024-02-18 07:00:00,Streetlight Issue,19.079680380372665,72.93810863519212,Andheri West,In Progress,Citizen reported tree fallen in Andheri West.
+596,2024-03-12 14:00:00,2024-03-15 01:00:00,Road Damage,19.148918644092465,72.85195382440233,Borivali,Resolved,Citizen reported noise complaint in Borivali.
+597,2024-01-30 08:00:00,,Flooding,19.02424749784334,72.97347371679483,Powai,Resolved,Citizen reported road damage in Powai.
+598,2024-01-15 21:00:00,2024-01-17 11:00:00,Tree Fallen,19.07102180767818,72.93463856802947,Chembur,Open,Citizen reported sewage overflow in Chembur.
+599,2024-02-22 08:00:00,2024-02-25 18:00:00,Sewage Overflow,19.191318886197877,72.97365153009828,Kurla,Resolved,Citizen reported flooding in Kurla.
+600,2024-02-18 18:00:00,2024-02-23 16:00:00,Illegal Parking,19.01426881563531,72.8323998977894,Goregaon,In Progress,Citizen reported noise complaint in Goregaon.
+601,2024-03-01 14:00:00,2024-03-05 02:00:00,Flooding,19.07909106503613,72.97753836131825,Borivali,Resolved,Citizen reported tree fallen in Borivali.
+602,2024-02-05 07:00:00,2024-02-09 22:00:00,Garbage,19.0046202184633,72.94555448328647,Ghatkopar,Open,Citizen reported water leakage in Ghatkopar.
+603,2024-02-03 21:00:00,2024-02-04 07:00:00,Pothole,19.18735873234077,72.8946371593303,Andheri West,In Progress,Citizen reported road damage in Andheri West.
+604,2024-03-06 06:00:00,2024-03-06 21:00:00,Noise Complaint,19.052490452852997,72.83105487240003,CST Fort,Open,Citizen reported streetlight issue in CST Fort.
+605,2024-03-03 22:00:00,2024-03-07 08:00:00,Pothole,19.025282341437453,72.90534846758621,Colaba,Open,Citizen reported illegal parking in Colaba.
+606,2024-03-14 10:00:00,2024-03-19 02:00:00,Noise Complaint,19.095230948131075,72.99499630908802,Juhu,Resolved,Citizen reported tree fallen in Juhu.
+607,2024-01-12 12:00:00,2024-01-16 07:00:00,Flooding,19.10785751369154,72.91816618531583,Lower Parel,In Progress,Citizen reported road damage in Lower Parel.
+608,2024-02-24 14:00:00,2024-02-26 07:00:00,Garbage,19.1817846303391,72.89633033654044,Goregaon,In Progress,Citizen reported noise complaint in Goregaon.
+609,2024-02-01 05:00:00,2024-02-02 02:00:00,Illegal Parking,19.060714583114617,72.80001846927898,Dadar,In Progress,Citizen reported tree fallen in Dadar.
+610,2024-02-15 15:00:00,,Noise Complaint,19.18441767914881,72.98939150237362,Chembur,Open,Citizen reported sewage overflow in Chembur.
+611,2024-03-09 02:00:00,2024-03-10 09:00:00,Sewage Overflow,19.15935347677353,72.90964243914729,Powai,Resolved,Citizen reported sewage overflow in Powai.
+612,2024-02-03 16:00:00,2024-02-07 13:00:00,Streetlight Issue,19.147423570820674,72.87794465397063,CST Fort,In Progress,Citizen reported garbage in CST Fort.
+613,2024-02-06 00:00:00,2024-02-08 20:00:00,Noise Complaint,19.152907658815323,72.98199088068786,Ghatkopar,Resolved,Citizen reported road damage in Ghatkopar.
+614,2024-03-10 00:00:00,2024-03-11 02:00:00,Garbage,19.17069640467832,72.83648143580052,Malad,Resolved,Citizen reported tree fallen in Malad.
+615,2024-02-22 17:00:00,2024-02-26 12:00:00,Water Leakage,19.12455075605511,72.8375578885088,Andheri East,Open,Citizen reported road damage in Andheri East.
+616,2024-01-02 21:00:00,2024-01-03 12:00:00,Pothole,19.05642290751516,72.82500784056663,Lower Parel,Open,Citizen reported garbage in Lower Parel.
+617,2024-01-13 20:00:00,,Illegal Parking,19.04343761703657,72.8840486054295,Chembur,In Progress,Citizen reported pothole in Chembur.
+618,2024-01-29 04:00:00,,Sewage Overflow,19.15011391632504,72.82921756514317,Ghatkopar,Open,Citizen reported road damage in Ghatkopar.
+619,2024-02-10 02:00:00,2024-02-14 22:00:00,Garbage,19.16830785758805,72.9634501447999,Andheri East,Resolved,Citizen reported streetlight issue in Andheri East.
+620,2024-02-02 20:00:00,2024-02-05 06:00:00,Tree Fallen,19.049432438221007,72.99890708183275,Powai,Resolved,Citizen reported garbage in Powai.
+621,2024-02-14 11:00:00,2024-02-15 15:00:00,Illegal Parking,19.094565108998303,72.93628846401157,Malad,Open,Citizen reported pothole in Malad.
+622,2024-03-04 13:00:00,2024-03-07 09:00:00,Streetlight Issue,19.0244283024271,72.89624591862935,Malad,In Progress,Citizen reported pothole in Malad.
+623,2024-03-14 16:00:00,2024-03-15 08:00:00,Water Leakage,19.047193167556685,72.88683233011442,Andheri East,In Progress,Citizen reported flooding in Andheri East.
+624,2024-01-11 05:00:00,2024-01-12 14:00:00,Flooding,19.001785971177867,72.80839867380422,Chembur,Open,Citizen reported illegal parking in Chembur.
+625,2024-03-06 18:00:00,,Pothole,19.031539691239477,72.81828031046084,Kurla,Open,Citizen reported illegal parking in Kurla.
+626,2024-02-25 00:00:00,2024-02-27 22:00:00,Illegal Parking,19.158293248873044,72.82516549153304,Goregaon,Resolved,Citizen reported illegal parking in Goregaon.
+627,2024-03-09 17:00:00,2024-03-13 16:00:00,Water Leakage,19.038593059810033,72.93784999605681,Borivali,In Progress,Citizen reported pothole in Borivali.
+628,2024-02-11 09:00:00,2024-02-14 10:00:00,Flooding,19.058942919288178,72.93940755499912,Powai,Open,Citizen reported road damage in Powai.
+629,2024-01-30 16:00:00,2024-02-02 05:00:00,Water Leakage,19.05506489257166,72.96626991867822,Juhu,Open,Citizen reported road damage in Juhu.
+630,2024-01-14 05:00:00,2024-01-18 15:00:00,Road Damage,19.052669853779086,72.8734225414009,Andheri East,In Progress,Citizen reported water leakage in Andheri East.
+631,2024-03-16 08:00:00,,Illegal Parking,19.171365857666842,72.95520331355958,Goregaon,Resolved,Citizen reported garbage in Goregaon.
+632,2024-02-26 04:00:00,2024-03-01 14:00:00,Road Damage,19.077498168036147,72.90481395376209,Chembur,Open,Citizen reported flooding in Chembur.
+633,2024-01-25 03:00:00,2024-01-28 15:00:00,Pothole,19.064404811129666,72.81925125945091,Bandra,Open,Citizen reported water leakage in Bandra.
+634,2024-03-15 12:00:00,,Flooding,19.021411033697976,72.83832332804613,Andheri West,Resolved,Citizen reported sewage overflow in Andheri West.
+635,2024-02-26 03:00:00,2024-02-29 12:00:00,Streetlight Issue,19.140262804314943,72.8511877060668,Borivali,Resolved,Citizen reported garbage in Borivali.
+636,2024-01-02 02:00:00,2024-01-03 06:00:00,Tree Fallen,19.13114987237961,72.98568074388767,Bandra,Resolved,Citizen reported pothole in Bandra.
+637,2024-01-31 19:00:00,2024-02-05 14:00:00,Flooding,19.08319064054195,72.87381373017169,Andheri West,In Progress,Citizen reported road damage in Andheri West.
+638,2024-01-04 11:00:00,2024-01-08 23:00:00,Garbage,19.060780909773612,72.98892069640145,Vikhroli,Open,Citizen reported streetlight issue in Vikhroli.
+639,2024-02-15 08:00:00,2024-02-16 10:00:00,Road Damage,19.10523840435874,72.8497526058108,Colaba,Resolved,Citizen reported road damage in Colaba.
+640,2024-02-05 10:00:00,2024-02-09 14:00:00,Sewage Overflow,19.127724859977608,72.87159267317428,Lower Parel,Open,Citizen reported water leakage in Lower Parel.
+641,2024-03-08 14:00:00,2024-03-10 19:00:00,Flooding,19.10093855610119,72.93150637620415,Juhu,In Progress,Citizen reported illegal parking in Juhu.
+642,2024-03-18 00:00:00,2024-03-19 19:00:00,Illegal Parking,19.168970802980244,72.88246865833429,Worli,Resolved,Citizen reported streetlight issue in Worli.
+643,2024-02-18 01:00:00,2024-02-20 03:00:00,Illegal Parking,19.15314164392686,72.98522938451853,Ghatkopar,In Progress,Citizen reported tree fallen in Ghatkopar.
+644,2024-03-22 21:00:00,2024-03-26 19:00:00,Road Damage,19.006932580445643,72.85689643412196,Andheri East,Open,Citizen reported noise complaint in Andheri East.
+645,2024-01-01 13:00:00,2024-01-02 19:00:00,Road Damage,19.042964562558712,72.86298093500987,Ghatkopar,Resolved,Citizen reported road damage in Ghatkopar.
+646,2024-02-18 16:00:00,2024-02-19 13:00:00,Water Leakage,19.01885742550751,72.89207396113225,Dadar,In Progress,Citizen reported illegal parking in Dadar.
+647,2024-03-16 21:00:00,2024-03-18 04:00:00,Sewage Overflow,19.05124876769047,72.86006048633442,Sion,Resolved,Citizen reported streetlight issue in Sion.
+648,2024-03-03 15:00:00,,Flooding,19.064938410808004,72.89650663461224,Chembur,Open,Citizen reported flooding in Chembur.
+649,2024-02-24 19:00:00,2024-02-28 18:00:00,Illegal Parking,19.161668234432167,72.87630922209989,Andheri West,In Progress,Citizen reported sewage overflow in Andheri West.
+650,2024-02-05 13:00:00,2024-02-06 06:00:00,Sewage Overflow,19.173957302824245,72.84534353427243,Andheri East,Open,Citizen reported noise complaint in Andheri East.
+651,2024-02-14 17:00:00,,Streetlight Issue,19.107985945887734,72.82991600383346,Vikhroli,Open,Citizen reported pothole in Vikhroli.
+652,2024-02-27 11:00:00,2024-02-29 15:00:00,Road Damage,19.194208048948074,72.9505680406021,Sion,Open,Citizen reported streetlight issue in Sion.
+653,2024-02-06 20:00:00,2024-02-09 00:00:00,Flooding,19.02960248013167,72.86723363560817,Chembur,Resolved,Citizen reported pothole in Chembur.
+654,2024-02-16 18:00:00,2024-02-17 06:00:00,Water Leakage,19.07970540747318,72.88689822222862,Dadar,In Progress,Citizen reported road damage in Dadar.
+655,2024-01-17 21:00:00,2024-01-21 10:00:00,Streetlight Issue,19.114266136580852,72.91223352196216,Vikhroli,Open,Citizen reported garbage in Vikhroli.
+656,2024-01-23 17:00:00,2024-01-25 12:00:00,Sewage Overflow,19.13694759446999,72.915203647449,Bandra Kurla Complex,In Progress,Citizen reported illegal parking in Bandra Kurla Complex.
+657,2024-01-30 17:00:00,2024-02-01 15:00:00,Water Leakage,19.118775429808213,72.80484136606705,Malad,In Progress,Citizen reported flooding in Malad.
+658,2024-03-11 02:00:00,2024-03-13 12:00:00,Streetlight Issue,19.124636431255666,72.88809268481266,Goregaon,Resolved,Citizen reported illegal parking in Goregaon.
+659,2024-01-14 07:00:00,2024-01-18 22:00:00,Flooding,19.017162887919504,72.94791632600804,Goregaon,Open,Citizen reported noise complaint in Goregaon.
+660,2024-01-02 04:00:00,2024-01-06 12:00:00,Illegal Parking,19.022255598463293,72.89001231412766,Andheri East,Open,Citizen reported road damage in Andheri East.
+661,2024-01-19 01:00:00,2024-01-21 21:00:00,Pothole,19.150071029750492,72.90976001096223,Dadar,In Progress,Citizen reported flooding in Dadar.
+662,2024-03-18 07:00:00,2024-03-18 14:00:00,Flooding,19.051091268912433,72.81202200991513,Powai,In Progress,Citizen reported pothole in Powai.
+663,2024-02-09 16:00:00,2024-02-09 19:00:00,Garbage,19.013319558484323,72.93207456509964,Borivali,Open,Citizen reported noise complaint in Borivali.
+664,2024-03-15 00:00:00,2024-03-17 03:00:00,Illegal Parking,19.046233724027562,72.87614024059256,Bandra Kurla Complex,In Progress,Citizen reported flooding in Bandra Kurla Complex.
+665,2024-02-15 08:00:00,,Pothole,19.039775040001647,72.99335827448664,Juhu,Open,Citizen reported streetlight issue in Juhu.
+666,2024-03-19 16:00:00,2024-03-21 12:00:00,Illegal Parking,19.097986569096744,72.94887814396174,Andheri East,Resolved,Citizen reported illegal parking in Andheri East.
+667,2024-01-31 07:00:00,2024-02-01 15:00:00,Pothole,19.199198882249362,72.99571756497211,Ghatkopar,Resolved,Citizen reported noise complaint in Ghatkopar.
+668,2024-03-15 23:00:00,2024-03-20 09:00:00,Streetlight Issue,19.19807231728653,72.98882733964166,Ghatkopar,Open,Citizen reported illegal parking in Ghatkopar.
+669,2024-03-17 13:00:00,2024-03-18 08:00:00,Sewage Overflow,19.01755900342746,72.87644142437088,Goregaon,Open,Citizen reported flooding in Goregaon.
+670,2024-01-14 00:00:00,2024-01-15 17:00:00,Water Leakage,19.181947078712835,72.8658569476741,Juhu,Open,Citizen reported water leakage in Juhu.
+671,2024-02-19 13:00:00,2024-02-23 21:00:00,Water Leakage,19.040462046656888,72.82762192831784,Vikhroli,In Progress,Citizen reported water leakage in Vikhroli.
+672,2024-02-25 23:00:00,2024-03-01 22:00:00,Garbage,19.031609583374106,72.81356280827126,Juhu,Open,Citizen reported illegal parking in Juhu.
+673,2024-03-12 15:00:00,2024-03-16 14:00:00,Sewage Overflow,19.00589666927671,72.86373748910447,Worli,In Progress,Citizen reported tree fallen in Worli.
+674,2024-03-04 15:00:00,2024-03-09 11:00:00,Streetlight Issue,19.127369479735567,72.94766792248755,Dadar,Open,Citizen reported water leakage in Dadar.
+675,2024-01-16 18:00:00,,Flooding,19.197191118615837,72.92338930110165,Sion,Open,Citizen reported flooding in Sion.
+676,2024-01-20 19:00:00,2024-01-21 00:00:00,Water Leakage,19.07185226690691,72.93762825694654,Chembur,Resolved,Citizen reported flooding in Chembur.
+677,2024-02-10 00:00:00,2024-02-12 01:00:00,Water Leakage,19.036795295554594,72.87749205751932,Chembur,Open,Citizen reported streetlight issue in Chembur.
+678,2024-01-20 07:00:00,,Sewage Overflow,19.152907770825646,72.80300285209034,Ghatkopar,Open,Citizen reported streetlight issue in Ghatkopar.
+679,2024-03-05 15:00:00,2024-03-06 15:00:00,Illegal Parking,19.18542064123556,72.99712552791728,Chembur,In Progress,Citizen reported streetlight issue in Chembur.
+680,2024-02-06 11:00:00,2024-02-06 18:00:00,Sewage Overflow,19.121585991584258,72.96486570295747,Kurla,Resolved,Citizen reported flooding in Kurla.
+681,2024-02-20 16:00:00,2024-02-24 04:00:00,Garbage,19.175156594371963,72.95738397246377,Vikhroli,In Progress,Citizen reported tree fallen in Vikhroli.
+682,2024-03-11 13:00:00,2024-03-16 07:00:00,Pothole,19.19916727430481,72.9037405305175,CST Fort,Resolved,Citizen reported sewage overflow in CST Fort.
+683,2024-02-14 01:00:00,2024-02-14 09:00:00,Noise Complaint,19.037970067994564,72.8879107749433,Malad,In Progress,Citizen reported water leakage in Malad.
+684,2024-02-06 01:00:00,2024-02-11 00:00:00,Tree Fallen,19.010909333363106,72.90339393005323,Dadar,Resolved,Citizen reported tree fallen in Dadar.
+685,2024-01-08 17:00:00,2024-01-09 09:00:00,Water Leakage,19.035954278377787,72.91708954414403,Juhu,In Progress,Citizen reported sewage overflow in Juhu.
+686,2024-01-28 14:00:00,2024-01-29 14:00:00,Tree Fallen,19.090736147150867,72.97932350145673,Powai,Open,Citizen reported noise complaint in Powai.
+687,2024-01-28 15:00:00,2024-02-02 13:00:00,Garbage,19.14229394912196,72.8327988054132,Bandra Kurla Complex,Open,Citizen reported tree fallen in Bandra Kurla Complex.
+688,2024-02-24 02:00:00,2024-02-26 23:00:00,Flooding,19.141455823755393,72.94537476717095,Vikhroli,Open,Citizen reported sewage overflow in Vikhroli.
+689,2024-02-16 23:00:00,2024-02-21 03:00:00,Water Leakage,19.034176996219536,72.86703862781151,Dadar,Open,Citizen reported water leakage in Dadar.
+690,2024-03-06 15:00:00,2024-03-08 22:00:00,Noise Complaint,19.061612441106913,72.94603234942053,Lower Parel,Resolved,Citizen reported water leakage in Lower Parel.
+691,2024-01-11 00:00:00,2024-01-12 03:00:00,Tree Fallen,19.00070657971883,72.9530791614251,Andheri East,In Progress,Citizen reported tree fallen in Andheri East.
+692,2024-02-16 09:00:00,2024-02-19 16:00:00,Tree Fallen,19.17654058410744,72.84757567080389,Sion,In Progress,Citizen reported sewage overflow in Sion.
+693,2024-02-07 16:00:00,,Noise Complaint,19.120020420859117,72.84894263428772,Juhu,Resolved,Citizen reported road damage in Juhu.
+694,2024-03-10 23:00:00,2024-03-11 07:00:00,Pothole,19.03696799747386,72.81101278760028,Borivali,Open,Citizen reported pothole in Borivali.
+695,2024-02-26 22:00:00,2024-03-01 05:00:00,Garbage,19.059688309328422,72.9840769396539,Andheri West,In Progress,Citizen reported water leakage in Andheri West.
+696,2024-01-14 18:00:00,2024-01-18 02:00:00,Road Damage,19.132184922235478,72.93996936320508,Sion,Open,Citizen reported tree fallen in Sion.
+697,2024-03-04 22:00:00,2024-03-05 04:00:00,Sewage Overflow,19.018625257564352,72.8598588963193,Borivali,Open,Citizen reported sewage overflow in Borivali.
+698,2024-03-12 23:00:00,2024-03-14 14:00:00,Illegal Parking,19.094163368842818,72.82440464600118,Ghatkopar,Resolved,Citizen reported sewage overflow in Ghatkopar.
+699,2024-02-14 18:00:00,2024-02-15 22:00:00,Garbage,19.122410748985686,72.82186044688726,Vikhroli,In Progress,Citizen reported flooding in Vikhroli.
+700,2024-03-20 16:00:00,2024-03-24 12:00:00,Noise Complaint,19.057437460760852,72.92176892138689,Kurla,Resolved,Citizen reported flooding in Kurla.
+701,2024-02-23 04:00:00,2024-02-23 22:00:00,Tree Fallen,19.122857996169678,72.89927938508943,Chembur,Open,Citizen reported flooding in Chembur.
+702,2024-01-20 20:00:00,2024-01-21 22:00:00,Streetlight Issue,19.000316183445165,72.80479735950364,Bandra Kurla Complex,Resolved,Citizen reported sewage overflow in Bandra Kurla Complex.
+703,2024-02-05 07:00:00,,Pothole,19.069930008888864,72.96120870357379,Powai,Resolved,Citizen reported streetlight issue in Powai.
+704,2024-02-28 21:00:00,2024-03-04 04:00:00,Illegal Parking,19.013567212682624,72.8600567989151,Juhu,Open,Citizen reported garbage in Juhu.
+705,2024-02-28 12:00:00,2024-03-01 16:00:00,Water Leakage,19.1448793285622,72.9231986685993,Andheri East,Open,Citizen reported illegal parking in Andheri East.
+706,2024-03-12 03:00:00,2024-03-15 19:00:00,Water Leakage,19.095821654671674,72.89490009069033,Andheri West,In Progress,Citizen reported water leakage in Andheri West.
+707,2024-02-23 12:00:00,2024-02-28 04:00:00,Pothole,19.107393508994473,72.86702193090687,Worli,Resolved,Citizen reported noise complaint in Worli.
+708,2024-02-18 05:00:00,2024-02-19 23:00:00,Illegal Parking,19.11103544166071,72.80374368609229,Sion,In Progress,Citizen reported garbage in Sion.
+709,2024-03-23 17:00:00,2024-03-28 06:00:00,Water Leakage,19.006234632937836,72.99672375377303,Juhu,Resolved,Citizen reported flooding in Juhu.
+710,2024-02-03 05:00:00,2024-02-03 21:00:00,Pothole,19.172918738100446,72.95030804173392,Kurla,In Progress,Citizen reported sewage overflow in Kurla.
+711,2024-01-08 09:00:00,2024-01-09 17:00:00,Streetlight Issue,19.074316715377428,72.96589149378349,Malad,Resolved,Citizen reported noise complaint in Malad.
+712,2024-01-15 22:00:00,2024-01-20 04:00:00,Tree Fallen,19.007479007211014,72.84041968273125,Bandra,Resolved,Citizen reported pothole in Bandra.
+713,2024-03-09 04:00:00,2024-03-11 22:00:00,Road Damage,19.030815555438714,72.86802318084781,Chembur,In Progress,Citizen reported illegal parking in Chembur.
+714,2024-01-13 05:00:00,2024-01-13 19:00:00,Streetlight Issue,19.16442770359259,72.98760476934335,Dadar,Resolved,Citizen reported pothole in Dadar.
+715,2024-02-09 04:00:00,2024-02-13 20:00:00,Flooding,19.1044689746437,72.80082197384682,Andheri West,Open,Citizen reported illegal parking in Andheri West.
+716,2024-02-09 20:00:00,2024-02-10 11:00:00,Pothole,19.104115542421013,72.9317968573355,Malad,Resolved,Citizen reported noise complaint in Malad.
+717,2024-02-24 12:00:00,2024-02-26 07:00:00,Illegal Parking,19.040111102450705,72.85731347542502,Juhu,In Progress,Citizen reported garbage in Juhu.
+718,2024-01-24 06:00:00,2024-01-25 19:00:00,Road Damage,19.02289207878002,72.99165961090169,Juhu,Open,Citizen reported streetlight issue in Juhu.
+719,2024-02-16 07:00:00,2024-02-18 01:00:00,Flooding,19.054210420163805,72.98865556374841,Malad,Open,Citizen reported water leakage in Malad.
+720,2024-01-07 01:00:00,2024-01-11 21:00:00,Pothole,19.067747778505947,72.88872952766825,Dadar,In Progress,Citizen reported pothole in Dadar.
+721,2024-01-10 00:00:00,2024-01-10 13:00:00,Tree Fallen,19.085293149042005,72.83579659865003,Sion,Resolved,Citizen reported illegal parking in Sion.
+722,2024-01-27 15:00:00,2024-01-28 18:00:00,Garbage,19.14257973694563,72.93417405308678,Juhu,In Progress,Citizen reported flooding in Juhu.
+723,2024-01-12 05:00:00,,Tree Fallen,19.16047009962751,72.93971988181512,Bandra Kurla Complex,In Progress,Citizen reported tree fallen in Bandra Kurla Complex.
+724,2024-02-10 03:00:00,2024-02-11 09:00:00,Illegal Parking,19.028744336755718,72.97914017232796,Ghatkopar,In Progress,Citizen reported water leakage in Ghatkopar.
+725,2024-02-29 16:00:00,2024-03-02 12:00:00,Tree Fallen,19.157755741269575,72.9764807780456,Lower Parel,Open,Citizen reported garbage in Lower Parel.
+726,2024-02-10 13:00:00,2024-02-13 04:00:00,Flooding,19.09224833674098,72.83416030896046,Borivali,Resolved,Citizen reported water leakage in Borivali.
+727,2024-02-13 08:00:00,2024-02-17 18:00:00,Garbage,19.142854617233212,72.82139625895898,Juhu,In Progress,Citizen reported road damage in Juhu.
+728,2024-02-09 08:00:00,2024-02-11 14:00:00,Tree Fallen,19.047715058357827,72.84873821220987,Colaba,In Progress,Citizen reported garbage in Colaba.
+729,2024-01-30 01:00:00,2024-02-02 19:00:00,Flooding,19.118194039808436,72.95686279532343,Worli,In Progress,Citizen reported road damage in Worli.
+730,2024-02-29 05:00:00,2024-03-03 19:00:00,Tree Fallen,19.13392103922053,72.9478734089894,Sion,Open,Citizen reported flooding in Sion.
+731,2024-02-20 20:00:00,2024-02-23 21:00:00,Sewage Overflow,19.01953078183833,72.88904324647214,Malad,Open,Citizen reported flooding in Malad.
+732,2024-01-10 06:00:00,2024-01-13 12:00:00,Pothole,19.154268675774137,72.87578220267207,Chembur,Open,Citizen reported streetlight issue in Chembur.
+733,2024-03-10 17:00:00,2024-03-13 21:00:00,Water Leakage,19.180651200942677,72.92722656400477,Andheri East,Resolved,Citizen reported water leakage in Andheri East.
+734,2024-02-08 15:00:00,2024-02-10 18:00:00,Illegal Parking,19.12311443325569,72.88943195372174,Powai,In Progress,Citizen reported flooding in Powai.
+735,2024-03-08 18:00:00,2024-03-10 10:00:00,Garbage,19.183700324510536,72.987335296623,Borivali,Resolved,Citizen reported pothole in Borivali.
+736,2024-02-22 04:00:00,2024-02-24 09:00:00,Illegal Parking,19.169527349066072,72.97050103589025,Andheri West,Resolved,Citizen reported pothole in Andheri West.
+737,2024-01-01 01:00:00,2024-01-05 12:00:00,Pothole,19.19573924595005,72.82193966338224,Malad,Open,Citizen reported sewage overflow in Malad.
+738,2024-02-29 22:00:00,2024-03-04 08:00:00,Sewage Overflow,19.06362546192374,72.87655792296832,CST Fort,Resolved,Citizen reported streetlight issue in CST Fort.
+739,2024-02-26 12:00:00,2024-02-27 07:00:00,Sewage Overflow,19.037645367615553,72.87691901153822,Borivali,Open,Citizen reported noise complaint in Borivali.
+740,2024-03-15 11:00:00,2024-03-16 06:00:00,Tree Fallen,19.002320550489046,72.9296778485413,Dadar,Resolved,Citizen reported sewage overflow in Dadar.
+741,2024-03-24 04:00:00,2024-03-24 16:00:00,Flooding,19.027444053653245,72.96118832292535,Lower Parel,In Progress,Citizen reported flooding in Lower Parel.
+742,2024-01-16 08:00:00,2024-01-18 16:00:00,Streetlight Issue,19.110410006076204,72.89000915346251,Borivali,Open,Citizen reported sewage overflow in Borivali.
+743,2024-02-21 14:00:00,,Noise Complaint,19.0996313927275,72.94618267601244,Vikhroli,In Progress,Citizen reported road damage in Vikhroli.
+744,2024-02-19 04:00:00,2024-02-19 10:00:00,Flooding,19.11362991554032,72.94097650851097,Bandra Kurla Complex,In Progress,Citizen reported garbage in Bandra Kurla Complex.
+745,2024-01-13 02:00:00,2024-01-15 23:00:00,Tree Fallen,19.19671581962608,72.99673367552546,Ghatkopar,Resolved,Citizen reported garbage in Ghatkopar.
+746,2024-02-14 15:00:00,2024-02-15 04:00:00,Road Damage,19.049046260822493,72.9261325698222,Bandra,Resolved,Citizen reported noise complaint in Bandra.
+747,2024-02-22 07:00:00,,Tree Fallen,19.06870923420047,72.95570542664943,Chembur,Resolved,Citizen reported tree fallen in Chembur.
+748,2024-02-18 23:00:00,2024-02-21 06:00:00,Noise Complaint,19.070582908333215,72.99555210292074,Malad,Open,Citizen reported pothole in Malad.
+749,2024-02-29 07:00:00,2024-03-04 08:00:00,Pothole,19.06081416864242,72.95700431103066,Ghatkopar,Resolved,Citizen reported tree fallen in Ghatkopar.
+750,2024-02-19 08:00:00,2024-02-19 16:00:00,Noise Complaint,19.13126397727484,72.8583506417407,Andheri East,In Progress,Citizen reported garbage in Andheri East.
+751,2024-01-11 19:00:00,2024-01-16 09:00:00,Noise Complaint,19.15675256442703,72.85041019489249,Ghatkopar,In Progress,Citizen reported pothole in Ghatkopar.
+752,2024-03-04 06:00:00,2024-03-05 06:00:00,Illegal Parking,19.182026297735824,72.94779344670644,Lower Parel,Open,Citizen reported noise complaint in Lower Parel.
+753,2024-03-07 18:00:00,2024-03-10 10:00:00,Illegal Parking,19.03616183817293,72.90547777095738,Andheri West,Open,Citizen reported water leakage in Andheri West.
+754,2024-02-20 19:00:00,2024-02-21 16:00:00,Sewage Overflow,19.16752284392111,72.95055225937602,Worli,Open,Citizen reported tree fallen in Worli.
+755,2024-03-02 22:00:00,2024-03-04 02:00:00,Noise Complaint,19.115551478764953,72.96836660704773,Andheri West,Open,Citizen reported pothole in Andheri West.
+756,2024-01-15 07:00:00,2024-01-17 21:00:00,Streetlight Issue,19.06027342599074,72.94923010907806,Juhu,In Progress,Citizen reported sewage overflow in Juhu.
+757,2024-02-10 11:00:00,2024-02-13 08:00:00,Sewage Overflow,19.174055547169946,72.8023726080191,Lower Parel,Resolved,Citizen reported illegal parking in Lower Parel.
+758,2024-03-23 01:00:00,2024-03-23 08:00:00,Sewage Overflow,19.01947286414759,72.90625867044541,Borivali,Resolved,Citizen reported noise complaint in Borivali.
+759,2024-01-29 14:00:00,2024-02-02 22:00:00,Tree Fallen,19.019655357681728,72.93086865631368,CST Fort,Resolved,Citizen reported streetlight issue in CST Fort.
+760,2024-03-03 15:00:00,2024-03-07 19:00:00,Illegal Parking,19.038985136926105,72.86748132061618,Colaba,Resolved,Citizen reported pothole in Colaba.
+761,2024-02-27 09:00:00,,Garbage,19.01359039099807,72.88224975332274,Vikhroli,Resolved,Citizen reported tree fallen in Vikhroli.
+762,2024-01-30 23:00:00,2024-02-01 13:00:00,Pothole,19.05037922142905,72.80680835250571,Bandra,Resolved,Citizen reported streetlight issue in Bandra.
+763,2024-03-22 02:00:00,2024-03-22 19:00:00,Sewage Overflow,19.1416150211659,72.82399542195556,Dadar,Resolved,Citizen reported flooding in Dadar.
+764,2024-03-09 12:00:00,2024-03-14 08:00:00,Tree Fallen,19.022169017338236,72.8368525985678,Malad,Resolved,Citizen reported garbage in Malad.
+765,2024-02-24 12:00:00,2024-02-26 01:00:00,Noise Complaint,19.153871825973663,72.93844429836182,Kurla,Open,Citizen reported garbage in Kurla.
+766,2024-01-24 15:00:00,2024-01-26 17:00:00,Noise Complaint,19.077718085546277,72.99919171342262,Ghatkopar,Open,Citizen reported tree fallen in Ghatkopar.
+767,2024-01-06 22:00:00,2024-01-11 22:00:00,Garbage,19.040133822873685,72.87852688905365,Chembur,Open,Citizen reported road damage in Chembur.
+768,2024-03-06 14:00:00,2024-03-09 22:00:00,Garbage,19.12866763339378,72.98252184456823,Ghatkopar,Open,Citizen reported garbage in Ghatkopar.
+769,2024-01-07 00:00:00,2024-01-08 10:00:00,Water Leakage,19.155447433063213,72.80375295862035,Chembur,Resolved,Citizen reported pothole in Chembur.
+770,2024-03-20 14:00:00,,Sewage Overflow,19.078096764186675,72.83032149478801,Kurla,Resolved,Citizen reported pothole in Kurla.
+771,2024-02-13 23:00:00,2024-02-18 03:00:00,Road Damage,19.09813589077911,72.88721153349267,Bandra,Open,Citizen reported pothole in Bandra.
+772,2024-02-02 19:00:00,2024-02-07 05:00:00,Illegal Parking,19.1559659771354,72.82424073005802,Juhu,In Progress,Citizen reported noise complaint in Juhu.
+773,2024-02-04 04:00:00,,Road Damage,19.199403159258996,72.92941488190094,Borivali,In Progress,Citizen reported garbage in Borivali.
+774,2024-03-12 18:00:00,2024-03-16 22:00:00,Pothole,19.05799173362224,72.84062409427258,Juhu,In Progress,Citizen reported streetlight issue in Juhu.
+775,2024-01-26 12:00:00,2024-01-31 08:00:00,Garbage,19.021353603349056,72.93776851647982,Chembur,Resolved,Citizen reported tree fallen in Chembur.
+776,2024-03-03 17:00:00,2024-03-03 23:00:00,Streetlight Issue,19.038618543781883,72.943947806949,Sion,In Progress,Citizen reported sewage overflow in Sion.
+777,2024-01-06 09:00:00,2024-01-09 21:00:00,Pothole,19.061546175926452,72.90678800935291,Lower Parel,Open,Citizen reported illegal parking in Lower Parel.
+778,2024-01-05 18:00:00,2024-01-09 16:00:00,Tree Fallen,19.0085629066907,72.82363742174458,Vikhroli,Resolved,Citizen reported road damage in Vikhroli.
+779,2024-01-13 17:00:00,2024-01-15 00:00:00,Tree Fallen,19.184963162350705,72.8073755334846,Dadar,Resolved,Citizen reported pothole in Dadar.
+780,2024-02-10 05:00:00,2024-02-13 14:00:00,Pothole,19.009160338703815,72.94025936223386,Dadar,Open,Citizen reported pothole in Dadar.
+781,2024-03-18 04:00:00,2024-03-22 11:00:00,Garbage,19.019458448076524,72.92224517788095,Sion,Open,Citizen reported garbage in Sion.
+782,2024-02-12 10:00:00,2024-02-15 18:00:00,Illegal Parking,19.044114504848583,72.96089070618545,Worli,Resolved,Citizen reported sewage overflow in Worli.
+783,2024-01-28 16:00:00,2024-02-01 09:00:00,Pothole,19.115193402090497,72.82746588039635,Powai,Resolved,Citizen reported water leakage in Powai.
+784,2024-01-29 15:00:00,,Illegal Parking,19.05477867147511,72.95151001723879,Colaba,Resolved,Citizen reported water leakage in Colaba.
+785,2024-02-07 10:00:00,2024-02-10 14:00:00,Water Leakage,19.008139778872387,72.81999357013561,CST Fort,Open,Citizen reported tree fallen in CST Fort.
+786,2024-01-07 21:00:00,,Noise Complaint,19.035882571229543,72.81782824800423,Sion,In Progress,Citizen reported tree fallen in Sion.
+787,2024-02-29 01:00:00,2024-02-29 21:00:00,Streetlight Issue,19.127965140746458,72.90461737282637,Worli,Open,Citizen reported flooding in Worli.
+788,2024-02-29 00:00:00,,Noise Complaint,19.036000093396304,72.8999775269807,Bandra,In Progress,Citizen reported sewage overflow in Bandra.
+789,2024-01-01 09:00:00,2024-01-02 11:00:00,Flooding,19.023501564542357,72.90603980418561,Bandra Kurla Complex,In Progress,Citizen reported road damage in Bandra Kurla Complex.
+790,2024-02-13 07:00:00,2024-02-17 11:00:00,Streetlight Issue,19.12529284903307,72.84162174057428,Andheri West,Open,Citizen reported water leakage in Andheri West.
+791,2024-02-28 11:00:00,2024-03-04 09:00:00,Pothole,19.09488256796824,72.8352647634741,Andheri West,Resolved,Citizen reported illegal parking in Andheri West.
+792,2024-01-25 07:00:00,2024-01-26 17:00:00,Pothole,19.06685892584446,72.96103073491167,Lower Parel,Open,Citizen reported pothole in Lower Parel.
+793,2024-03-19 22:00:00,2024-03-20 20:00:00,Garbage,19.157098403616345,72.89701227920487,Bandra Kurla Complex,Open,Citizen reported tree fallen in Bandra Kurla Complex.
+794,2024-02-20 13:00:00,2024-02-22 20:00:00,Streetlight Issue,19.03975027910931,72.93537050917502,Kurla,Open,Citizen reported illegal parking in Kurla.
+795,2024-01-20 10:00:00,,Streetlight Issue,19.14754957320183,72.97397726058954,CST Fort,Open,Citizen reported tree fallen in CST Fort.
+796,2024-02-19 22:00:00,2024-02-24 17:00:00,Water Leakage,19.087173012114974,72.84323303241713,Lower Parel,In Progress,Citizen reported illegal parking in Lower Parel.
+797,2024-01-12 15:00:00,2024-01-13 17:00:00,Illegal Parking,19.126404223380373,72.99511117826357,Powai,Open,Citizen reported pothole in Powai.
+798,2024-02-29 01:00:00,2024-03-01 14:00:00,Sewage Overflow,19.02730029986964,72.97033027330865,Lower Parel,Open,Citizen reported illegal parking in Lower Parel.
+799,2024-01-19 18:00:00,2024-01-23 01:00:00,Flooding,19.03135762481324,72.95891307985484,Colaba,Resolved,Citizen reported streetlight issue in Colaba.
+800,2024-01-08 09:00:00,2024-01-11 05:00:00,Tree Fallen,19.09784267971247,72.99913286747999,Sion,In Progress,Citizen reported noise complaint in Sion.
+801,2024-01-02 05:00:00,2024-01-06 05:00:00,Flooding,19.174519694219015,72.84956628878011,Worli,Open,Citizen reported flooding in Worli.
+802,2024-03-21 17:00:00,2024-03-24 20:00:00,Pothole,19.17965035886329,72.88355437067179,Andheri West,In Progress,Citizen reported road damage in Andheri West.
+803,2024-01-03 20:00:00,2024-01-06 00:00:00,Tree Fallen,19.095853867843324,72.95960350289442,Bandra Kurla Complex,In Progress,Citizen reported streetlight issue in Bandra Kurla Complex.
+804,2024-01-08 02:00:00,2024-01-08 05:00:00,Water Leakage,19.13863196780054,72.88132361613204,Powai,In Progress,Citizen reported noise complaint in Powai.
+805,2024-01-21 09:00:00,2024-01-21 22:00:00,Tree Fallen,19.00318603289095,72.93380712167149,Colaba,Resolved,Citizen reported flooding in Colaba.
+806,2024-01-03 01:00:00,2024-01-05 14:00:00,Water Leakage,19.15436700156126,72.97483980760445,CST Fort,In Progress,Citizen reported tree fallen in CST Fort.
+807,2024-03-01 01:00:00,2024-03-05 17:00:00,Road Damage,19.125461004779783,72.87697585358237,Kurla,Open,Citizen reported noise complaint in Kurla.
+808,2024-02-06 08:00:00,2024-02-10 03:00:00,Garbage,19.1892190987058,72.9084870212901,Powai,Resolved,Citizen reported illegal parking in Powai.
+809,2024-03-03 18:00:00,2024-03-06 13:00:00,Garbage,19.18906444595755,72.93493059331773,Andheri West,In Progress,Citizen reported illegal parking in Andheri West.
+810,2024-02-09 17:00:00,2024-02-11 17:00:00,Road Damage,19.07328659918199,72.92963453167496,Bandra,Resolved,Citizen reported streetlight issue in Bandra.
+811,2024-01-12 19:00:00,2024-01-14 03:00:00,Streetlight Issue,19.10792676525348,72.92980768006815,Sion,Resolved,Citizen reported streetlight issue in Sion.
+812,2024-01-28 08:00:00,2024-01-29 20:00:00,Garbage,19.100713194430213,72.88458582502177,Andheri West,In Progress,Citizen reported illegal parking in Andheri West.
+813,2024-02-08 14:00:00,2024-02-11 11:00:00,Road Damage,19.165911965255006,72.89403276996288,Juhu,In Progress,Citizen reported tree fallen in Juhu.
+814,2024-02-22 23:00:00,2024-02-26 15:00:00,Streetlight Issue,19.189073064466154,72.96175917532754,Bandra,In Progress,Citizen reported garbage in Bandra.
+815,2024-01-07 20:00:00,2024-01-08 20:00:00,Water Leakage,19.057674537536883,72.9913253859832,Bandra Kurla Complex,In Progress,Citizen reported garbage in Bandra Kurla Complex.
+816,2024-02-29 11:00:00,2024-03-01 08:00:00,Noise Complaint,19.17499862790742,72.90413752787128,Andheri East,In Progress,Citizen reported road damage in Andheri East.
+817,2024-03-20 12:00:00,2024-03-22 10:00:00,Noise Complaint,19.084025994604616,72.9475418487857,Andheri East,Open,Citizen reported garbage in Andheri East.
+818,2024-01-02 21:00:00,2024-01-04 04:00:00,Sewage Overflow,19.16698950372256,72.90392409659128,Kurla,Resolved,Citizen reported illegal parking in Kurla.
+819,2024-02-25 22:00:00,2024-02-27 17:00:00,Road Damage,19.097229678322908,72.93317106917033,Vikhroli,In Progress,Citizen reported tree fallen in Vikhroli.
+820,2024-01-26 22:00:00,2024-01-31 18:00:00,Streetlight Issue,19.157869652370355,72.83434742508719,Ghatkopar,In Progress,Citizen reported illegal parking in Ghatkopar.
+821,2024-03-23 20:00:00,2024-03-28 10:00:00,Water Leakage,19.0094637872999,72.87062417907175,Lower Parel,Resolved,Citizen reported water leakage in Lower Parel.
+822,2024-03-01 17:00:00,2024-03-02 18:00:00,Water Leakage,19.194641217850684,72.96786633537428,Dadar,Open,Citizen reported garbage in Dadar.
+823,2024-01-04 12:00:00,2024-01-07 15:00:00,Streetlight Issue,19.025294702412022,72.85208143944989,Colaba,Resolved,Citizen reported pothole in Colaba.
+824,2024-02-26 19:00:00,2024-02-28 17:00:00,Road Damage,19.029588842947653,72.88968581935744,Colaba,In Progress,Citizen reported garbage in Colaba.
+825,2024-03-19 13:00:00,,Illegal Parking,19.186213783173883,72.95370363316742,Lower Parel,Open,Citizen reported pothole in Lower Parel.
+826,2024-03-23 18:00:00,2024-03-26 12:00:00,Noise Complaint,19.066256129216022,72.9410902713173,Chembur,Resolved,Citizen reported water leakage in Chembur.
+827,2024-03-09 05:00:00,2024-03-14 03:00:00,Tree Fallen,19.184458420339382,72.8677368859785,Bandra Kurla Complex,Open,Citizen reported water leakage in Bandra Kurla Complex.
+828,2024-02-27 20:00:00,2024-02-29 13:00:00,Tree Fallen,19.004959118964717,72.92350439852606,Goregaon,In Progress,Citizen reported garbage in Goregaon.
+829,2024-01-28 20:00:00,,Noise Complaint,19.128262530558036,72.91668628830676,Goregaon,Open,Citizen reported pothole in Goregaon.
+830,2024-01-08 03:00:00,2024-01-10 14:00:00,Sewage Overflow,19.135412677633102,72.99152473969366,Vikhroli,Open,Citizen reported tree fallen in Vikhroli.
+831,2024-01-28 02:00:00,2024-01-30 21:00:00,Sewage Overflow,19.18868043282039,72.98168939004357,Borivali,Open,Citizen reported sewage overflow in Borivali.
+832,2024-02-01 13:00:00,2024-02-01 16:00:00,Road Damage,19.05693007311958,72.87027100668561,Lower Parel,Open,Citizen reported streetlight issue in Lower Parel.
+833,2024-03-03 02:00:00,2024-03-07 02:00:00,Water Leakage,19.198519433164016,72.96073710090295,Malad,Resolved,Citizen reported sewage overflow in Malad.
+834,2024-03-03 04:00:00,2024-03-03 23:00:00,Streetlight Issue,19.167102306466074,72.91958714140367,Dadar,In Progress,Citizen reported tree fallen in Dadar.
+835,2024-03-15 00:00:00,2024-03-16 20:00:00,Garbage,19.01322315623336,72.99201905964416,CST Fort,Open,Citizen reported sewage overflow in CST Fort.
+836,2024-02-24 12:00:00,2024-02-26 19:00:00,Water Leakage,19.034978602164706,72.8924239929173,Sion,Open,Citizen reported water leakage in Sion.
+837,2024-03-12 00:00:00,2024-03-15 00:00:00,Flooding,19.09811712360715,72.96455984387732,Malad,In Progress,Citizen reported tree fallen in Malad.
+838,2024-02-17 17:00:00,2024-02-18 23:00:00,Noise Complaint,19.005368002938063,72.80048933499161,Ghatkopar,Resolved,Citizen reported tree fallen in Ghatkopar.
+839,2024-01-11 14:00:00,2024-01-16 10:00:00,Pothole,19.0575378066557,72.83587446137054,Goregaon,Open,Citizen reported noise complaint in Goregaon.
+840,2024-02-12 01:00:00,2024-02-12 11:00:00,Flooding,19.11977826467986,72.87235190209906,Chembur,In Progress,Citizen reported noise complaint in Chembur.
+841,2024-02-23 14:00:00,2024-02-27 08:00:00,Pothole,19.163656158923484,72.87464044319469,Sion,In Progress,Citizen reported water leakage in Sion.
+842,2024-02-19 15:00:00,,Illegal Parking,19.06393622228659,72.97566345288348,Dadar,Open,Citizen reported pothole in Dadar.
+843,2024-01-24 06:00:00,2024-01-27 17:00:00,Noise Complaint,19.182420924239093,72.87119686461793,Malad,Resolved,Citizen reported garbage in Malad.
+844,2024-02-13 20:00:00,2024-02-17 06:00:00,Road Damage,19.036649499482944,72.81890173047596,Colaba,In Progress,Citizen reported illegal parking in Colaba.
+845,2024-03-11 13:00:00,2024-03-15 21:00:00,Garbage,19.06021446179071,72.93708874389226,Borivali,Resolved,Citizen reported flooding in Borivali.
+846,2024-01-31 00:00:00,2024-01-31 03:00:00,Sewage Overflow,19.02738988923754,72.85628355201038,Chembur,In Progress,Citizen reported water leakage in Chembur.
+847,2024-01-09 17:00:00,2024-01-12 11:00:00,Flooding,19.044222700344882,72.83768335699305,Juhu,Resolved,Citizen reported road damage in Juhu.
+848,2024-03-13 04:00:00,2024-03-16 04:00:00,Tree Fallen,19.140452977651815,72.96051605658823,Worli,Open,Citizen reported garbage in Worli.
+849,2024-03-10 20:00:00,2024-03-11 00:00:00,Water Leakage,19.095903645974712,72.86231469316937,Borivali,In Progress,Citizen reported flooding in Borivali.
+850,2024-02-14 15:00:00,2024-02-16 12:00:00,Streetlight Issue,19.034441431924545,72.86093685184234,Bandra Kurla Complex,Open,Citizen reported water leakage in Bandra Kurla Complex.
+851,2024-02-28 17:00:00,2024-02-29 11:00:00,Garbage,19.041968201294868,72.99622191351445,Worli,Open,Citizen reported pothole in Worli.
+852,2024-03-07 02:00:00,2024-03-09 11:00:00,Flooding,19.00850338816099,72.82156347637294,Vikhroli,Open,Citizen reported tree fallen in Vikhroli.
+853,2024-01-11 03:00:00,2024-01-11 10:00:00,Garbage,19.013249472233124,72.93351728470664,Bandra Kurla Complex,Resolved,Citizen reported streetlight issue in Bandra Kurla Complex.
+854,2024-02-20 03:00:00,2024-02-21 04:00:00,Noise Complaint,19.13412012957265,72.80585182322677,Dadar,Resolved,Citizen reported illegal parking in Dadar.
+855,2024-01-31 01:00:00,2024-02-02 19:00:00,Flooding,19.156160427225462,72.92259128576788,Vikhroli,Open,Citizen reported garbage in Vikhroli.
+856,2024-03-10 22:00:00,2024-03-11 01:00:00,Water Leakage,19.10576774808317,72.94316232680015,Malad,Resolved,Citizen reported pothole in Malad.
+857,2024-03-24 01:00:00,2024-03-29 01:00:00,Illegal Parking,19.04280307728123,72.90083905436292,Chembur,Resolved,Citizen reported flooding in Chembur.
+858,2024-01-16 19:00:00,2024-01-17 10:00:00,Sewage Overflow,19.036169707528863,72.87096446898774,CST Fort,Open,Citizen reported road damage in CST Fort.
+859,2024-01-20 10:00:00,2024-01-24 13:00:00,Road Damage,19.196922550073683,72.82472308049485,Bandra Kurla Complex,Open,Citizen reported tree fallen in Bandra Kurla Complex.
+860,2024-03-06 01:00:00,2024-03-07 15:00:00,Tree Fallen,19.111426424566115,72.80812171262838,Kurla,Open,Citizen reported sewage overflow in Kurla.
+861,2024-01-25 04:00:00,2024-01-29 04:00:00,Streetlight Issue,19.062401382158765,72.995235809447,Lower Parel,Resolved,Citizen reported sewage overflow in Lower Parel.
+862,2024-01-25 19:00:00,2024-01-28 03:00:00,Illegal Parking,19.037756997133453,72.81392183139138,Chembur,Open,Citizen reported pothole in Chembur.
+863,2024-02-27 12:00:00,2024-02-28 03:00:00,Garbage,19.079273951706377,72.90453247526071,Bandra,Open,Citizen reported sewage overflow in Bandra.
+864,2024-02-04 04:00:00,2024-02-04 19:00:00,Garbage,19.14828643191649,72.9784855261115,Colaba,In Progress,Citizen reported streetlight issue in Colaba.
+865,2024-01-29 21:00:00,2024-02-03 11:00:00,Tree Fallen,19.19813226372643,72.82455243353974,Worli,In Progress,Citizen reported flooding in Worli.
+866,2024-02-20 15:00:00,2024-02-24 22:00:00,Tree Fallen,19.160196846192825,72.98864501178299,Borivali,Resolved,Citizen reported flooding in Borivali.
+867,2024-03-22 01:00:00,2024-03-24 17:00:00,Garbage,19.10228290301396,72.82947481985092,Lower Parel,Open,Citizen reported noise complaint in Lower Parel.
+868,2024-02-11 18:00:00,2024-02-15 04:00:00,Garbage,19.188480600915266,72.80594470366776,Andheri West,In Progress,Citizen reported pothole in Andheri West.
+869,2024-03-23 22:00:00,2024-03-27 05:00:00,Garbage,19.135840872417326,72.83054733023458,Bandra Kurla Complex,Resolved,Citizen reported road damage in Bandra Kurla Complex.
+870,2024-03-06 11:00:00,2024-03-09 00:00:00,Road Damage,19.040386350890344,72.9324186466603,Chembur,In Progress,Citizen reported road damage in Chembur.
+871,2024-01-30 07:00:00,2024-02-02 06:00:00,Sewage Overflow,19.10932400676261,72.99051609898204,Andheri West,Open,Citizen reported sewage overflow in Andheri West.
+872,2024-02-08 09:00:00,2024-02-10 11:00:00,Road Damage,19.088511229246343,72.80719622378477,Colaba,Resolved,Citizen reported noise complaint in Colaba.
+873,2024-03-16 11:00:00,2024-03-19 03:00:00,Tree Fallen,19.0861362235762,72.86249193506795,CST Fort,Open,Citizen reported flooding in CST Fort.
+874,2024-02-27 14:00:00,2024-03-01 14:00:00,Road Damage,19.137074833421995,72.91444204668673,Chembur,Open,Citizen reported road damage in Chembur.
+875,2024-01-05 18:00:00,2024-01-08 11:00:00,Noise Complaint,19.118209023730266,72.87555954101225,Borivali,In Progress,Citizen reported pothole in Borivali.
+876,2024-01-03 09:00:00,2024-01-04 03:00:00,Pothole,19.167386830399053,72.86977535755865,Sion,Resolved,Citizen reported illegal parking in Sion.
+877,2024-02-02 11:00:00,,Pothole,19.069028605508723,72.8714732161342,Borivali,Resolved,Citizen reported streetlight issue in Borivali.
+878,2024-01-22 03:00:00,2024-01-23 20:00:00,Noise Complaint,19.1185063333585,72.98207780374287,Bandra,Open,Citizen reported illegal parking in Bandra.
+879,2024-01-15 11:00:00,,Flooding,19.065223367567924,72.89218187728191,Worli,Resolved,Citizen reported sewage overflow in Worli.
+880,2024-01-23 18:00:00,,Sewage Overflow,19.093939980250582,72.80444729028011,Kurla,Resolved,Citizen reported sewage overflow in Kurla.
+881,2024-01-28 12:00:00,2024-02-01 21:00:00,Illegal Parking,19.09767172351488,72.93817279290424,Powai,In Progress,Citizen reported road damage in Powai.
+882,2024-03-10 05:00:00,2024-03-12 02:00:00,Streetlight Issue,19.03332544358794,72.85990417951842,Worli,In Progress,Citizen reported garbage in Worli.
+883,2024-03-12 17:00:00,2024-03-13 22:00:00,Sewage Overflow,19.057471111811928,72.80950627222258,Sion,Open,Citizen reported flooding in Sion.
+884,2024-03-04 09:00:00,2024-03-08 06:00:00,Noise Complaint,19.168837376800468,72.8189467230318,Kurla,Open,Citizen reported flooding in Kurla.
+885,2024-03-09 08:00:00,2024-03-11 16:00:00,Road Damage,19.041947831731015,72.95913034986953,Malad,In Progress,Citizen reported sewage overflow in Malad.
+886,2024-02-26 14:00:00,2024-02-27 17:00:00,Tree Fallen,19.082862850133033,72.85025295857335,Vikhroli,Resolved,Citizen reported road damage in Vikhroli.
+887,2024-01-16 09:00:00,2024-01-19 19:00:00,Tree Fallen,19.140666329139805,72.97254196135184,Sion,Open,Citizen reported tree fallen in Sion.
+888,2024-01-23 20:00:00,2024-01-26 18:00:00,Flooding,19.161786695740258,72.97055492962765,Worli,Resolved,Citizen reported pothole in Worli.
+889,2024-02-14 13:00:00,2024-02-17 02:00:00,Sewage Overflow,19.029548737764916,72.83009453080062,Malad,In Progress,Citizen reported illegal parking in Malad.
+890,2024-03-14 09:00:00,2024-03-14 19:00:00,Noise Complaint,19.126785497670706,72.96919339658683,Ghatkopar,Resolved,Citizen reported water leakage in Ghatkopar.
+891,2024-01-22 21:00:00,2024-01-24 05:00:00,Pothole,19.081173187849647,72.82271171532565,Powai,Open,Citizen reported noise complaint in Powai.
+892,2024-02-09 14:00:00,2024-02-11 23:00:00,Water Leakage,19.084403825770202,72.9811311245516,Powai,In Progress,Citizen reported water leakage in Powai.
+893,2024-01-03 11:00:00,2024-01-07 19:00:00,Tree Fallen,19.05555439838569,72.91014122244117,Andheri West,Open,Citizen reported pothole in Andheri West.
+894,2024-03-14 08:00:00,2024-03-16 02:00:00,Illegal Parking,19.12031994804439,72.97343435594973,Worli,Resolved,Citizen reported garbage in Worli.
+895,2024-02-03 20:00:00,2024-02-07 18:00:00,Road Damage,19.16855005344832,72.84720823036422,Sion,Open,Citizen reported road damage in Sion.
+896,2024-02-26 16:00:00,2024-03-01 21:00:00,Streetlight Issue,19.186311125047894,72.85036161168881,Bandra,Resolved,Citizen reported garbage in Bandra.
+897,2024-03-06 23:00:00,2024-03-08 19:00:00,Sewage Overflow,19.166466833031663,72.94744727073602,Goregaon,Open,Citizen reported water leakage in Goregaon.
+898,2024-01-10 02:00:00,2024-01-11 15:00:00,Pothole,19.08789508254584,72.8508611840947,Sion,In Progress,Citizen reported road damage in Sion.
+899,2024-02-01 23:00:00,2024-02-02 15:00:00,Noise Complaint,19.06329798928759,72.884756263308,Goregaon,Open,Citizen reported illegal parking in Goregaon.
+900,2024-02-10 13:00:00,2024-02-15 00:00:00,Pothole,19.061634279818943,72.92907951767266,Andheri West,Resolved,Citizen reported streetlight issue in Andheri West.
+901,2024-01-22 14:00:00,2024-01-24 07:00:00,Road Damage,19.127789811728125,72.94012336039968,Bandra Kurla Complex,Open,Citizen reported tree fallen in Bandra Kurla Complex.
+902,2024-02-03 03:00:00,,Noise Complaint,19.19214959352162,72.98550148006974,Ghatkopar,Open,Citizen reported streetlight issue in Ghatkopar.
+903,2024-01-26 09:00:00,2024-01-31 04:00:00,Sewage Overflow,19.032045446210937,72.88776916955612,Kurla,Open,Citizen reported noise complaint in Kurla.
+904,2024-03-14 22:00:00,,Illegal Parking,19.155891336411976,72.89833837221725,Worli,Resolved,Citizen reported sewage overflow in Worli.
+905,2024-03-15 19:00:00,2024-03-16 09:00:00,Garbage,19.164880173147235,72.93969643750931,Vikhroli,In Progress,Citizen reported sewage overflow in Vikhroli.
+906,2024-02-21 09:00:00,2024-02-24 09:00:00,Pothole,19.147557104120803,72.89065235062719,Andheri East,Resolved,Citizen reported water leakage in Andheri East.
+907,2024-02-23 18:00:00,2024-02-27 06:00:00,Illegal Parking,19.02721844464999,72.88013236999522,Malad,Resolved,Citizen reported garbage in Malad.
+908,2024-01-10 10:00:00,2024-01-13 06:00:00,Flooding,19.142712788238622,72.95352147196326,Dadar,Resolved,Citizen reported sewage overflow in Dadar.
+909,2024-03-08 15:00:00,2024-03-11 02:00:00,Water Leakage,19.095673095991472,72.9470344217621,Ghatkopar,Resolved,Citizen reported flooding in Ghatkopar.
+910,2024-03-11 13:00:00,2024-03-13 03:00:00,Sewage Overflow,19.039732743925452,72.88289928491055,Colaba,In Progress,Citizen reported flooding in Colaba.
+911,2024-01-20 03:00:00,,Garbage,19.004594018940796,72.9117059970604,Goregaon,In Progress,Citizen reported streetlight issue in Goregaon.
+912,2024-01-23 08:00:00,2024-01-24 07:00:00,Water Leakage,19.009956592918986,72.92360080991521,Ghatkopar,Open,Citizen reported illegal parking in Ghatkopar.
+913,2024-01-15 12:00:00,2024-01-16 05:00:00,Tree Fallen,19.002822981355465,72.90516754006617,Lower Parel,Open,Citizen reported streetlight issue in Lower Parel.
+914,2024-03-01 21:00:00,2024-03-06 13:00:00,Sewage Overflow,19.162682485255782,72.85324056936497,Chembur,Open,Citizen reported sewage overflow in Chembur.
+915,2024-03-14 01:00:00,2024-03-15 06:00:00,Sewage Overflow,19.19904148999466,72.85659344900654,Powai,Open,Citizen reported sewage overflow in Powai.
+916,2024-03-08 14:00:00,2024-03-10 05:00:00,Streetlight Issue,19.195225632580815,72.84709712507974,Lower Parel,In Progress,Citizen reported flooding in Lower Parel.
+917,2024-02-28 09:00:00,2024-02-28 21:00:00,Sewage Overflow,19.0020640484525,72.82664098720467,Kurla,Resolved,Citizen reported streetlight issue in Kurla.
+918,2024-03-01 20:00:00,2024-03-04 04:00:00,Road Damage,19.147220821078413,72.85124511878648,Bandra Kurla Complex,Open,Citizen reported pothole in Bandra Kurla Complex.
+919,2024-01-29 09:00:00,2024-01-31 23:00:00,Pothole,19.1816453074728,72.9993478873467,Andheri West,In Progress,Citizen reported road damage in Andheri West.
+920,2024-02-22 21:00:00,2024-02-25 01:00:00,Pothole,19.134252404229194,72.82644765074261,Juhu,Resolved,Citizen reported water leakage in Juhu.
+921,2024-01-23 05:00:00,2024-01-25 22:00:00,Garbage,19.186065388231242,72.97557935039413,Dadar,In Progress,Citizen reported road damage in Dadar.
+922,2024-02-06 22:00:00,2024-02-07 14:00:00,Noise Complaint,19.06265392161036,72.99570332039575,Chembur,Resolved,Citizen reported illegal parking in Chembur.
+923,2024-03-20 00:00:00,2024-03-24 21:00:00,Road Damage,19.175387277101304,72.92258631412624,Ghatkopar,In Progress,Citizen reported sewage overflow in Ghatkopar.
+924,2024-03-17 04:00:00,2024-03-21 04:00:00,Road Damage,19.19891301317703,72.95273508273073,Dadar,Resolved,Citizen reported tree fallen in Dadar.
+925,2024-01-05 12:00:00,2024-01-05 20:00:00,Water Leakage,19.045972109113844,72.80717244963384,Ghatkopar,Resolved,Citizen reported tree fallen in Ghatkopar.
+926,2024-02-07 05:00:00,2024-02-12 01:00:00,Road Damage,19.185441268227862,72.80815834170807,Borivali,In Progress,Citizen reported tree fallen in Borivali.
+927,2024-02-12 01:00:00,2024-02-15 23:00:00,Streetlight Issue,19.173375860077222,72.82473084680677,Bandra,In Progress,Citizen reported water leakage in Bandra.
+928,2024-03-12 05:00:00,2024-03-15 00:00:00,Streetlight Issue,19.164514351297605,72.9126494778557,Sion,Resolved,Citizen reported pothole in Sion.
+929,2024-02-14 21:00:00,2024-02-15 22:00:00,Garbage,19.083283798277993,72.81536709255897,Chembur,In Progress,Citizen reported pothole in Chembur.
+930,2024-01-25 06:00:00,2024-01-28 23:00:00,Illegal Parking,19.02439818888034,72.87471166192046,Bandra Kurla Complex,Open,Citizen reported pothole in Bandra Kurla Complex.
+931,2024-01-07 22:00:00,2024-01-11 18:00:00,Flooding,19.131907864630005,72.89081110302858,Ghatkopar,Resolved,Citizen reported pothole in Ghatkopar.
+932,2024-01-29 02:00:00,2024-02-01 15:00:00,Water Leakage,19.124472971187377,72.89062039900558,Sion,Open,Citizen reported pothole in Sion.
+933,2024-03-09 09:00:00,2024-03-11 04:00:00,Flooding,19.15962939419677,72.94875999848652,Juhu,In Progress,Citizen reported garbage in Juhu.
+934,2024-02-04 00:00:00,2024-02-05 08:00:00,Pothole,19.193009861962313,72.97310310214597,Bandra,Open,Citizen reported water leakage in Bandra.
+935,2024-02-03 03:00:00,2024-02-04 17:00:00,Garbage,19.129433600235817,72.99088649102161,Dadar,In Progress,Citizen reported tree fallen in Dadar.
+936,2024-03-09 08:00:00,2024-03-13 17:00:00,Illegal Parking,19.184339961871657,72.98074685437226,Dadar,Resolved,Citizen reported garbage in Dadar.
+937,2024-03-12 00:00:00,2024-03-13 03:00:00,Noise Complaint,19.097924607165815,72.97708260772838,Chembur,Resolved,Citizen reported flooding in Chembur.
+938,2024-02-06 02:00:00,,Sewage Overflow,19.084507269875697,72.87364720644634,Colaba,Resolved,Citizen reported sewage overflow in Colaba.
+939,2024-01-08 22:00:00,,Water Leakage,19.06834896947931,72.89270497512287,Goregaon,In Progress,Citizen reported road damage in Goregaon.
+940,2024-02-23 17:00:00,2024-02-24 05:00:00,Noise Complaint,19.05814060489568,72.8874711037862,Chembur,Open,Citizen reported water leakage in Chembur.
+941,2024-02-28 09:00:00,2024-03-03 22:00:00,Pothole,19.04973070103391,72.88554636135024,Sion,Resolved,Citizen reported garbage in Sion.
+942,2024-03-19 06:00:00,,Tree Fallen,19.0215264342884,72.8849827042416,Bandra Kurla Complex,Resolved,Citizen reported flooding in Bandra Kurla Complex.
+943,2024-03-10 08:00:00,2024-03-11 18:00:00,Garbage,19.11711357695128,72.95372935459531,Andheri East,Resolved,Citizen reported tree fallen in Andheri East.
+944,2024-01-16 07:00:00,2024-01-20 20:00:00,Illegal Parking,19.078591467507568,72.81665811302699,Malad,Resolved,Citizen reported tree fallen in Malad.
+945,2024-03-05 15:00:00,2024-03-09 00:00:00,Streetlight Issue,19.16156681368511,72.86826687599229,Colaba,Open,Citizen reported garbage in Colaba.
+946,2024-03-04 17:00:00,2024-03-06 04:00:00,Pothole,19.174323158969596,72.82126613174945,Juhu,Open,Citizen reported sewage overflow in Juhu.
+947,2024-01-10 22:00:00,,Flooding,19.13116019439268,72.89203260346027,CST Fort,Resolved,Citizen reported tree fallen in CST Fort.
+948,2024-01-26 20:00:00,2024-01-30 04:00:00,Noise Complaint,19.072145756618177,72.93476062858572,CST Fort,Open,Citizen reported water leakage in CST Fort.
+949,2024-01-12 12:00:00,,Pothole,19.022382500493478,72.8031770493031,Powai,Open,Citizen reported tree fallen in Powai.
+950,2024-02-25 08:00:00,2024-02-26 16:00:00,Streetlight Issue,19.087157694760098,72.92521183022586,Juhu,Open,Citizen reported noise complaint in Juhu.
+951,2024-03-06 16:00:00,2024-03-09 06:00:00,Tree Fallen,19.08437584492835,72.8232917639108,Dadar,In Progress,Citizen reported tree fallen in Dadar.
+952,2024-01-02 16:00:00,2024-01-05 20:00:00,Pothole,19.048525929751005,72.85896628136848,CST Fort,In Progress,Citizen reported pothole in CST Fort.
+953,2024-01-09 18:00:00,2024-01-13 15:00:00,Flooding,19.086357590525576,72.88313718117567,Chembur,Resolved,Citizen reported road damage in Chembur.
+954,2024-01-25 19:00:00,,Streetlight Issue,19.079936074444802,72.90267114429331,Chembur,Resolved,Citizen reported pothole in Chembur.
+955,2024-02-15 01:00:00,,Sewage Overflow,19.11528067039825,72.91065113702939,Ghatkopar,In Progress,Citizen reported garbage in Ghatkopar.
+956,2024-02-12 05:00:00,2024-02-15 17:00:00,Water Leakage,19.069352822673807,72.93950288807784,Andheri East,In Progress,Citizen reported streetlight issue in Andheri East.
+957,2024-02-10 01:00:00,2024-02-11 08:00:00,Flooding,19.1015271890457,72.91753174202006,Kurla,Resolved,Citizen reported tree fallen in Kurla.
+958,2024-01-12 04:00:00,2024-01-16 02:00:00,Tree Fallen,19.142277037188965,72.99196067365536,Borivali,Open,Citizen reported flooding in Borivali.
+959,2024-01-18 16:00:00,2024-01-22 17:00:00,Streetlight Issue,19.017238379518773,72.89657795299455,Colaba,Open,Citizen reported flooding in Colaba.
+960,2024-02-11 23:00:00,2024-02-14 06:00:00,Streetlight Issue,19.18861093967224,72.89874501571603,Goregaon,Resolved,Citizen reported pothole in Goregaon.
+961,2024-01-02 13:00:00,2024-01-04 00:00:00,Pothole,19.071408774967384,72.8317210930209,Vikhroli,Open,Citizen reported illegal parking in Vikhroli.
+962,2024-02-06 17:00:00,2024-02-08 00:00:00,Illegal Parking,19.024137606564135,72.84481912774795,Ghatkopar,In Progress,Citizen reported pothole in Ghatkopar.
+963,2024-03-06 17:00:00,2024-03-08 05:00:00,Flooding,19.179263539837567,72.97068162961324,Vikhroli,Resolved,Citizen reported garbage in Vikhroli.
+964,2024-03-01 06:00:00,,Garbage,19.189253545459845,72.95979737707546,Bandra Kurla Complex,Resolved,Citizen reported flooding in Bandra Kurla Complex.
+965,2024-03-07 17:00:00,2024-03-08 08:00:00,Water Leakage,19.164722045604098,72.80839388744131,Bandra Kurla Complex,Resolved,Citizen reported garbage in Bandra Kurla Complex.
+966,2024-03-15 07:00:00,2024-03-17 07:00:00,Road Damage,19.03140650947146,72.85842459754372,Lower Parel,In Progress,Citizen reported garbage in Lower Parel.
+967,2024-01-14 03:00:00,2024-01-15 23:00:00,Tree Fallen,19.163832156565448,72.8245966938862,Powai,In Progress,Citizen reported pothole in Powai.
+968,2024-01-21 22:00:00,2024-01-24 12:00:00,Noise Complaint,19.068264013956128,72.9010045456458,Bandra,In Progress,Citizen reported sewage overflow in Bandra.
+969,2024-01-31 18:00:00,2024-02-02 03:00:00,Streetlight Issue,19.030322242905505,72.95070143420942,Worli,Open,Citizen reported sewage overflow in Worli.
+970,2024-02-05 06:00:00,2024-02-10 02:00:00,Pothole,19.091750612783194,72.97047809588337,Borivali,In Progress,Citizen reported water leakage in Borivali.
+971,2024-03-06 17:00:00,,Illegal Parking,19.161249373134,72.98872856806156,Bandra,In Progress,Citizen reported sewage overflow in Bandra.
+972,2024-03-06 21:00:00,2024-03-07 06:00:00,Flooding,19.07865325325607,72.80741874673988,Dadar,Open,Citizen reported road damage in Dadar.
+973,2024-03-24 00:00:00,2024-03-26 05:00:00,Illegal Parking,19.17715657007824,72.9401580788994,Malad,In Progress,Citizen reported pothole in Malad.
+974,2024-03-11 13:00:00,2024-03-14 10:00:00,Tree Fallen,19.12208021271296,72.8293723623459,CST Fort,Resolved,Citizen reported streetlight issue in CST Fort.
+975,2024-03-16 17:00:00,2024-03-20 23:00:00,Sewage Overflow,19.123637492436227,72.88842876359443,Borivali,Open,Citizen reported noise complaint in Borivali.
+976,2024-01-08 04:00:00,,Road Damage,19.06689858494698,72.94501973646712,Dadar,Resolved,Citizen reported noise complaint in Dadar.
+977,2024-01-19 05:00:00,,Pothole,19.11035717027225,72.90426717302309,Colaba,Open,Citizen reported road damage in Colaba.
+978,2024-02-20 13:00:00,2024-02-25 01:00:00,Garbage,19.15483155742875,72.94530184927991,Vikhroli,Resolved,Citizen reported pothole in Vikhroli.
+979,2024-03-12 19:00:00,2024-03-16 05:00:00,Tree Fallen,19.101499875418057,72.82476260371168,Bandra Kurla Complex,In Progress,Citizen reported flooding in Bandra Kurla Complex.
+980,2024-03-03 21:00:00,,Flooding,19.067796058927403,72.84721946538298,Sion,Resolved,Citizen reported road damage in Sion.
+981,2024-03-13 01:00:00,2024-03-14 23:00:00,Water Leakage,19.059840321964824,72.93338447479127,Sion,Resolved,Citizen reported sewage overflow in Sion.
+982,2024-02-14 08:00:00,2024-02-14 23:00:00,Tree Fallen,19.06556939261623,72.91647380917155,Borivali,Open,Citizen reported water leakage in Borivali.
+983,2024-03-01 17:00:00,2024-03-03 23:00:00,Tree Fallen,19.01638943268694,72.81243873450887,Dadar,Open,Citizen reported tree fallen in Dadar.
+984,2024-01-07 15:00:00,2024-01-10 12:00:00,Noise Complaint,19.08055074153578,72.91179369020304,CST Fort,Resolved,Citizen reported tree fallen in CST Fort.
+985,2024-02-24 07:00:00,2024-02-26 17:00:00,Water Leakage,19.13780357231354,72.98956400676003,Worli,Open,Citizen reported road damage in Worli.
+986,2024-01-11 20:00:00,2024-01-14 08:00:00,Garbage,19.02587703759675,72.94090493695913,Vikhroli,Resolved,Citizen reported streetlight issue in Vikhroli.
+987,2024-02-08 20:00:00,2024-02-12 21:00:00,Flooding,19.031367939627273,72.9118053382178,Bandra Kurla Complex,In Progress,Citizen reported garbage in Bandra Kurla Complex.
+988,2024-01-11 07:00:00,2024-01-12 22:00:00,Noise Complaint,19.008056428317396,72.83066090213916,Borivali,In Progress,Citizen reported noise complaint in Borivali.
+989,2024-01-26 02:00:00,2024-01-30 09:00:00,Pothole,19.02857387832126,72.95675850002411,Worli,In Progress,Citizen reported noise complaint in Worli.
+990,2024-01-19 09:00:00,2024-01-23 09:00:00,Garbage,19.0977587312491,72.82446558110048,Borivali,Open,Citizen reported sewage overflow in Borivali.
+991,2024-02-11 01:00:00,2024-02-14 03:00:00,Tree Fallen,19.09047488555355,72.86756464955411,CST Fort,Resolved,Citizen reported flooding in CST Fort.
+992,2024-01-12 07:00:00,2024-01-15 01:00:00,Water Leakage,19.127292052598204,72.95233575619747,Lower Parel,Resolved,Citizen reported illegal parking in Lower Parel.
+993,2024-01-08 14:00:00,2024-01-12 05:00:00,Illegal Parking,19.124717894806903,72.8774470243347,CST Fort,Resolved,Citizen reported pothole in CST Fort.
+994,2024-03-22 18:00:00,2024-03-25 04:00:00,Pothole,19.147182558890247,72.92918330593187,Colaba,Resolved,Citizen reported noise complaint in Colaba.
+995,2024-02-17 21:00:00,2024-02-21 09:00:00,Flooding,19.111870564647244,72.83848534666771,Juhu,Open,Citizen reported flooding in Juhu.
+996,2024-02-14 12:00:00,2024-02-17 02:00:00,Water Leakage,19.100527760232783,72.80373281407398,Juhu,Open,Citizen reported noise complaint in Juhu.
+997,2024-03-08 03:00:00,2024-03-12 15:00:00,Garbage,19.14112354045945,72.97753116574816,Lower Parel,Resolved,Citizen reported flooding in Lower Parel.
+998,2024-01-28 08:00:00,2024-01-28 15:00:00,Sewage Overflow,19.09829460808929,72.98676975670944,Kurla,Open,Citizen reported sewage overflow in Kurla.
+999,2024-01-03 01:00:00,2024-01-04 19:00:00,Road Damage,19.076402196671335,72.81820501702225,Bandra Kurla Complex,Open,Citizen reported noise complaint in Bandra Kurla Complex.
+1000,2024-01-13 06:00:00,2024-01-17 10:00:00,Water Leakage,19.017925712696055,72.86135884367252,Worli,Open,Citizen reported flooding in Worli.

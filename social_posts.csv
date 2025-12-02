@@ -1,0 +1,501 @@
+post_id,created_at,text,lat,lon,neighborhood,sentiment_score,sentiment_label
+1,2024-03-23 00:00:00,Public opinion about illegal parking issue in Andheri West.,19.065058139236953,72.80543423848346,Andheri West,0.464,neutral
+2,2024-01-23 00:00:00,Public opinion about tree fallen issue in Bandra Kurla Complex.,19.075102631660666,72.96554827973172,Bandra Kurla Complex,0.681,positive
+3,2024-02-13 09:00:00,Public opinion about tree fallen issue in Bandra Kurla Complex.,19.150477995730075,72.87700973592602,Bandra Kurla Complex,0.493,neutral
+4,2024-01-03 11:00:00,Public opinion about road damage issue in Andheri East.,19.081498757948786,72.84674809115191,Andheri East,0.517,neutral
+5,2024-02-25 14:00:00,Public opinion about water leakage issue in Worli.,19.15704283733006,72.86092256839312,Worli,0.527,neutral
+6,2024-02-01 20:00:00,Public opinion about pothole issue in Goregaon.,19.108087950923007,72.83363766637746,Goregaon,0.222,negative
+7,2024-01-01 02:00:00,Public opinion about tree fallen issue in Malad.,19.16252874354221,72.99222288851347,Malad,0.373,negative
+8,2024-01-24 07:00:00,Public opinion about noise complaint issue in CST Fort.,19.119573550300135,72.96789754432439,CST Fort,0.443,neutral
+9,2024-01-04 21:00:00,Public opinion about road damage issue in Bandra.,19.032283261029693,72.90681785727006,Bandra,0.54,neutral
+10,2024-01-24 20:00:00,Public opinion about tree fallen issue in Vikhroli.,19.175655858862346,72.84217003525859,Vikhroli,0.589,neutral
+11,2024-01-24 07:00:00,Public opinion about water leakage issue in Kurla.,19.049185656997974,72.99660438943152,Kurla,0.784,positive
+12,2024-02-25 03:00:00,Public opinion about tree fallen issue in Andheri East.,19.1844515562088,72.92175735008199,Andheri East,0.869,positive
+13,2024-03-06 01:00:00,Public opinion about garbage issue in Bandra.,19.078558216300802,72.81622975734965,Bandra,0.269,negative
+14,2024-01-31 02:00:00,Public opinion about pothole issue in Borivali.,19.19440780552146,72.87527528975527,Borivali,0.554,neutral
+15,2024-01-11 15:00:00,Public opinion about illegal parking issue in Lower Parel.,19.092538506344678,72.98724956988244,Lower Parel,0.689,positive
+16,2024-01-17 08:00:00,Public opinion about pothole issue in Malad.,19.01799330385965,72.92268854174797,Malad,0.387,negative
+17,2024-01-24 22:00:00,Public opinion about noise complaint issue in Powai.,19.098567575074,72.94080954001392,Powai,0.678,positive
+18,2024-02-18 13:00:00,Public opinion about water leakage issue in Powai.,19.100065127751247,72.83409541927544,Powai,0.241,negative
+19,2024-01-06 13:00:00,Public opinion about noise complaint issue in Dadar.,19.11763291676081,72.94919468770183,Dadar,0.571,neutral
+20,2024-01-17 08:00:00,Public opinion about sewage overflow issue in Juhu.,19.1695334355205,72.80462350099079,Juhu,0.182,negative
+21,2024-02-24 16:00:00,Public opinion about road damage issue in Kurla.,19.134619957123807,72.93000600941757,Kurla,0.481,neutral
+22,2024-02-09 19:00:00,Public opinion about tree fallen issue in Andheri West.,19.099114943089294,72.90345138275477,Andheri West,0.168,negative
+23,2024-01-27 23:00:00,Public opinion about sewage overflow issue in Bandra.,19.001031856822756,72.83892162790106,Bandra,0.09,negative
+24,2024-03-22 17:00:00,Public opinion about tree fallen issue in Colaba.,19.014888073380284,72.8499968323065,Colaba,0.525,neutral
+25,2024-02-06 20:00:00,Public opinion about pothole issue in Kurla.,19.16161181483272,72.91850615411582,Kurla,0.495,neutral
+26,2024-03-11 02:00:00,Public opinion about flooding issue in Bandra.,19.06671769100379,72.95882222389689,Bandra,0.25,negative
+27,2024-01-11 15:00:00,Public opinion about water leakage issue in Andheri West.,19.017106939814276,72.81213738905893,Andheri West,0.57,neutral
+28,2024-01-06 06:00:00,Public opinion about road damage issue in Malad.,19.18382315755246,72.88838368066368,Malad,0.271,negative
+29,2024-01-05 10:00:00,Public opinion about flooding issue in Bandra Kurla Complex.,19.058983354046834,72.87629109680903,Bandra Kurla Complex,0.24,negative
+30,2024-01-01 21:00:00,Public opinion about pothole issue in Worli.,19.090682249343278,72.89284181862348,Worli,0.375,negative
+31,2024-02-08 17:00:00,Public opinion about streetlight issue issue in Bandra Kurla Complex.,19.10344257850676,72.91756267129254,Bandra Kurla Complex,0.605,positive
+32,2024-03-18 04:00:00,Public opinion about streetlight issue issue in Ghatkopar.,19.114642426559303,72.92747274713054,Ghatkopar,0.545,neutral
+33,2024-01-12 17:00:00,Public opinion about noise complaint issue in Malad.,19.15940511680256,72.81209823657227,Malad,0.302,negative
+34,2024-02-19 19:00:00,Public opinion about pothole issue in Dadar.,19.177044382007633,72.95509913287404,Dadar,0.469,neutral
+35,2024-02-14 04:00:00,Public opinion about sewage overflow issue in Andheri West.,19.117287982490176,72.9356600748667,Andheri West,0.803,positive
+36,2024-01-30 08:00:00,Public opinion about tree fallen issue in Powai.,19.03908142592983,72.84007438069665,Powai,0.737,positive
+37,2024-02-21 04:00:00,Public opinion about tree fallen issue in Sion.,19.138482767836965,72.9704017364657,Sion,0.484,neutral
+38,2024-03-15 18:00:00,Public opinion about streetlight issue issue in Goregaon.,19.157838277385448,72.80843842997541,Goregaon,0.856,positive
+39,2024-01-21 09:00:00,Public opinion about pothole issue in Kurla.,19.09614924152879,72.95366968207446,Kurla,0.33,negative
+40,2024-01-31 23:00:00,Public opinion about illegal parking issue in Juhu.,19.00197841834088,72.87157733295861,Juhu,0.657,positive
+41,2024-01-04 17:00:00,Public opinion about road damage issue in Malad.,19.195061855062374,72.83982457399044,Malad,0.688,positive
+42,2024-01-21 23:00:00,Public opinion about garbage issue in Ghatkopar.,19.03570828616021,72.80429840561163,Ghatkopar,0.608,positive
+43,2024-01-29 21:00:00,Public opinion about flooding issue in Goregaon.,19.18722282083368,72.86101447560817,Goregaon,0.532,neutral
+44,2024-03-16 05:00:00,Public opinion about road damage issue in Bandra Kurla Complex.,19.086743612406234,72.94218842843976,Bandra Kurla Complex,0.953,positive
+45,2024-02-02 06:00:00,Public opinion about streetlight issue issue in Worli.,19.138870779237532,72.86359032183817,Worli,0.246,negative
+46,2024-03-13 21:00:00,Public opinion about road damage issue in Kurla.,19.107093668422376,72.95791755787815,Kurla,0.621,positive
+47,2024-03-23 15:00:00,Public opinion about sewage overflow issue in Bandra.,19.116816444524876,72.89779812724774,Bandra,0.523,neutral
+48,2024-03-05 02:00:00,Public opinion about road damage issue in Borivali.,19.176484417386458,72.95022725389772,Borivali,0.436,neutral
+49,2024-02-29 06:00:00,Public opinion about pothole issue in Chembur.,19.09665941106625,72.99115037842809,Chembur,0.528,neutral
+50,2024-01-18 16:00:00,Public opinion about water leakage issue in Goregaon.,19.04390525653196,72.84060009934318,Goregaon,0.485,neutral
+51,2024-03-20 19:00:00,Public opinion about streetlight issue issue in Bandra.,19.16848632003979,72.85090584836982,Bandra,0.901,positive
+52,2024-02-19 19:00:00,Public opinion about tree fallen issue in Kurla.,19.00822858432718,72.90245241764356,Kurla,0.487,neutral
+53,2024-01-28 01:00:00,Public opinion about noise complaint issue in Lower Parel.,19.05460389313455,72.80494363930757,Lower Parel,0.706,positive
+54,2024-03-12 21:00:00,Public opinion about pothole issue in Bandra.,19.100352983940827,72.9093303779418,Bandra,0.42,neutral
+55,2024-02-16 14:00:00,Public opinion about noise complaint issue in Kurla.,19.0400613193717,72.8393292645739,Kurla,0.563,neutral
+56,2024-01-17 06:00:00,Public opinion about sewage overflow issue in Juhu.,19.1411285275281,72.99959914108793,Juhu,0.46,neutral
+57,2024-03-21 17:00:00,Public opinion about sewage overflow issue in Andheri East.,19.081151696774157,72.91599075609119,Andheri East,0.598,neutral
+58,2024-01-20 10:00:00,Public opinion about tree fallen issue in Chembur.,19.045385260467732,72.9498274150638,Chembur,0.806,positive
+59,2024-01-30 01:00:00,Public opinion about tree fallen issue in Powai.,19.158382977673227,72.86261496669918,Powai,0.54,neutral
+60,2024-03-13 18:00:00,Public opinion about illegal parking issue in Sion.,19.11168936346487,72.87494003346406,Sion,0.722,positive
+61,2024-01-29 23:00:00,Public opinion about pothole issue in CST Fort.,19.045098128049297,72.88514386964702,CST Fort,0.009,negative
+62,2024-03-19 16:00:00,Public opinion about sewage overflow issue in Kurla.,19.02782694720282,72.99544866674042,Kurla,0.243,negative
+63,2024-02-02 12:00:00,Public opinion about tree fallen issue in Juhu.,19.04084092370971,72.87812722930865,Juhu,0.422,neutral
+64,2024-02-24 12:00:00,Public opinion about tree fallen issue in Bandra Kurla Complex.,19.178948758996494,72.81864830132041,Bandra Kurla Complex,0.276,negative
+65,2024-01-03 06:00:00,Public opinion about tree fallen issue in CST Fort.,19.03733842104524,72.81389820711514,CST Fort,0.458,neutral
+66,2024-01-05 21:00:00,Public opinion about sewage overflow issue in Kurla.,19.073730453131397,72.80220941777799,Kurla,0.598,neutral
+67,2024-02-10 19:00:00,Public opinion about tree fallen issue in Powai.,19.148628550870363,72.87779857956632,Powai,0.948,positive
+68,2024-01-14 13:00:00,Public opinion about pothole issue in Sion.,19.120741889737683,72.98783085094439,Sion,0.801,positive
+69,2024-01-13 04:00:00,Public opinion about tree fallen issue in Goregaon.,19.089146316146806,72.96491652488595,Goregaon,0.196,negative
+70,2024-02-19 03:00:00,Public opinion about flooding issue in Lower Parel.,19.007816958035963,72.81822053534971,Lower Parel,0.542,neutral
+71,2024-03-11 06:00:00,Public opinion about water leakage issue in Goregaon.,19.161996952965623,72.83502525749066,Goregaon,0.96,positive
+72,2024-02-29 14:00:00,Public opinion about road damage issue in Andheri West.,19.11372305318048,72.87871026351846,Andheri West,0.954,positive
+73,2024-01-25 21:00:00,Public opinion about illegal parking issue in Powai.,19.133331388110363,72.81334877267189,Powai,0.552,neutral
+74,2024-01-07 12:00:00,Public opinion about tree fallen issue in Kurla.,19.151079373218455,72.90087896848699,Kurla,0.451,neutral
+75,2024-01-03 06:00:00,Public opinion about pothole issue in Lower Parel.,19.01463909840415,72.93889714282099,Lower Parel,0.48,neutral
+76,2024-01-01 21:00:00,Public opinion about garbage issue in Dadar.,19.050121146611396,72.94181992101242,Dadar,0.493,neutral
+77,2024-02-16 19:00:00,Public opinion about pothole issue in Lower Parel.,19.13140452093228,72.94271630786362,Lower Parel,0.788,positive
+78,2024-02-21 19:00:00,Public opinion about noise complaint issue in Juhu.,19.02010302421039,72.85882893074177,Juhu,0.305,negative
+79,2024-01-14 02:00:00,Public opinion about road damage issue in Andheri West.,19.08813159817172,72.83558804574113,Andheri West,0.019,negative
+80,2024-02-24 16:00:00,Public opinion about pothole issue in Bandra Kurla Complex.,19.132507988387957,72.9320080815211,Bandra Kurla Complex,0.489,neutral
+81,2024-03-06 21:00:00,Public opinion about pothole issue in Goregaon.,19.075479106258026,72.84034761030796,Goregaon,0.44,neutral
+82,2024-01-02 05:00:00,Public opinion about water leakage issue in Bandra.,19.06742332848985,72.83843036395305,Bandra,0.983,positive
+83,2024-03-02 18:00:00,Public opinion about road damage issue in Bandra Kurla Complex.,19.03340945101382,72.88313600199297,Bandra Kurla Complex,0.525,neutral
+84,2024-02-03 17:00:00,Public opinion about illegal parking issue in Powai.,19.18778464559895,72.82416079227986,Powai,0.743,positive
+85,2024-01-02 00:00:00,Public opinion about garbage issue in Bandra.,19.077837331910086,72.8917551863493,Bandra,0.148,negative
+86,2024-03-16 13:00:00,Public opinion about flooding issue in Chembur.,19.04371217103466,72.86030684972934,Chembur,0.885,positive
+87,2024-01-15 15:00:00,Public opinion about water leakage issue in Kurla.,19.050388030646793,72.81894891351442,Kurla,0.389,negative
+88,2024-01-29 08:00:00,Public opinion about flooding issue in Kurla.,19.03506620919012,72.95234325659865,Kurla,0.243,negative
+89,2024-02-08 07:00:00,Public opinion about flooding issue in Goregaon.,19.076474279926757,72.92811839095027,Goregaon,0.093,negative
+90,2024-03-05 18:00:00,Public opinion about noise complaint issue in Worli.,19.179355885273303,72.86176972573459,Worli,0.848,positive
+91,2024-01-18 05:00:00,Public opinion about illegal parking issue in Andheri West.,19.030334117078407,72.84087706601923,Andheri West,0.969,positive
+92,2024-01-12 10:00:00,Public opinion about pothole issue in Andheri West.,19.055625288661627,72.92872041432108,Andheri West,0.325,negative
+93,2024-01-20 13:00:00,Public opinion about streetlight issue issue in Goregaon.,19.16938696910869,72.86625405452061,Goregaon,0.816,positive
+94,2024-03-09 09:00:00,Public opinion about tree fallen issue in CST Fort.,19.137469967747148,72.943900443945,CST Fort,0.002,negative
+95,2024-01-06 23:00:00,Public opinion about streetlight issue issue in Dadar.,19.190732237983443,72.81042137240524,Dadar,0.65,positive
+96,2024-01-21 03:00:00,Public opinion about flooding issue in Lower Parel.,19.10148490977014,72.88524796325711,Lower Parel,0.44,neutral
+97,2024-01-22 05:00:00,Public opinion about illegal parking issue in Powai.,19.060620141454567,72.91528436608354,Powai,0.496,neutral
+98,2024-02-03 23:00:00,Public opinion about tree fallen issue in Worli.,19.075543497752793,72.8941426969191,Worli,0.062,negative
+99,2024-01-02 16:00:00,Public opinion about noise complaint issue in Bandra.,19.152385859759775,72.88547945745891,Bandra,0.431,neutral
+100,2024-02-02 11:00:00,Public opinion about tree fallen issue in CST Fort.,19.09273024694003,72.89072062117341,CST Fort,0.055,negative
+101,2024-01-17 16:00:00,Public opinion about sewage overflow issue in Andheri East.,19.030944891149,72.83792516291764,Andheri East,0.162,negative
+102,2024-03-21 05:00:00,Public opinion about pothole issue in CST Fort.,19.078929939822096,72.94843879695705,CST Fort,0.598,neutral
+103,2024-03-19 15:00:00,Public opinion about illegal parking issue in Colaba.,19.024895501710215,72.98642591173292,Colaba,0.905,positive
+104,2024-02-13 11:00:00,Public opinion about streetlight issue issue in Borivali.,19.141825693083735,72.92699594898296,Borivali,0.17,negative
+105,2024-01-21 16:00:00,Public opinion about water leakage issue in Borivali.,19.095545111648004,72.98429370941687,Borivali,0.266,negative
+106,2024-01-23 07:00:00,Public opinion about water leakage issue in Dadar.,19.121087127112553,72.98885304433266,Dadar,0.516,neutral
+107,2024-01-02 01:00:00,Public opinion about streetlight issue issue in CST Fort.,19.023346128718515,72.81846116132199,CST Fort,0.595,neutral
+108,2024-03-15 18:00:00,Public opinion about sewage overflow issue in Ghatkopar.,19.084588971981145,72.96594991300533,Ghatkopar,0.263,negative
+109,2024-02-20 00:00:00,Public opinion about water leakage issue in Bandra.,19.06159577330043,72.88232179843256,Bandra,0.854,positive
+110,2024-01-23 22:00:00,Public opinion about pothole issue in CST Fort.,19.149746014490017,72.98600337318821,CST Fort,0.327,negative
+111,2024-01-09 06:00:00,Public opinion about illegal parking issue in Vikhroli.,19.013968298992133,72.93926334145343,Vikhroli,0.547,neutral
+112,2024-01-16 21:00:00,Public opinion about water leakage issue in Colaba.,19.140809439322847,72.83960410578023,Colaba,0.326,negative
+113,2024-01-18 03:00:00,Public opinion about flooding issue in Powai.,19.011796412989373,72.83654587985453,Powai,0.574,neutral
+114,2024-01-10 07:00:00,Public opinion about flooding issue in Malad.,19.173672398383072,72.83322522652121,Malad,0.751,positive
+115,2024-01-21 00:00:00,Public opinion about flooding issue in Bandra Kurla Complex.,19.095579423733344,72.93456091845115,Bandra Kurla Complex,0.624,positive
+116,2024-03-08 08:00:00,Public opinion about noise complaint issue in Vikhroli.,19.19752376681843,72.81936837019185,Vikhroli,0.75,positive
+117,2024-03-20 12:00:00,Public opinion about streetlight issue issue in Worli.,19.097185230960296,72.95138232758198,Worli,0.578,neutral
+118,2024-03-21 07:00:00,Public opinion about sewage overflow issue in Andheri West.,19.072242125369726,72.87969427016144,Andheri West,0.561,neutral
+119,2024-03-02 21:00:00,Public opinion about streetlight issue issue in Andheri East.,19.167084231805756,72.98500742336938,Andheri East,0.38,negative
+120,2024-02-01 10:00:00,Public opinion about illegal parking issue in Chembur.,19.09038361552112,72.93723697909545,Chembur,0.394,negative
+121,2024-01-02 10:00:00,Public opinion about flooding issue in Kurla.,19.126755460143396,72.97468689835928,Kurla,0.16,negative
+122,2024-03-08 18:00:00,Public opinion about noise complaint issue in Chembur.,19.01627384625127,72.88558325609428,Chembur,0.294,negative
+123,2024-02-21 19:00:00,Public opinion about tree fallen issue in Vikhroli.,19.03901539103976,72.82863228897729,Vikhroli,0.013,negative
+124,2024-03-08 23:00:00,Public opinion about road damage issue in Juhu.,19.017417978199344,72.96647082220474,Juhu,0.489,neutral
+125,2024-01-21 13:00:00,Public opinion about illegal parking issue in Bandra.,19.04867119969672,72.83408660255857,Bandra,0.774,positive
+126,2024-03-18 00:00:00,Public opinion about water leakage issue in Ghatkopar.,19.076697963127955,72.8560715693539,Ghatkopar,0.049,negative
+127,2024-03-19 17:00:00,Public opinion about flooding issue in Bandra.,19.106908660581034,72.94508288128965,Bandra,0.23,negative
+128,2024-01-06 12:00:00,Public opinion about streetlight issue issue in CST Fort.,19.128797308121957,72.87540206448759,CST Fort,0.342,negative
+129,2024-01-20 01:00:00,Public opinion about garbage issue in Bandra Kurla Complex.,19.051818789714112,72.85819530053091,Bandra Kurla Complex,0.736,positive
+130,2024-02-18 21:00:00,Public opinion about streetlight issue issue in CST Fort.,19.07354740519437,72.97066606180871,CST Fort,0.236,negative
+131,2024-03-13 06:00:00,Public opinion about flooding issue in Borivali.,19.07762910571672,72.88473969894594,Borivali,0.265,negative
+132,2024-01-19 22:00:00,Public opinion about tree fallen issue in Lower Parel.,19.021317184560466,72.80183770438774,Lower Parel,0.589,neutral
+133,2024-02-28 00:00:00,Public opinion about flooding issue in Dadar.,19.09115690610919,72.92029308271913,Dadar,0.281,negative
+134,2024-01-28 07:00:00,Public opinion about streetlight issue issue in Bandra Kurla Complex.,19.06177828535792,72.99806702239603,Bandra Kurla Complex,0.541,neutral
+135,2024-02-12 05:00:00,Public opinion about streetlight issue issue in Andheri West.,19.058299020982,72.99329914059744,Andheri West,0.543,neutral
+136,2024-02-29 18:00:00,Public opinion about water leakage issue in Colaba.,19.147145114917407,72.98463157097315,Colaba,0.46,neutral
+137,2024-01-02 20:00:00,Public opinion about noise complaint issue in Chembur.,19.109588581908174,72.86748202953106,Chembur,0.478,neutral
+138,2024-01-25 02:00:00,Public opinion about pothole issue in Juhu.,19.13927526313523,72.83901843533084,Juhu,0.465,neutral
+139,2024-03-13 12:00:00,Public opinion about water leakage issue in Colaba.,19.186915085777027,72.86081480154027,Colaba,0.116,negative
+140,2024-01-18 21:00:00,Public opinion about water leakage issue in Andheri East.,19.043627294606505,72.94967650353261,Andheri East,0.515,neutral
+141,2024-02-02 03:00:00,Public opinion about pothole issue in Colaba.,19.19007963088557,72.88542221289791,Colaba,0.638,positive
+142,2024-01-11 00:00:00,Public opinion about pothole issue in Sion.,19.19605535196578,72.93001956096066,Sion,0.525,neutral
+143,2024-01-11 03:00:00,Public opinion about garbage issue in Colaba.,19.04817108422018,72.89772517875238,Colaba,0.396,negative
+144,2024-03-07 08:00:00,Public opinion about garbage issue in CST Fort.,19.092734755374337,72.96363903082953,CST Fort,0.489,neutral
+145,2024-01-08 01:00:00,Public opinion about noise complaint issue in Vikhroli.,19.02441031260672,72.92828186552046,Vikhroli,0.609,positive
+146,2024-02-29 04:00:00,Public opinion about flooding issue in Colaba.,19.149071858964195,72.9588687428726,Colaba,0.529,neutral
+147,2024-01-11 16:00:00,Public opinion about road damage issue in Juhu.,19.019888251014397,72.81269966023231,Juhu,0.762,positive
+148,2024-03-07 20:00:00,Public opinion about streetlight issue issue in Vikhroli.,19.162439251735936,72.8977126524805,Vikhroli,0.261,negative
+149,2024-03-23 09:00:00,Public opinion about water leakage issue in Colaba.,19.13171647622824,72.8234652134488,Colaba,0.822,positive
+150,2024-02-19 01:00:00,Public opinion about road damage issue in Juhu.,19.041245980043172,72.83224205238793,Juhu,0.407,neutral
+151,2024-01-26 11:00:00,Public opinion about road damage issue in Worli.,19.07271192813855,72.90888543005526,Worli,0.378,negative
+152,2024-03-18 04:00:00,Public opinion about illegal parking issue in Lower Parel.,19.156560364802772,72.93183151563123,Lower Parel,0.831,positive
+153,2024-02-21 17:00:00,Public opinion about noise complaint issue in Bandra Kurla Complex.,19.10764189736633,72.84196790112246,Bandra Kurla Complex,0.075,negative
+154,2024-03-14 01:00:00,Public opinion about sewage overflow issue in Juhu.,19.16652556093814,72.99148458560438,Juhu,0.837,positive
+155,2024-01-07 08:00:00,Public opinion about water leakage issue in Colaba.,19.109969722114453,72.85213488844302,Colaba,0.589,neutral
+156,2024-02-15 17:00:00,Public opinion about road damage issue in Ghatkopar.,19.04075257937693,72.92591364045839,Ghatkopar,0.149,negative
+157,2024-02-21 14:00:00,Public opinion about noise complaint issue in Kurla.,19.03280861440254,72.96431356095297,Kurla,0.593,neutral
+158,2024-01-11 15:00:00,Public opinion about noise complaint issue in Worli.,19.106294033095224,72.93679584942515,Worli,0.732,positive
+159,2024-01-13 11:00:00,Public opinion about garbage issue in Andheri East.,19.173771074113397,72.84515309374578,Andheri East,0.751,positive
+160,2024-03-07 19:00:00,Public opinion about flooding issue in Malad.,19.18512717205808,72.83514627445709,Malad,0.212,negative
+161,2024-03-14 20:00:00,Public opinion about illegal parking issue in Bandra Kurla Complex.,19.056399344729694,72.8542107933871,Bandra Kurla Complex,0.668,positive
+162,2024-03-09 18:00:00,Public opinion about water leakage issue in Juhu.,19.148259427663405,72.9936000567507,Juhu,0.191,negative
+163,2024-01-23 02:00:00,Public opinion about pothole issue in Dadar.,19.001899493763833,72.90271308379356,Dadar,0.294,negative
+164,2024-03-19 08:00:00,Public opinion about illegal parking issue in Goregaon.,19.145083854554883,72.99489996935449,Goregaon,0.073,negative
+165,2024-03-09 03:00:00,Public opinion about noise complaint issue in Worli.,19.09373316392635,72.8573639322457,Worli,0.326,negative
+166,2024-02-24 05:00:00,Public opinion about streetlight issue issue in Worli.,19.17158429486594,72.98949092970142,Worli,0.527,neutral
+167,2024-03-21 15:00:00,Public opinion about pothole issue in Bandra.,19.01872672165202,72.91506333955736,Bandra,0.323,negative
+168,2024-03-23 02:00:00,Public opinion about road damage issue in Dadar.,19.189679337179637,72.9354066126178,Dadar,0.537,neutral
+169,2024-02-29 13:00:00,Public opinion about illegal parking issue in Powai.,19.024938317247436,72.80278005244774,Powai,0.214,negative
+170,2024-01-21 20:00:00,Public opinion about road damage issue in Vikhroli.,19.198844389228498,72.93223482214043,Vikhroli,0.386,negative
+171,2024-03-18 02:00:00,Public opinion about water leakage issue in Dadar.,19.04501371558728,72.81502447481013,Dadar,0.198,negative
+172,2024-02-01 20:00:00,Public opinion about tree fallen issue in Goregaon.,19.193945680727413,72.86759171920127,Goregaon,0.116,negative
+173,2024-01-26 01:00:00,Public opinion about road damage issue in Sion.,19.052950157542625,72.80044686159196,Sion,0.461,neutral
+174,2024-03-11 11:00:00,Public opinion about illegal parking issue in Chembur.,19.17868357157026,72.98708287695506,Chembur,0.742,positive
+175,2024-01-10 03:00:00,Public opinion about garbage issue in Colaba.,19.001030882224025,72.97803925532465,Colaba,0.42,neutral
+176,2024-02-15 03:00:00,Public opinion about tree fallen issue in Bandra Kurla Complex.,19.102863719908164,72.83074213327575,Bandra Kurla Complex,0.554,neutral
+177,2024-02-03 17:00:00,Public opinion about tree fallen issue in Colaba.,19.074861893503794,72.87289913956573,Colaba,0.175,negative
+178,2024-01-14 19:00:00,Public opinion about noise complaint issue in Andheri East.,19.02797488026878,72.94941821759039,Andheri East,0.542,neutral
+179,2024-01-04 10:00:00,Public opinion about noise complaint issue in Kurla.,19.026736066333275,72.88421115390051,Kurla,0.664,positive
+180,2024-01-11 03:00:00,Public opinion about sewage overflow issue in Dadar.,19.084219064547224,72.91002473457986,Dadar,0.556,neutral
+181,2024-01-12 05:00:00,Public opinion about streetlight issue issue in Andheri East.,19.021946556803105,72.82157591699468,Andheri East,0.662,positive
+182,2024-01-05 10:00:00,Public opinion about sewage overflow issue in Andheri East.,19.135662063702696,72.86842819963346,Andheri East,0.456,neutral
+183,2024-01-22 03:00:00,Public opinion about streetlight issue issue in Colaba.,19.12352263205125,72.94584971444493,Colaba,0.712,positive
+184,2024-02-26 20:00:00,Public opinion about flooding issue in Bandra Kurla Complex.,19.16412188325697,72.83968249182983,Bandra Kurla Complex,0.075,negative
+185,2024-02-23 16:00:00,Public opinion about sewage overflow issue in Dadar.,19.12689543835629,72.84587683844634,Dadar,0.598,neutral
+186,2024-01-02 12:00:00,Public opinion about streetlight issue issue in Andheri West.,19.123293471633858,72.81818708608202,Andheri West,0.461,neutral
+187,2024-01-19 22:00:00,Public opinion about noise complaint issue in Vikhroli.,19.067235570290798,72.89583904752337,Vikhroli,0.461,neutral
+188,2024-03-21 11:00:00,Public opinion about illegal parking issue in Kurla.,19.070204902755595,72.88361483998145,Kurla,0.673,positive
+189,2024-01-19 02:00:00,Public opinion about noise complaint issue in Bandra Kurla Complex.,19.057063393998234,72.8560318707056,Bandra Kurla Complex,0.59,neutral
+190,2024-01-10 12:00:00,Public opinion about flooding issue in Juhu.,19.0193774441912,72.80273231667721,Juhu,0.732,positive
+191,2024-02-15 03:00:00,Public opinion about flooding issue in Ghatkopar.,19.120942761557686,72.84765044398642,Ghatkopar,0.834,positive
+192,2024-01-11 06:00:00,Public opinion about road damage issue in Powai.,19.008207786957264,72.99366603629615,Powai,0.882,positive
+193,2024-02-22 19:00:00,Public opinion about road damage issue in Powai.,19.068579593750055,72.94507013182968,Powai,0.077,negative
+194,2024-03-01 17:00:00,Public opinion about sewage overflow issue in Juhu.,19.050505101519207,72.97541506850624,Juhu,0.49,neutral
+195,2024-01-06 18:00:00,Public opinion about noise complaint issue in Vikhroli.,19.09656412365884,72.90475255240698,Vikhroli,0.667,positive
+196,2024-01-04 21:00:00,Public opinion about road damage issue in Powai.,19.19116058433976,72.81215867816566,Powai,0.213,negative
+197,2024-03-23 21:00:00,Public opinion about streetlight issue issue in Vikhroli.,19.014997105547067,72.88754898868609,Vikhroli,0.478,neutral
+198,2024-01-16 16:00:00,Public opinion about road damage issue in Sion.,19.00072010928393,72.91437959554464,Sion,0.205,negative
+199,2024-03-01 09:00:00,Public opinion about pothole issue in Goregaon.,19.144115833230426,72.85176692352206,Goregaon,0.51,neutral
+200,2024-02-15 12:00:00,Public opinion about streetlight issue issue in Dadar.,19.047643354969985,72.80781813508214,Dadar,0.454,neutral
+201,2024-03-11 06:00:00,Public opinion about road damage issue in Borivali.,19.04199447711497,72.82323696762532,Borivali,0.033,negative
+202,2024-01-23 12:00:00,Public opinion about illegal parking issue in Malad.,19.14441591819169,72.88166857644667,Malad,0.525,neutral
+203,2024-01-19 17:00:00,Public opinion about flooding issue in Ghatkopar.,19.146095335431735,72.85593796100726,Ghatkopar,0.815,positive
+204,2024-01-10 01:00:00,Public opinion about streetlight issue issue in Ghatkopar.,19.14452043882872,72.93762307820019,Ghatkopar,0.327,negative
+205,2024-01-28 16:00:00,Public opinion about water leakage issue in CST Fort.,19.053758700495838,72.91633275990158,CST Fort,0.778,positive
+206,2024-03-17 23:00:00,Public opinion about water leakage issue in Lower Parel.,19.095801377436057,72.89919223514424,Lower Parel,0.926,positive
+207,2024-02-25 06:00:00,Public opinion about sewage overflow issue in Colaba.,19.05640884938992,72.86203204417663,Colaba,0.438,neutral
+208,2024-01-21 22:00:00,Public opinion about pothole issue in CST Fort.,19.09100483195354,72.92902375157234,CST Fort,0.89,positive
+209,2024-02-21 11:00:00,Public opinion about streetlight issue issue in Bandra Kurla Complex.,19.019945988622123,72.87679810974109,Bandra Kurla Complex,0.905,positive
+210,2024-03-06 17:00:00,Public opinion about illegal parking issue in Andheri East.,19.0167191092188,72.82852712115437,Andheri East,0.983,positive
+211,2024-03-13 18:00:00,Public opinion about tree fallen issue in Chembur.,19.141491150982628,72.8404643284369,Chembur,0.123,negative
+212,2024-01-14 04:00:00,Public opinion about road damage issue in Ghatkopar.,19.04876177170258,72.90870528771288,Ghatkopar,0.018,negative
+213,2024-01-26 07:00:00,Public opinion about sewage overflow issue in Worli.,19.02051321791342,72.97729137366485,Worli,0.6,positive
+214,2024-01-13 13:00:00,Public opinion about water leakage issue in CST Fort.,19.070661982380397,72.85736924145502,CST Fort,0.045,negative
+215,2024-01-10 09:00:00,Public opinion about garbage issue in Malad.,19.04490449145695,72.99129329764224,Malad,0.467,neutral
+216,2024-03-17 10:00:00,Public opinion about noise complaint issue in Worli.,19.008669366843264,72.8302205937774,Worli,0.17,negative
+217,2024-02-23 07:00:00,Public opinion about garbage issue in Bandra Kurla Complex.,19.16351250899882,72.86967713665277,Bandra Kurla Complex,0.532,neutral
+218,2024-03-08 07:00:00,Public opinion about tree fallen issue in Dadar.,19.000435752960612,72.98661898967333,Dadar,0.179,negative
+219,2024-03-10 12:00:00,Public opinion about sewage overflow issue in Ghatkopar.,19.01346272694046,72.91556857589998,Ghatkopar,0.636,positive
+220,2024-01-31 02:00:00,Public opinion about streetlight issue issue in Worli.,19.063863155982204,72.8847664139886,Worli,0.321,negative
+221,2024-02-02 16:00:00,Public opinion about flooding issue in Juhu.,19.083731926306097,72.89942045888118,Juhu,0.564,neutral
+222,2024-03-02 00:00:00,Public opinion about pothole issue in Goregaon.,19.084368152211525,72.91557528790324,Goregaon,0.081,negative
+223,2024-01-31 22:00:00,Public opinion about water leakage issue in Bandra Kurla Complex.,19.11167489360858,72.99152315427898,Bandra Kurla Complex,0.965,positive
+224,2024-01-26 03:00:00,Public opinion about water leakage issue in Juhu.,19.09207767716667,72.96705046721296,Juhu,0.566,neutral
+225,2024-01-11 00:00:00,Public opinion about garbage issue in CST Fort.,19.19241039707628,72.94079257122141,CST Fort,0.149,negative
+226,2024-02-26 13:00:00,Public opinion about pothole issue in Colaba.,19.11632141481902,72.89536531394337,Colaba,0.659,positive
+227,2024-02-18 13:00:00,Public opinion about noise complaint issue in Colaba.,19.166213598569797,72.88329897396224,Colaba,0.55,neutral
+228,2024-02-10 02:00:00,Public opinion about flooding issue in Andheri East.,19.082304496649737,72.86746739811296,Andheri East,0.412,neutral
+229,2024-03-05 02:00:00,Public opinion about noise complaint issue in CST Fort.,19.03471604064598,72.83206975759695,CST Fort,0.575,neutral
+230,2024-03-19 10:00:00,Public opinion about sewage overflow issue in Goregaon.,19.114413026723074,72.86120679186187,Goregaon,0.454,neutral
+231,2024-03-22 03:00:00,Public opinion about flooding issue in Andheri West.,19.025026671205662,72.84237284869015,Andheri West,0.757,positive
+232,2024-03-12 19:00:00,Public opinion about pothole issue in Chembur.,19.015441848064302,72.93848531912033,Chembur,0.481,neutral
+233,2024-03-09 13:00:00,Public opinion about illegal parking issue in Ghatkopar.,19.074295627544295,72.88484437792708,Ghatkopar,0.642,positive
+234,2024-01-03 09:00:00,Public opinion about streetlight issue issue in Bandra Kurla Complex.,19.04790598345132,72.83255208066339,Bandra Kurla Complex,0.685,positive
+235,2024-02-17 01:00:00,Public opinion about tree fallen issue in Goregaon.,19.040345183966142,72.98584038173014,Goregaon,0.514,neutral
+236,2024-01-04 21:00:00,Public opinion about road damage issue in Malad.,19.0096097801843,72.81864218703436,Malad,0.992,positive
+237,2024-01-17 15:00:00,Public opinion about road damage issue in Borivali.,19.062894488501314,72.87812826145543,Borivali,0.881,positive
+238,2024-01-09 14:00:00,Public opinion about pothole issue in Andheri East.,19.100435423564157,72.95501203708378,Andheri East,0.348,negative
+239,2024-01-25 18:00:00,Public opinion about water leakage issue in Bandra.,19.032244600581436,72.93647479632959,Bandra,0.354,negative
+240,2024-03-06 14:00:00,Public opinion about illegal parking issue in Vikhroli.,19.143710907043587,72.99868332589219,Vikhroli,0.209,negative
+241,2024-02-08 04:00:00,Public opinion about sewage overflow issue in Borivali.,19.157070371704098,72.86780414177602,Borivali,0.356,negative
+242,2024-01-21 09:00:00,Public opinion about pothole issue in Bandra.,19.041764128203702,72.92207744659018,Bandra,0.827,positive
+243,2024-01-13 04:00:00,Public opinion about water leakage issue in Bandra.,19.153263462886898,72.8619084619688,Bandra,0.463,neutral
+244,2024-01-06 19:00:00,Public opinion about tree fallen issue in Bandra.,19.056023464465902,72.87266565315927,Bandra,0.672,positive
+245,2024-01-22 20:00:00,Public opinion about noise complaint issue in Dadar.,19.152629273946072,72.88840907760007,Dadar,0.989,positive
+246,2024-02-04 05:00:00,Public opinion about illegal parking issue in Dadar.,19.081806646074355,72.92393670069745,Dadar,0.569,neutral
+247,2024-01-08 02:00:00,Public opinion about streetlight issue issue in Ghatkopar.,19.136440179367654,72.90118848599506,Ghatkopar,0.023,negative
+248,2024-02-29 17:00:00,Public opinion about streetlight issue issue in Bandra Kurla Complex.,19.16424700701356,72.80158858918332,Bandra Kurla Complex,0.514,neutral
+249,2024-02-03 03:00:00,Public opinion about garbage issue in Borivali.,19.174831777009782,72.93383011235818,Borivali,0.507,neutral
+250,2024-01-08 07:00:00,Public opinion about flooding issue in CST Fort.,19.036054671901134,72.8216696663461,CST Fort,0.466,neutral
+251,2024-02-11 11:00:00,Public opinion about water leakage issue in Bandra Kurla Complex.,19.042527037415343,72.94825695228013,Bandra Kurla Complex,0.509,neutral
+252,2024-02-24 15:00:00,Public opinion about tree fallen issue in CST Fort.,19.042694028198998,72.91364131425517,CST Fort,0.975,positive
+253,2024-01-19 05:00:00,Public opinion about noise complaint issue in Worli.,19.01081550301834,72.97360412034831,Worli,0.435,neutral
+254,2024-02-04 13:00:00,Public opinion about pothole issue in Lower Parel.,19.016341822293903,72.97475517796309,Lower Parel,0.534,neutral
+255,2024-01-08 21:00:00,Public opinion about road damage issue in Malad.,19.17899131760246,72.88570685884658,Malad,0.679,positive
+256,2024-02-28 18:00:00,Public opinion about road damage issue in Worli.,19.156771478296353,72.99311796679599,Worli,0.514,neutral
+257,2024-03-07 19:00:00,Public opinion about illegal parking issue in Sion.,19.17875585794021,72.83971199553878,Sion,0.329,negative
+258,2024-01-02 05:00:00,Public opinion about sewage overflow issue in Dadar.,19.030101255918296,72.89173181345137,Dadar,0.423,neutral
+259,2024-01-23 10:00:00,Public opinion about pothole issue in Lower Parel.,19.104138339642116,72.80073537824785,Lower Parel,0.854,positive
+260,2024-01-19 15:00:00,Public opinion about streetlight issue issue in Juhu.,19.14914150830959,72.83753138843204,Juhu,0.84,positive
+261,2024-03-23 22:00:00,Public opinion about garbage issue in Borivali.,19.13592564847594,72.99102089109178,Borivali,0.579,neutral
+262,2024-02-29 16:00:00,Public opinion about illegal parking issue in Worli.,19.099826132728026,72.99980963387489,Worli,0.566,neutral
+263,2024-01-10 16:00:00,Public opinion about noise complaint issue in Borivali.,19.185269771778305,72.89176471297202,Borivali,0.821,positive
+264,2024-03-13 02:00:00,Public opinion about garbage issue in Malad.,19.131921121013985,72.93605636721476,Malad,0.343,negative
+265,2024-03-09 18:00:00,Public opinion about flooding issue in Andheri East.,19.16744690254899,72.81792758800033,Andheri East,0.3,negative
+266,2024-03-20 02:00:00,Public opinion about streetlight issue issue in Vikhroli.,19.108946748226437,72.92670503026858,Vikhroli,0.341,negative
+267,2024-01-20 00:00:00,Public opinion about tree fallen issue in Bandra Kurla Complex.,19.155376050553663,72.91031758245987,Bandra Kurla Complex,0.943,positive
+268,2024-02-05 05:00:00,Public opinion about noise complaint issue in CST Fort.,19.181598713726427,72.92897188321326,CST Fort,0.976,positive
+269,2024-03-16 01:00:00,Public opinion about pothole issue in Worli.,19.131736368335037,72.86147933727277,Worli,0.166,negative
+270,2024-01-03 05:00:00,Public opinion about sewage overflow issue in Vikhroli.,19.03067506967561,72.87488114810104,Vikhroli,0.384,negative
+271,2024-01-21 15:00:00,Public opinion about sewage overflow issue in CST Fort.,19.111147916277485,72.87827247856954,CST Fort,0.921,positive
+272,2024-03-03 03:00:00,Public opinion about road damage issue in Vikhroli.,19.034743454162953,72.98083427446801,Vikhroli,0.775,positive
+273,2024-01-11 02:00:00,Public opinion about pothole issue in Ghatkopar.,19.12628821369549,72.95685625879766,Ghatkopar,0.037,negative
+274,2024-02-07 07:00:00,Public opinion about flooding issue in Dadar.,19.002307624561926,72.95400644629193,Dadar,0.847,positive
+275,2024-02-02 15:00:00,Public opinion about streetlight issue issue in Lower Parel.,19.00505797526589,72.9468338327565,Lower Parel,0.096,negative
+276,2024-01-26 08:00:00,Public opinion about pothole issue in CST Fort.,19.03876578291568,72.96809135860987,CST Fort,0.455,neutral
+277,2024-02-24 11:00:00,Public opinion about noise complaint issue in Bandra Kurla Complex.,19.196959567933312,72.97338780925188,Bandra Kurla Complex,0.425,neutral
+278,2024-03-17 08:00:00,Public opinion about garbage issue in Borivali.,19.03612553938147,72.81547628565765,Borivali,0.756,positive
+279,2024-02-11 12:00:00,Public opinion about water leakage issue in Worli.,19.19184343461049,72.8152625370179,Worli,0.527,neutral
+280,2024-01-16 08:00:00,Public opinion about illegal parking issue in Sion.,19.059750996545166,72.98072763410013,Sion,0.39,negative
+281,2024-02-11 07:00:00,Public opinion about flooding issue in Andheri East.,19.198983209750065,72.9199985735811,Andheri East,0.809,positive
+282,2024-01-03 12:00:00,Public opinion about illegal parking issue in Dadar.,19.107190835510252,72.90359898434839,Dadar,0.947,positive
+283,2024-01-12 19:00:00,Public opinion about road damage issue in Dadar.,19.043952222292784,72.94554877980292,Dadar,0.44,neutral
+284,2024-02-25 15:00:00,Public opinion about water leakage issue in Chembur.,19.05886417547918,72.94903889120968,Chembur,0.48,neutral
+285,2024-01-17 21:00:00,Public opinion about water leakage issue in Ghatkopar.,19.137411491343432,72.97746297823994,Ghatkopar,0.559,neutral
+286,2024-03-08 18:00:00,Public opinion about flooding issue in Worli.,19.041166360607388,72.94441206974957,Worli,0.549,neutral
+287,2024-01-10 04:00:00,Public opinion about water leakage issue in Sion.,19.12145913002349,72.88586259514051,Sion,0.527,neutral
+288,2024-03-16 21:00:00,Public opinion about road damage issue in Sion.,19.00675200217679,72.90227136202613,Sion,0.565,neutral
+289,2024-01-31 01:00:00,Public opinion about illegal parking issue in Kurla.,19.079661333605557,72.82292999055967,Kurla,0.472,neutral
+290,2024-02-01 17:00:00,Public opinion about flooding issue in Andheri East.,19.029007935195438,72.86289057898864,Andheri East,0.543,neutral
+291,2024-03-08 20:00:00,Public opinion about road damage issue in Bandra.,19.064312247781075,72.84652974838262,Bandra,0.442,neutral
+292,2024-01-24 17:00:00,Public opinion about illegal parking issue in Bandra.,19.14325312466607,72.98925421220565,Bandra,0.302,negative
+293,2024-03-10 09:00:00,Public opinion about tree fallen issue in Chembur.,19.06402428179704,72.83942465044507,Chembur,0.455,neutral
+294,2024-01-15 14:00:00,Public opinion about flooding issue in Goregaon.,19.12028613586258,72.91823421922751,Goregaon,0.313,negative
+295,2024-01-01 09:00:00,Public opinion about pothole issue in CST Fort.,19.182328628691693,72.85687316377619,CST Fort,0.958,positive
+296,2024-01-06 22:00:00,Public opinion about garbage issue in Worli.,19.093978670381187,72.96597004354375,Worli,0.138,negative
+297,2024-02-17 11:00:00,Public opinion about garbage issue in Andheri West.,19.154922686983905,72.89876372011351,Andheri West,0.597,neutral
+298,2024-03-12 22:00:00,Public opinion about illegal parking issue in Andheri East.,19.074781216588175,72.92359540030769,Andheri East,0.619,positive
+299,2024-03-14 12:00:00,Public opinion about road damage issue in Colaba.,19.137519782370706,72.88713649247042,Colaba,0.676,positive
+300,2024-01-01 10:00:00,Public opinion about illegal parking issue in Ghatkopar.,19.18682207120693,72.97360297449303,Ghatkopar,0.644,positive
+301,2024-02-28 16:00:00,Public opinion about water leakage issue in Ghatkopar.,19.122550126599712,72.96249710526996,Ghatkopar,0.184,negative
+302,2024-01-28 05:00:00,Public opinion about flooding issue in Worli.,19.172378979843856,72.95060696539898,Worli,0.211,negative
+303,2024-02-10 18:00:00,Public opinion about garbage issue in Kurla.,19.132253795102393,72.9952698905476,Kurla,0.306,negative
+304,2024-01-31 02:00:00,Public opinion about pothole issue in Powai.,19.111703046911273,72.97457446641084,Powai,0.024,negative
+305,2024-02-27 05:00:00,Public opinion about road damage issue in Powai.,19.043227093619333,72.96370228884378,Powai,0.442,neutral
+306,2024-02-13 20:00:00,Public opinion about water leakage issue in Malad.,19.171691766848205,72.9520975916749,Malad,0.202,negative
+307,2024-01-19 16:00:00,Public opinion about noise complaint issue in Lower Parel.,19.183339448815055,72.87711514975885,Lower Parel,0.075,negative
+308,2024-02-06 02:00:00,Public opinion about garbage issue in Sion.,19.032839264998238,72.8614293559663,Sion,0.043,negative
+309,2024-01-21 12:00:00,Public opinion about garbage issue in Ghatkopar.,19.003317586919813,72.8921693640754,Ghatkopar,0.79,positive
+310,2024-03-20 02:00:00,Public opinion about tree fallen issue in Powai.,19.110060852891305,72.87088536684435,Powai,0.759,positive
+311,2024-01-24 06:00:00,Public opinion about water leakage issue in CST Fort.,19.073956135061103,72.80982688016984,CST Fort,0.076,negative
+312,2024-02-20 16:00:00,Public opinion about garbage issue in Vikhroli.,19.05518513996834,72.92148962690474,Vikhroli,0.41,neutral
+313,2024-01-19 17:00:00,Public opinion about flooding issue in Sion.,19.023037581224944,72.9790116921599,Sion,0.506,neutral
+314,2024-02-29 16:00:00,Public opinion about streetlight issue issue in Bandra Kurla Complex.,19.143164663619636,72.87838161795271,Bandra Kurla Complex,0.894,positive
+315,2024-01-15 14:00:00,Public opinion about road damage issue in Malad.,19.15714553028878,72.86952662264838,Malad,0.038,negative
+316,2024-03-18 11:00:00,Public opinion about water leakage issue in Malad.,19.140094245407163,72.8953516658233,Malad,0.028,negative
+317,2024-01-29 08:00:00,Public opinion about noise complaint issue in Andheri East.,19.179973844372057,72.82836673105096,Andheri East,0.071,negative
+318,2024-03-16 04:00:00,Public opinion about streetlight issue issue in Andheri East.,19.015395413593538,72.93584058845082,Andheri East,0.0,negative
+319,2024-02-10 07:00:00,Public opinion about water leakage issue in Sion.,19.02187719947871,72.96378528776376,Sion,0.21,negative
+320,2024-03-05 10:00:00,Public opinion about road damage issue in Malad.,19.0293165918816,72.81878201976417,Malad,0.14,negative
+321,2024-01-22 23:00:00,Public opinion about road damage issue in Lower Parel.,19.132681704292438,72.85070736909552,Lower Parel,0.931,positive
+322,2024-03-07 02:00:00,Public opinion about water leakage issue in Chembur.,19.132787404741283,72.97302554831231,Chembur,0.708,positive
+323,2024-02-05 00:00:00,Public opinion about sewage overflow issue in Dadar.,19.17125310483613,72.93187338261914,Dadar,0.449,neutral
+324,2024-01-31 16:00:00,Public opinion about road damage issue in CST Fort.,19.041261504209587,72.81785479663884,CST Fort,0.251,negative
+325,2024-03-17 17:00:00,Public opinion about sewage overflow issue in Vikhroli.,19.182478090300066,72.99746633314834,Vikhroli,0.706,positive
+326,2024-02-20 06:00:00,Public opinion about flooding issue in Malad.,19.083458857156735,72.9987887416426,Malad,0.616,positive
+327,2024-01-11 11:00:00,Public opinion about water leakage issue in Borivali.,19.086691924624642,72.89100553477803,Borivali,0.402,neutral
+328,2024-02-09 19:00:00,Public opinion about garbage issue in Malad.,19.136184613630515,72.90463723386328,Malad,0.195,negative
+329,2024-03-09 05:00:00,Public opinion about pothole issue in Powai.,19.058945345901837,72.89077163642787,Powai,0.425,neutral
+330,2024-02-06 17:00:00,Public opinion about road damage issue in Andheri West.,19.070451104134698,72.96682201027966,Andheri West,0.576,neutral
+331,2024-02-26 18:00:00,Public opinion about flooding issue in Bandra.,19.191704858495125,72.91214982294296,Bandra,0.079,negative
+332,2024-03-19 08:00:00,Public opinion about sewage overflow issue in Chembur.,19.016143587664963,72.84377155308744,Chembur,0.536,neutral
+333,2024-03-23 12:00:00,Public opinion about illegal parking issue in Malad.,19.180832564977017,72.97860672810862,Malad,0.272,negative
+334,2024-03-09 15:00:00,Public opinion about garbage issue in Powai.,19.115633483438458,72.9366642367358,Powai,0.511,neutral
+335,2024-01-26 08:00:00,Public opinion about water leakage issue in Juhu.,19.113333018015503,72.92566376546198,Juhu,0.75,positive
+336,2024-02-14 22:00:00,Public opinion about tree fallen issue in Borivali.,19.08838026627024,72.8626520924327,Borivali,0.493,neutral
+337,2024-01-03 08:00:00,Public opinion about streetlight issue issue in Worli.,19.182511658309263,72.8052844240628,Worli,0.902,positive
+338,2024-02-19 12:00:00,Public opinion about water leakage issue in Juhu.,19.102441359122263,72.82545497211946,Juhu,0.338,negative
+339,2024-02-04 09:00:00,Public opinion about garbage issue in Vikhroli.,19.134015846261313,72.89256156356257,Vikhroli,0.417,neutral
+340,2024-01-29 10:00:00,Public opinion about flooding issue in Sion.,19.11886793687552,72.96438802673008,Sion,0.573,neutral
+341,2024-02-27 13:00:00,Public opinion about streetlight issue issue in Powai.,19.10216417422796,72.94339027561698,Powai,0.198,negative
+342,2024-03-17 09:00:00,Public opinion about tree fallen issue in Malad.,19.135136152266963,72.97045113914426,Malad,0.003,negative
+343,2024-02-23 05:00:00,Public opinion about streetlight issue issue in Andheri East.,19.13755493939027,72.8229417727398,Andheri East,0.842,positive
+344,2024-01-09 20:00:00,Public opinion about water leakage issue in Lower Parel.,19.09474848065474,72.96654529050858,Lower Parel,0.424,neutral
+345,2024-03-10 23:00:00,Public opinion about sewage overflow issue in Ghatkopar.,19.046985570850552,72.96954565725731,Ghatkopar,0.247,negative
+346,2024-01-13 11:00:00,Public opinion about tree fallen issue in Goregaon.,19.12723943296322,72.83696157059325,Goregaon,0.805,positive
+347,2024-01-25 17:00:00,Public opinion about garbage issue in Sion.,19.057889806728863,72.82000393712384,Sion,0.455,neutral
+348,2024-02-09 14:00:00,Public opinion about noise complaint issue in Andheri East.,19.083379293700297,72.88496659122134,Andheri East,0.513,neutral
+349,2024-01-03 21:00:00,Public opinion about tree fallen issue in Lower Parel.,19.129021797553335,72.97864419468819,Lower Parel,0.963,positive
+350,2024-01-24 15:00:00,Public opinion about road damage issue in Vikhroli.,19.001824012371532,72.8316629057493,Vikhroli,0.21,negative
+351,2024-01-06 08:00:00,Public opinion about noise complaint issue in Sion.,19.03489937582004,72.83028054289798,Sion,0.572,neutral
+352,2024-03-19 19:00:00,Public opinion about road damage issue in Chembur.,19.078785745901182,72.98323200470108,Chembur,0.521,neutral
+353,2024-03-07 04:00:00,Public opinion about sewage overflow issue in Kurla.,19.131781020053378,72.8518452035329,Kurla,0.247,negative
+354,2024-01-06 18:00:00,Public opinion about tree fallen issue in Colaba.,19.008985826417092,72.97040623684656,Colaba,0.639,positive
+355,2024-01-28 14:00:00,Public opinion about sewage overflow issue in Goregaon.,19.15198185627391,72.99626567925772,Goregaon,0.96,positive
+356,2024-03-19 17:00:00,Public opinion about flooding issue in Bandra Kurla Complex.,19.012873980495225,72.92238072492255,Bandra Kurla Complex,0.939,positive
+357,2024-02-23 20:00:00,Public opinion about flooding issue in Kurla.,19.168135871037034,72.98471016909788,Kurla,0.879,positive
+358,2024-02-17 11:00:00,Public opinion about road damage issue in Lower Parel.,19.039946885698612,72.85049898846611,Lower Parel,0.065,negative
+359,2024-03-10 00:00:00,Public opinion about water leakage issue in Andheri East.,19.158000843513452,72.8172036596866,Andheri East,0.013,negative
+360,2024-03-17 05:00:00,Public opinion about road damage issue in Sion.,19.001047257124725,72.95487713427548,Sion,0.273,negative
+361,2024-02-12 08:00:00,Public opinion about water leakage issue in Chembur.,19.038027380157118,72.84149495597238,Chembur,0.223,negative
+362,2024-03-09 09:00:00,Public opinion about garbage issue in CST Fort.,19.013430935798404,72.88550234977225,CST Fort,0.828,positive
+363,2024-01-11 01:00:00,Public opinion about noise complaint issue in Juhu.,19.099742448673506,72.81029580176099,Juhu,0.564,neutral
+364,2024-02-03 07:00:00,Public opinion about flooding issue in Colaba.,19.140654662784794,72.81359056364363,Colaba,0.515,neutral
+365,2024-02-12 16:00:00,Public opinion about noise complaint issue in Juhu.,19.0624478644121,72.92372898318864,Juhu,0.375,negative
+366,2024-02-25 17:00:00,Public opinion about road damage issue in Ghatkopar.,19.005995605934075,72.86760904851765,Ghatkopar,0.734,positive
+367,2024-03-10 16:00:00,Public opinion about flooding issue in Andheri West.,19.146774533882155,72.98483485245309,Andheri West,0.797,positive
+368,2024-02-29 23:00:00,Public opinion about garbage issue in Borivali.,19.167000691243373,72.9614974991014,Borivali,0.98,positive
+369,2024-03-16 17:00:00,Public opinion about illegal parking issue in Ghatkopar.,19.11028505039032,72.9893201353095,Ghatkopar,0.203,negative
+370,2024-02-06 19:00:00,Public opinion about streetlight issue issue in Goregaon.,19.09551851794633,72.95630836762463,Goregaon,0.972,positive
+371,2024-02-15 14:00:00,Public opinion about water leakage issue in Andheri East.,19.121627779096805,72.87587767792037,Andheri East,0.151,negative
+372,2024-02-06 16:00:00,Public opinion about illegal parking issue in Bandra Kurla Complex.,19.14026755754178,72.90990898480679,Bandra Kurla Complex,0.523,neutral
+373,2024-01-17 12:00:00,Public opinion about road damage issue in Goregaon.,19.068625127429552,72.98361371764231,Goregaon,0.637,positive
+374,2024-02-18 11:00:00,Public opinion about pothole issue in Goregaon.,19.00915594397625,72.96035341920688,Goregaon,0.631,positive
+375,2024-01-27 19:00:00,Public opinion about garbage issue in Goregaon.,19.069933492842935,72.9310417903817,Goregaon,0.48,neutral
+376,2024-01-07 12:00:00,Public opinion about streetlight issue issue in Chembur.,19.05003977110739,72.9087292391149,Chembur,0.366,negative
+377,2024-02-07 20:00:00,Public opinion about illegal parking issue in Juhu.,19.14262677178192,72.98828539753993,Juhu,0.449,neutral
+378,2024-02-29 13:00:00,Public opinion about streetlight issue issue in Borivali.,19.108283834909567,72.82087563433349,Borivali,0.524,neutral
+379,2024-03-18 19:00:00,Public opinion about water leakage issue in Goregaon.,19.02742629772637,72.9951876811996,Goregaon,0.442,neutral
+380,2024-01-04 01:00:00,Public opinion about flooding issue in Lower Parel.,19.195581940166807,72.93966838783066,Lower Parel,0.609,positive
+381,2024-02-02 18:00:00,Public opinion about sewage overflow issue in Andheri West.,19.06008256946084,72.99301929486467,Andheri West,0.477,neutral
+382,2024-02-02 19:00:00,Public opinion about pothole issue in CST Fort.,19.088803947038077,72.8448896902885,CST Fort,0.864,positive
+383,2024-02-16 05:00:00,Public opinion about illegal parking issue in Kurla.,19.152599262219375,72.98744477782546,Kurla,0.518,neutral
+384,2024-03-02 22:00:00,Public opinion about road damage issue in Worli.,19.165847891005175,72.88681520203612,Worli,0.323,negative
+385,2024-02-03 02:00:00,Public opinion about road damage issue in Malad.,19.19049471873238,72.98649453919823,Malad,0.227,negative
+386,2024-01-23 04:00:00,Public opinion about noise complaint issue in Goregaon.,19.0325097739105,72.87625820706387,Goregaon,0.963,positive
+387,2024-01-08 07:00:00,Public opinion about noise complaint issue in Malad.,19.199761218204994,72.95426784089625,Malad,0.408,neutral
+388,2024-02-26 06:00:00,Public opinion about water leakage issue in Andheri East.,19.05010265526537,72.93060622186997,Andheri East,0.723,positive
+389,2024-02-07 20:00:00,Public opinion about streetlight issue issue in Lower Parel.,19.092544853713015,72.88798185588251,Lower Parel,0.986,positive
+390,2024-02-04 20:00:00,Public opinion about noise complaint issue in Ghatkopar.,19.011716967194634,72.98776685160331,Ghatkopar,0.176,negative
+391,2024-03-06 08:00:00,Public opinion about pothole issue in Chembur.,19.157347141617752,72.85190816055098,Chembur,0.691,positive
+392,2024-01-20 20:00:00,Public opinion about pothole issue in Vikhroli.,19.022889312587083,72.80770035562553,Vikhroli,0.408,neutral
+393,2024-03-22 05:00:00,Public opinion about pothole issue in Ghatkopar.,19.142909912753062,72.85181095000398,Ghatkopar,0.871,positive
+394,2024-02-21 05:00:00,Public opinion about flooding issue in Vikhroli.,19.04693937204738,72.82183269571883,Vikhroli,0.415,neutral
+395,2024-02-01 16:00:00,Public opinion about flooding issue in Bandra.,19.16582757059141,72.93620325239893,Bandra,0.01,negative
+396,2024-03-08 06:00:00,Public opinion about illegal parking issue in Borivali.,19.072057389222064,72.9950197658064,Borivali,0.459,neutral
+397,2024-01-04 19:00:00,Public opinion about road damage issue in Sion.,19.05817452658759,72.83001265065651,Sion,0.642,positive
+398,2024-03-07 20:00:00,Public opinion about sewage overflow issue in Powai.,19.11629729973203,72.8688105492889,Powai,0.407,neutral
+399,2024-03-06 01:00:00,Public opinion about sewage overflow issue in Bandra.,19.199564170314687,72.81568899446007,Bandra,0.826,positive
+400,2024-02-15 23:00:00,Public opinion about illegal parking issue in Vikhroli.,19.14660913217253,72.96951901596557,Vikhroli,0.843,positive
+401,2024-01-23 23:00:00,Public opinion about tree fallen issue in Goregaon.,19.03900471901299,72.91504874720135,Goregaon,0.554,neutral
+402,2024-01-27 20:00:00,Public opinion about illegal parking issue in Goregaon.,19.1496376558727,72.82308338387769,Goregaon,0.576,neutral
+403,2024-02-17 19:00:00,Public opinion about water leakage issue in Chembur.,19.101128688568537,72.98292710239038,Chembur,0.092,negative
+404,2024-03-19 23:00:00,Public opinion about noise complaint issue in Worli.,19.107523179419257,72.95528965429853,Worli,0.104,negative
+405,2024-01-30 03:00:00,Public opinion about streetlight issue issue in Worli.,19.062768867787664,72.81630119146183,Worli,0.253,negative
+406,2024-03-17 18:00:00,Public opinion about tree fallen issue in Colaba.,19.035983142072567,72.89081382902788,Colaba,0.767,positive
+407,2024-03-04 09:00:00,Public opinion about road damage issue in Worli.,19.020199074039457,72.97389175896953,Worli,0.876,positive
+408,2024-03-19 09:00:00,Public opinion about illegal parking issue in Dadar.,19.077622826254757,72.8844717373764,Dadar,0.448,neutral
+409,2024-03-17 13:00:00,Public opinion about tree fallen issue in Bandra Kurla Complex.,19.16494311675184,72.86732809631746,Bandra Kurla Complex,0.142,negative
+410,2024-03-18 17:00:00,Public opinion about flooding issue in Worli.,19.081774945007016,72.8899507429312,Worli,0.54,neutral
+411,2024-03-19 04:00:00,Public opinion about sewage overflow issue in Dadar.,19.164021213258238,72.90187479717103,Dadar,0.837,positive
+412,2024-01-28 08:00:00,Public opinion about illegal parking issue in Sion.,19.087717408205155,72.90173343825717,Sion,0.419,neutral
+413,2024-01-05 02:00:00,Public opinion about illegal parking issue in Sion.,19.112826267656203,72.97946032512962,Sion,0.129,negative
+414,2024-03-05 14:00:00,Public opinion about garbage issue in Powai.,19.035683162441124,72.82863931215097,Powai,0.515,neutral
+415,2024-01-30 15:00:00,Public opinion about noise complaint issue in Ghatkopar.,19.056958191343536,72.82371021552062,Ghatkopar,0.577,neutral
+416,2024-02-21 17:00:00,Public opinion about water leakage issue in Ghatkopar.,19.150693760970412,72.98490317051362,Ghatkopar,0.638,positive
+417,2024-01-03 08:00:00,Public opinion about pothole issue in Juhu.,19.11967830792448,72.80794900798776,Juhu,0.333,negative
+418,2024-02-01 12:00:00,Public opinion about noise complaint issue in Sion.,19.04062818777835,72.9883611916719,Sion,0.504,neutral
+419,2024-03-19 08:00:00,Public opinion about water leakage issue in Bandra Kurla Complex.,19.02192297535576,72.94126443999883,Bandra Kurla Complex,0.499,neutral
+420,2024-01-24 18:00:00,Public opinion about water leakage issue in Borivali.,19.146326748533124,72.82329252804583,Borivali,0.898,positive
+421,2024-02-13 06:00:00,Public opinion about pothole issue in Vikhroli.,19.067067432814998,72.89069281165395,Vikhroli,0.126,negative
+422,2024-02-06 23:00:00,Public opinion about pothole issue in Vikhroli.,19.020087760586094,72.94102073728173,Vikhroli,0.512,neutral
+423,2024-03-21 23:00:00,Public opinion about noise complaint issue in Dadar.,19.126899431090482,72.80159411765025,Dadar,0.269,negative
+424,2024-02-10 02:00:00,Public opinion about road damage issue in Chembur.,19.03028662127928,72.96277377037272,Chembur,0.527,neutral
+425,2024-03-14 03:00:00,Public opinion about pothole issue in Worli.,19.14465672038413,72.84283781499147,Worli,0.796,positive
+426,2024-02-05 16:00:00,Public opinion about water leakage issue in Sion.,19.13759633192878,72.92267564442797,Sion,0.855,positive
+427,2024-03-15 21:00:00,Public opinion about illegal parking issue in Malad.,19.06002011424406,72.8463786674664,Malad,0.157,negative
+428,2024-02-16 08:00:00,Public opinion about sewage overflow issue in Bandra Kurla Complex.,19.096191810511673,72.81930664661367,Bandra Kurla Complex,0.489,neutral
+429,2024-01-10 21:00:00,Public opinion about tree fallen issue in Bandra Kurla Complex.,19.035238888062143,72.99126310545043,Bandra Kurla Complex,0.541,neutral
+430,2024-03-12 16:00:00,Public opinion about sewage overflow issue in Worli.,19.16094426194431,72.89783487558522,Worli,0.203,negative
+431,2024-01-06 04:00:00,Public opinion about pothole issue in Kurla.,19.112451462107597,72.86463840344787,Kurla,0.488,neutral
+432,2024-01-23 21:00:00,Public opinion about road damage issue in Andheri West.,19.097101078522485,72.84378963908529,Andheri West,0.444,neutral
+433,2024-01-18 14:00:00,Public opinion about sewage overflow issue in Kurla.,19.155910400487908,72.82206312410217,Kurla,0.842,positive
+434,2024-01-08 16:00:00,Public opinion about road damage issue in Borivali.,19.15608670518507,72.86665761606727,Borivali,0.084,negative
+435,2024-01-17 22:00:00,Public opinion about illegal parking issue in CST Fort.,19.19704345935135,72.96762981047586,CST Fort,0.364,negative
+436,2024-02-05 06:00:00,Public opinion about road damage issue in Andheri East.,19.04312301956557,72.94666686989173,Andheri East,0.938,positive
+437,2024-02-03 22:00:00,Public opinion about pothole issue in Malad.,19.158268692321926,72.80845703357002,Malad,0.526,neutral
+438,2024-01-24 05:00:00,Public opinion about garbage issue in CST Fort.,19.149983078425592,72.96259916839607,CST Fort,0.351,negative
+439,2024-01-07 12:00:00,Public opinion about water leakage issue in Worli.,19.014778048551843,72.94442257389946,Worli,0.606,positive
+440,2024-01-09 03:00:00,Public opinion about pothole issue in Powai.,19.147174679619365,72.9585240012275,Powai,0.17,negative
+441,2024-01-26 18:00:00,Public opinion about streetlight issue issue in Ghatkopar.,19.0548099479957,72.84053333863568,Ghatkopar,0.172,negative
+442,2024-03-23 12:00:00,Public opinion about tree fallen issue in Malad.,19.08126614326387,72.85571158004306,Malad,0.007,negative
+443,2024-03-03 02:00:00,Public opinion about sewage overflow issue in Juhu.,19.078729036378054,72.87454753333732,Juhu,0.39,negative
+444,2024-03-06 19:00:00,Public opinion about garbage issue in Sion.,19.046423109541962,72.87396432530404,Sion,0.857,positive
+445,2024-01-09 03:00:00,Public opinion about tree fallen issue in Chembur.,19.11217708463856,72.84153636375788,Chembur,0.247,negative
+446,2024-02-14 15:00:00,Public opinion about illegal parking issue in Goregaon.,19.144606482743697,72.91332784110394,Goregaon,0.907,positive
+447,2024-03-12 04:00:00,Public opinion about road damage issue in Sion.,19.030122394914194,72.86428859634547,Sion,0.276,negative
+448,2024-03-08 19:00:00,Public opinion about garbage issue in Goregaon.,19.097745377638322,72.89996309327039,Goregaon,0.497,neutral
+449,2024-03-19 14:00:00,Public opinion about water leakage issue in CST Fort.,19.02100877527252,72.93985111277924,CST Fort,0.903,positive
+450,2024-01-17 20:00:00,Public opinion about water leakage issue in Andheri West.,19.08752025197409,72.99438325481663,Andheri West,0.525,neutral
+451,2024-03-04 21:00:00,Public opinion about noise complaint issue in Andheri East.,19.174843009631463,72.88362946867854,Andheri East,0.599,neutral
+452,2024-02-14 14:00:00,Public opinion about flooding issue in Sion.,19.064477228544803,72.97790901865308,Sion,0.274,negative
+453,2024-03-22 05:00:00,Public opinion about water leakage issue in Ghatkopar.,19.14289496000298,72.9038759568401,Ghatkopar,0.587,neutral
+454,2024-01-15 00:00:00,Public opinion about pothole issue in Andheri East.,19.104875690810502,72.96588160317222,Andheri East,0.43,neutral
+455,2024-01-27 14:00:00,Public opinion about flooding issue in Bandra Kurla Complex.,19.140292926412336,72.83985352768606,Bandra Kurla Complex,0.25,negative
+456,2024-01-14 08:00:00,Public opinion about sewage overflow issue in Goregaon.,19.013354400322516,72.9272687056052,Goregaon,0.586,neutral
+457,2024-02-19 20:00:00,Public opinion about flooding issue in CST Fort.,19.145864622750505,72.87345496062115,CST Fort,0.528,neutral
+458,2024-01-14 00:00:00,Public opinion about sewage overflow issue in Colaba.,19.020595256582883,72.84328829389808,Colaba,0.425,neutral
+459,2024-01-29 04:00:00,Public opinion about water leakage issue in Ghatkopar.,19.115131142395704,72.9706800439837,Ghatkopar,0.189,negative
+460,2024-01-01 05:00:00,Public opinion about illegal parking issue in Bandra.,19.15667298321699,72.99781744512386,Bandra,0.35,negative
+461,2024-01-07 15:00:00,Public opinion about garbage issue in Vikhroli.,19.17919066841877,72.81043783744718,Vikhroli,0.494,neutral
+462,2024-01-21 13:00:00,Public opinion about road damage issue in CST Fort.,19.11202902703471,72.87546191032814,CST Fort,0.209,negative
+463,2024-01-07 16:00:00,Public opinion about road damage issue in Colaba.,19.176657121785553,72.9684382441847,Colaba,0.336,negative
+464,2024-02-07 16:00:00,Public opinion about illegal parking issue in Bandra Kurla Complex.,19.098018700920193,72.9577930111446,Bandra Kurla Complex,0.071,negative
+465,2024-03-13 23:00:00,Public opinion about streetlight issue issue in Worli.,19.09321517612151,72.93400781951247,Worli,0.847,positive
+466,2024-02-02 15:00:00,Public opinion about noise complaint issue in Andheri East.,19.074841171769805,72.98663848898951,Andheri East,0.777,positive
+467,2024-01-29 00:00:00,Public opinion about noise complaint issue in Ghatkopar.,19.018821696804526,72.87377348529668,Ghatkopar,0.013,negative
+468,2024-02-24 18:00:00,Public opinion about tree fallen issue in Ghatkopar.,19.095746973750433,72.80878347753843,Ghatkopar,0.594,neutral
+469,2024-02-21 20:00:00,Public opinion about pothole issue in Chembur.,19.126448016545893,72.89806009705926,Chembur,0.323,negative
+470,2024-02-01 12:00:00,Public opinion about sewage overflow issue in Dadar.,19.005767394025504,72.97885302709535,Dadar,0.053,negative
+471,2024-03-12 04:00:00,Public opinion about streetlight issue issue in Andheri West.,19.16916062700663,72.81120959884431,Andheri West,0.509,neutral
+472,2024-02-25 21:00:00,Public opinion about illegal parking issue in Kurla.,19.122800758089802,72.80333489080171,Kurla,0.289,negative
+473,2024-02-14 01:00:00,Public opinion about road damage issue in Worli.,19.002834242493726,72.93289906740661,Worli,0.33,negative
+474,2024-01-13 14:00:00,Public opinion about water leakage issue in Lower Parel.,19.145791413287277,72.81679374005286,Lower Parel,0.71,positive
+475,2024-02-24 05:00:00,Public opinion about flooding issue in Andheri East.,19.14936568564493,72.9675719394402,Andheri East,0.47,neutral
+476,2024-03-12 08:00:00,Public opinion about water leakage issue in Lower Parel.,19.139258436986946,72.9132378577147,Lower Parel,0.647,positive
+477,2024-01-28 02:00:00,Public opinion about streetlight issue issue in Colaba.,19.118229706029034,72.99315311911718,Colaba,0.687,positive
+478,2024-01-27 06:00:00,Public opinion about noise complaint issue in Powai.,19.16746166449918,72.92846347830096,Powai,0.021,negative
+479,2024-01-16 04:00:00,Public opinion about noise complaint issue in Worli.,19.055792679101863,72.9130079914861,Worli,0.934,positive
+480,2024-01-23 03:00:00,Public opinion about tree fallen issue in Chembur.,19.139511632084247,72.85290902866782,Chembur,0.47,neutral
+481,2024-03-11 18:00:00,Public opinion about sewage overflow issue in Andheri West.,19.126205281446932,72.96634608830583,Andheri West,0.084,negative
+482,2024-01-30 14:00:00,Public opinion about noise complaint issue in Malad.,19.12920159669356,72.93640355139415,Malad,0.737,positive
+483,2024-01-08 17:00:00,Public opinion about water leakage issue in Powai.,19.10265449102731,72.84214439728589,Powai,0.584,neutral
+484,2024-02-10 13:00:00,Public opinion about garbage issue in Borivali.,19.027963056366513,72.91736415225712,Borivali,0.014,negative
+485,2024-02-23 17:00:00,Public opinion about water leakage issue in Colaba.,19.071776829465225,72.980204811704,Colaba,0.467,neutral
+486,2024-03-18 22:00:00,Public opinion about flooding issue in Juhu.,19.07160090700727,72.83254912863201,Juhu,0.901,positive
+487,2024-02-19 03:00:00,Public opinion about sewage overflow issue in Chembur.,19.138899687580718,72.94619097173114,Chembur,0.701,positive
+488,2024-01-26 14:00:00,Public opinion about flooding issue in Goregaon.,19.00802579368765,72.98579790722941,Goregaon,0.108,negative
+489,2024-02-04 04:00:00,Public opinion about streetlight issue issue in Colaba.,19.118615210098856,72.8328051932338,Colaba,0.593,neutral
+490,2024-03-22 04:00:00,Public opinion about noise complaint issue in Dadar.,19.194485550475104,72.95037001839212,Dadar,0.388,negative
+491,2024-03-08 15:00:00,Public opinion about water leakage issue in Lower Parel.,19.153164622398407,72.9602979247959,Lower Parel,0.4,neutral
+492,2024-01-26 17:00:00,Public opinion about illegal parking issue in Powai.,19.061505350590313,72.83691873138574,Powai,0.449,neutral
+493,2024-01-01 10:00:00,Public opinion about sewage overflow issue in Chembur.,19.09546881788869,72.86894237264977,Chembur,0.365,negative
+494,2024-03-11 22:00:00,Public opinion about illegal parking issue in Bandra Kurla Complex.,19.09269679740999,72.8485484015391,Bandra Kurla Complex,0.553,neutral
+495,2024-03-17 15:00:00,Public opinion about flooding issue in Worli.,19.056638920038626,72.93494992215986,Worli,0.195,negative
+496,2024-01-03 07:00:00,Public opinion about flooding issue in Goregaon.,19.044338808783277,72.92170446690642,Goregaon,0.5,neutral
+497,2024-03-05 03:00:00,Public opinion about garbage issue in Goregaon.,19.079636151961367,72.81545392669078,Goregaon,0.8,positive
+498,2024-01-29 23:00:00,Public opinion about noise complaint issue in Dadar.,19.076813306889004,72.8359751290466,Dadar,0.535,neutral
+499,2024-03-22 19:00:00,Public opinion about illegal parking issue in CST Fort.,19.19100341412684,72.83590359116128,CST Fort,0.322,negative
+500,2024-02-28 13:00:00,Public opinion about tree fallen issue in CST Fort.,19.14653413161845,72.9311737207509,CST Fort,0.664,positive
